@@ -109,6 +109,16 @@ export const ROUTES: RouteMeta[] = [
     area: "ingles",
   },
   {
+    path: "/plan-marzo",
+    name: "Plan Marzo 2027",
+    title: "Plan Marzo 2027: preparación ICFES calendario B | ProICFES",
+    description:
+      "Plan de preparación para el ICFES de calendario B 2027: diagnóstico gratis, plan semanal, simulacro con informe cada 2 semanas y clase en vivo semanal.",
+    kind: "page",
+    // Borrador en revisión: fuera del sitemap hasta que Julian lo apruebe.
+    noindex: true,
+  },
+  {
     path: "/cuando-y-cuanto-cuesta",
     name: "Fechas y tarifas",
     title: "¿Cuándo es el ICFES y cuánto cuesta? Fechas y tarifas | ProICFES",

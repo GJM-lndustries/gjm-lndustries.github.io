@@ -17,6 +17,7 @@ export const Logros = lazyPage(() => import("./Logros"));
 export const Glosario = lazyPage(() => import("./Glosario"));
 export const Tips = lazyPage(() => import("./Tips"));
 export const Onboarding = lazyPage(() => import("./Onboarding"));
+export const PlanMarzo = lazyPage(() => import("./PlanMarzo"));
 export const CuandoCuesta = lazyPage(() => import("./CuandoCuesta"));
 export const TuCarrera = lazyPage(() => import("./TuCarrera"));
 export const Curso = lazyPage(() => import("./Curso"));
@@ -30,6 +31,7 @@ export const LAZY_ROUTES: Record<string, LazyPage<any>> = {
   "/tips": Tips,
   "/meta": Onboarding,
   "/analytics": Analytics,
+  "/plan-marzo": PlanMarzo,
   "/cuando-y-cuanto-cuesta": CuandoCuesta,
   "/lo-que-mas-pesa": TuCarrera,
   "/curso": Curso,
