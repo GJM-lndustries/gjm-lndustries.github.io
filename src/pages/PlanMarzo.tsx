@@ -60,7 +60,7 @@ export default function PlanMarzo() {
           <Link href={DIAGNOSTICO} className="btn-primary" data-testid="cta-diagnostico">Haz el diagnóstico gratis</Link>
           <a href="#precios" className="btn-secondary">Ver precios</a>
         </div>
-        <p className="text-xs text-muted-foreground">El diagnóstico no pide cuenta ni pago. Toma unos minutos.</p>
+        <p className="text-xs text-muted-foreground">El diagnóstico no pide cuenta ni pago. Toma unos 5 minutos.</p>
       </header>
 
       <aside className="flex items-start gap-3 rounded-xl border border-amber-300/60 bg-amber-50/60 p-4 text-sm text-foreground" data-testid="aviso-fecha">
