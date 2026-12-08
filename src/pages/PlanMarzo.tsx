@@ -18,7 +18,7 @@ const NO_INCLUYE = [
   "No es un curso oficial del ICFES: ProICFES es independiente.",
 ];
 
-const MENSAJE = "Hola. Estoy usando ProICFES para prepararme para el ICFES de marzo. Tienen un Plan Marzo 2027 con plan semanal, simulacros con informe para ti y una clase en vivo por semana. Cuesta $120.000 al mes o $397.000 hasta el examen. ¿Lo miramos juntos? proicfes.com.co/plan-marzo";
+const MENSAJE = "Hola. Estoy usando ProICFES para prepararme para el ICFES de abril. Tienen un Plan Marzo 2027 con plan semanal, simulacros con informe para ti y una clase en vivo por semana. Cuesta $120.000 al mes o $397.000 hasta el examen. ¿Lo miramos juntos? proicfes.com.co/plan-marzo";
 
 function Precio({ titulo, valor, periodo, detalle, destacado }: { titulo: string; valor: string; periodo: string; detalle: string[]; destacado?: boolean }) {
   return (
@@ -51,7 +51,7 @@ export default function PlanMarzo() {
       <header className="space-y-4 pt-2">
         <p className="eyebrow">Plan Marzo 2027 · Calendario B</p>
         <h1 className="font-['Lexend'] text-3xl font-bold leading-tight text-foreground md:text-4xl">
-          Prepárate para el ICFES de marzo con un plan hecho para ti
+          Prepárate para el ICFES de abril con un plan hecho para ti
         </h1>
         <p className="max-w-2xl text-[17px] text-muted-foreground">
           Empieza con un diagnóstico gratis de 5 preguntas, una por área. Si después quieres acompañamiento, el plan te dice qué estudiar cada semana, te mide cada 2 semanas y le cuenta a tu familia cómo vas.
@@ -66,7 +66,7 @@ export default function PlanMarzo() {
       <aside className="flex items-start gap-3 rounded-xl border border-amber-300/60 bg-amber-50/60 p-4 text-sm text-foreground" data-testid="aviso-fecha">
         <Info className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-700" aria-hidden="true" />
         <p>
-          <strong>La fecha del examen de calendario B 2027 todavía no es oficial.</strong> El ICFES no ha publicado el cronograma de 2027; en 2026 el calendario B se presentó el 15 de marzo. El plan va hasta el día del examen, sea cual sea la fecha que publique el ICFES.{" "}
+          <strong>El examen de calendario B 2027 es el domingo 18 de abril.</strong> Es la fecha oficial que publicó el ICFES el 23 de noviembre de 2026. El plan va hasta el día del examen, aunque el ICFES cambie la fecha.{" "}
           <Link href="/cuando-y-cuanto-cuesta" className="font-semibold text-navy underline underline-offset-2">Fechas y tarifas oficiales</Link>
         </p>
       </aside>
@@ -145,7 +145,7 @@ export default function PlanMarzo() {
         <h2 id="dudas" className="font-['Lexend'] text-xl font-bold text-foreground">Dudas frecuentes</h2>
         {[
           ["¿Me garantizan un puntaje?", "No. Ningún curso puede garantizarlo con honestidad. Te damos un plan, práctica y mediciones cada 2 semanas para que veas tu avance."],
-          ["¿Y si el ICFES cambia la fecha?", "El plan de $397.000 va hasta el día del examen de calendario B 2027, sea cual sea la fecha oficial. El plan mensual lo pagas mes a mes."],
+          ["¿Y si el ICFES cambia la fecha?", "El plan de $397.000 va hasta el día del examen de calendario B 2027, aunque el ICFES cambie la fecha. El plan mensual lo pagas mes a mes."],
           ["¿Cómo son las clases en vivo?", "Una clase grupal por semana, por videollamada. El horario se confirma al inscribirte."],
           ["¿Cómo pago?", "Todavía no recibimos pagos en línea. Cuando esté listo, lo anunciaremos en esta página."],
         ].map(([q, a]) => (

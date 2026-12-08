@@ -4,7 +4,7 @@ import { useProgress } from "@/contexts/ProgressContext";
 import { useAuth } from "@/contexts/AuthContext";
 import { Home, PenLine, ClipboardList, CircleUserRound, Star, Flame, Library, Lightbulb, CalendarDays } from "lucide-react";
 import { useNow } from "@/hooks/useNow";
-import { daysUntilExam, examWindowLabel } from "@/lib/plan";
+import { daysUntilExam, examDateLabel, examWindowLabel } from "@/lib/plan";
 import { AREA_STYLE } from "@/components/AreaIcon";
 import { modules } from "@/lib/appData";
 import { ACCOUNTS_ENABLED, accountInitial } from "@/lib/accounts";
@@ -173,7 +173,7 @@ export function CountdownChip({ className = "" }: { className?: string }) {
     <Link
       href="/meta?paso=fecha"
       className={`inline-flex min-h-9 items-center gap-1.5 rounded-full bg-navy/5 px-3 text-[13px] font-semibold text-navy hover:bg-navy/10 ${className}`}
-      title={`Contado hasta el 1.° del mes (${examWindowLabel(id)}). Es aproximado: el ICFES publica la fecha exacta de cada año.`}
+      title={examDateLabel(id) ? `Contado hasta el ${examDateLabel(id)}, fecha oficial del ICFES.` : `Contado hasta el 1.° del mes (${examWindowLabel(id)}). Es aproximado: el ICFES publica la fecha exacta de cada año.`}
       data-testid="header-countdown"
     >
       <CalendarDays className="h-4 w-4" aria-hidden="true" />

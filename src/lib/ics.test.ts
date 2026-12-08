@@ -22,7 +22,7 @@ describe("calendario .ics", () => {
     expect(ics).toContain("TZID:America/Bogota");
     expect(ics).toContain("DTSTART;TZID=America/Bogota:20261019T063000");
     expect(ics).toContain("DURATION:PT10M");
-    expect(ics).toContain("RRULE:FREQ=DAILY;UNTIL=20270701T045900Z");
+    expect(ics).toContain("RRULE:FREQ=DAILY;UNTIL=20270822T045900Z");
     expect(ics).toContain("TRIGGER:PT0M");
     expect(ics).toContain("SUMMARY:Reto ProICFES (10 min)");
     expect(ics).not.toMatch(/[^\r]\n/); // solo CRLF
@@ -32,13 +32,23 @@ describe("calendario .ics", () => {
     expect(dailyReminderIcs({ minutes: 5, time: "20:00", examWindow: "nose", now: NOW })).toContain("RRULE:FREQ=DAILY\r\n");
   });
 
-  it("examen: todo el día, dice que la fecha es aproximada y avisa 30 días antes", () => {
+  it("examen con fecha oficial: el día exacto, sin pedir confirmar, y avisa 30 días antes", () => {
     const ics = examReminderIcs("2027-07", NOW)!;
-    expect(ics).toContain("DTSTART;VALUE=DATE:20270701");
-    expect(ics).toContain("SUMMARY:Mi ICFES: julio/agosto de 2027 (confirma la fecha)");
-    expect(ics.replace(/\r\n /g, "")).toMatch(/aproximada/);
+    expect(ics).toContain("DTSTART;VALUE=DATE:20270822");
+    expect(ics).toContain("DTEND;VALUE=DATE:20270823");
+    expect(ics.replace(/\r\n /g, "")).toContain("SUMMARY:Mi ICFES: domingo 22 de agosto de 2027");
+    expect(ics.replace(/\r\n /g, "")).not.toMatch(/aproximada/);
     expect(ics).toContain("TRIGGER:-P30D");
-    expect(examReminderIcs("2027-08", NOW)).toContain("DTSTART;VALUE=DATE:20270701");
+    expect(examReminderIcs("2027-08", NOW)).toContain("DTSTART;VALUE=DATE:20270822");
+    expect(examReminderIcs("2027-03", NOW)).toContain("DTSTART;VALUE=DATE:20270418");
+    expect(examReminderIcs("nose", NOW)).toBeNull();
+  });
+
+  it("examen sin fecha oficial: inicio del mes, dice que es aproximada", () => {
+    const ics = examReminderIcs("2028-03", NOW)!;
+    expect(ics).toContain("DTSTART;VALUE=DATE:20280301");
+    expect(ics.replace(/\r\n /g, "")).toContain("SUMMARY:Mi ICFES: marzo de 2028 (confirma la fecha)");
+    expect(ics.replace(/\r\n /g, "")).toMatch(/aproximada/);
     expect(examReminderIcs("nose", NOW)).toBeNull();
   });
 

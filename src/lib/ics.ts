@@ -2,7 +2,7 @@
  * Archivos de calendario (.ics, RFC 5545) para recordar el reto diario y la fecha del examen.
  * Se generan en el navegador: no se envía nada a ningún servidor.
  */
-import { examWindowLabel, windowStart } from "./plan";
+import { examDateLabel, examDateParts, examWindowLabel } from "./plan";
 
 const TZID = "America/Bogota";
 const SITE = "https://proicfes.com.co";
@@ -96,9 +96,9 @@ export function dailyReminderIcs({ minutes, time, examWindow, intention, now = n
   const start = `${y}${pad(mo)}${pad(d)}T${pad(hh)}${pad(mm)}00`;
   let rrule = "RRULE:FREQ=DAILY";
   if (examWindow && examWindow !== "nose") {
-    const [ey, em] = windowStart(examWindow);
-    // Hasta el último día del mes anterior al examen, a las 23:59 de Bogotá (04:59 UTC del día siguiente).
-    rrule += `;UNTIL=${ey}${pad(em)}01T045900Z`;
+    const { year: ey, month: em, day: ed } = examDateParts(examWindow);
+    // Hasta el día anterior al examen (o al 1.º del mes si la fecha no es oficial), a las 23:59 de Bogotá (04:59 UTC del día siguiente).
+    rrule += `;UNTIL=${ey}${pad(em)}${pad(ed)}T045900Z`;
   }
   const desc = [
     intention ?? `Tu reto de ${minutes} minutos para el ICFES.`,
@@ -127,28 +127,32 @@ export function dailyReminderIcs({ minutes, time, examWindow, intention, now = n
 }
 
 /**
- * Evento de todo el día al inicio del mes del examen. Las fechas de 2027 no son oficiales todavía,
- * así que el evento lo dice en el título y pide confirmar en icfes.gov.co.
+ * Evento de todo el día el día del examen. Si el ICFES ya publicó la fecha (2027: B el 18 de abril, A el 22
+ * de agosto) se usa esa; si no, es el inicio del mes y el evento dice que hay que confirmar en icfes.gov.co.
  */
 export function examReminderIcs(examWindow: string, now: Date = new Date()): string | null {
   if (!examWindow || examWindow === "nose") return null;
-  const [y, m] = windowStart(examWindow);
+  const { year: y, month: m, day: d, official } = examDateParts(examWindow);
   const label = examWindowLabel(examWindow)!;
+  const next = new Date(Date.UTC(y, m - 1, d + 1));
+  const endYmd = `${next.getUTCFullYear()}${pad(next.getUTCMonth() + 1)}${pad(next.getUTCDate())}`;
+  const summary = official ? `Mi ICFES: ${examDateLabel(examWindow)}` : `Mi ICFES: ${label} (confirma la fecha)`;
+  const description = official
+    ? `Presentas el Saber 11 el ${examDateLabel(examWindow)} (fecha oficial del ICFES). Revisa tu citación con el lugar y la hora en icfes.gov.co (Saber 11, cronograma) desde la fecha de publicación de citaciones.\n\nTu plan: ${SITE}/inicio`
+    : `Presentas el Saber 11 en ${label}. Esta fecha es aproximada: el ICFES publica el día exacto en su resolución de calendario. Revísala en icfes.gov.co (Saber 11, cronograma) y cambia este evento cuando salga.\n\nTu plan: ${SITE}/inicio`;
   return calendar(
     [
       [
         `UID:examen-${y}-${pad(m)}@proicfes.com.co`,
-        `DTSTART;VALUE=DATE:${y}${pad(m)}01`,
-        `DTEND;VALUE=DATE:${y}${pad(m)}02`,
-        `SUMMARY:${escapeText(`Mi ICFES: ${label} (confirma la fecha)`)}`,
-        `DESCRIPTION:${escapeText(
-          `Presentas el Saber 11 en ${label}. Esta fecha es aproximada: el ICFES publica el día exacto en su resolución de calendario. Revísala en icfes.gov.co (Saber 11, cronograma) y cambia este evento cuando salga.\n\nTu plan: ${SITE}/inicio`
-        )}`,
+        `DTSTART;VALUE=DATE:${y}${pad(m)}${pad(d)}`,
+        `DTEND;VALUE=DATE:${endYmd}`,
+        `SUMMARY:${escapeText(summary)}`,
+        `DESCRIPTION:${escapeText(description)}`,
         `URL:${SITE}/cuando-y-cuanto-cuesta`,
         "TRANSP:TRANSPARENT",
         "BEGIN:VALARM",
         "ACTION:DISPLAY",
-        `DESCRIPTION:${escapeText("En un mes es tu ICFES. Revisa la fecha y tu citación en icfes.gov.co")}`,
+        `DESCRIPTION:${escapeText(official ? "En un mes es tu ICFES. Revisa tu citación en icfes.gov.co" : "En un mes es tu ICFES. Revisa la fecha y tu citación en icfes.gov.co")}`,
         "TRIGGER:-P30D",
         "END:VALARM",
       ],

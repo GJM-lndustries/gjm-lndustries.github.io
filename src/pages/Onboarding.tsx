@@ -230,7 +230,7 @@ function Onboarding() {
               <div>
                 <p className="eyebrow">Paso 3 de 6</p>
                 <h1 className={title}>¿Cuándo presentas el ICFES?</h1>
-                <p className="mt-2 text-sm text-muted-foreground">Las fechas de 2027 aún no son oficiales: el calendario A de 2026 fue el 26 de julio, así que contamos hasta el 1 de julio. Las actualizamos cuando el ICFES las publique en icfes.gov.co.</p>
+                <p className="mt-2 text-sm text-muted-foreground">Ya hay fechas oficiales para 2027: el calendario B es el 18 de abril y el calendario A el 22 de agosto (fuente: icfes.gov.co). Contamos los días hasta esa fecha.</p>
               </div>
               <div role="radiogroup" aria-label="Tipo de examen" className="grid gap-2" data-testid="tipo-examen">
                 {EXAM_TYPES.map(t => (

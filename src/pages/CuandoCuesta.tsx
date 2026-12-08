@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { CalendarDays, ExternalLink, Info, School, Wallet } from "lucide-react";
 import CalendarReminder from "@/components/CalendarReminder";
-import { CALENDARIO_2026, CHECKED_LABEL, FEES_2026, SOURCES, formatCOP } from "@/data/examInfo";
+import { CALENDARIO_2026, CALENDARIO_2027, CHECKED_LABEL, FEES_2026, SOURCES, formatCOP } from "@/data/examInfo";
 
 function Fuente({ s }: { s: { label: string; url: string } }) {
   return (
@@ -23,15 +23,45 @@ export default function CuandoCuesta() {
         <div className="flex items-start gap-3">
           <Info className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-700" aria-hidden="true" />
           <div>
-            <h2 id="b2027" className="font-['Lexend'] text-base font-bold text-foreground">Las fechas de 2027 todavía no son oficiales</h2>
+            <h2 id="b2027" className="font-['Lexend'] text-base font-bold text-foreground">Ya hay fechas oficiales para 2027</h2>
             <p className="mt-1 text-sm text-foreground/90">
-              Al {CHECKED_LABEL}, el ICFES no ha publicado el calendario B 2027 (examen de marzo) ni el calendario A 2027. Tampoco la resolución de tarifas 2027, que en 2025 salió el 11 de noviembre. Hasta entonces, abajo están las fechas y tarifas oficiales de 2026 como referencia.
+              El ICFES publicó los calendarios de 2027 el 23 de noviembre de 2026: el calendario B se presenta el <strong>domingo 18 de abril</strong> y el calendario A el <strong>domingo 22 de agosto</strong>. Fuente: <Fuente s={SOURCES.calendario2027} />. Revisado el {CHECKED_LABEL}.
             </p>
             <p className="mt-2 text-sm text-foreground/90">
-              Como guía: el calendario B suele presentarse en marzo, y el calendario A presentó el 26 de julio en 2026. Confirma siempre en el <Fuente s={SOURCES.cronograma} />.
+              Las tarifas de 2027 todavía no están publicadas: al {CHECKED_LABEL}, la página de tarifas del ICFES solo trae las de 2026, que dejamos abajo como referencia. Confirma siempre en el <Fuente s={SOURCES.cronograma} />.
             </p>
           </div>
         </div>
+      </section>
+
+      <section aria-labelledby="fechas27" className="space-y-3">
+        <h2 id="fechas27" className="flex items-center gap-2 font-['Lexend'] text-lg font-bold text-foreground">
+          <CalendarDays className="h-5 w-5 text-navy" aria-hidden="true" /> Fechas oficiales 2027
+        </h2>
+        <div className="grid gap-3 sm:grid-cols-2">
+          {CALENDARIO_2027.map(c => (
+            <article key={c.id} className="card p-4" data-testid={`fechas-${c.id}`}>
+              <h3 className="font-semibold text-foreground">{c.nombre}</h3>
+              <dl className="mt-2 space-y-1.5 text-sm">
+                {([
+                  ["Inscripción ordinaria", c.registroOrdinario],
+                  ["Inscripción extraordinaria", c.registroExtraordinario],
+                  ["Citaciones", c.citaciones],
+                  ["Examen", c.aplicacion],
+                  ["Resultados", c.resultados],
+                ] as const).map(([k, v]) => (
+                  <div key={k} className="flex justify-between gap-3">
+                    <dt className="text-muted-foreground">{k}</dt>
+                    <dd className={`text-right ${k === "Examen" ? "font-semibold text-foreground" : "text-foreground"}`}>{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </article>
+          ))}
+        </div>
+        <p className="text-xs text-muted-foreground">
+          Fuentes: <Fuente s={SOURCES.calendario2027} />, <Fuente s={SOURCES.calendarioB2027Pdf} /> y <Fuente s={SOURCES.calendarioA2027Pdf} />.
+        </p>
       </section>
 
       <section aria-labelledby="fechas" className="space-y-3">

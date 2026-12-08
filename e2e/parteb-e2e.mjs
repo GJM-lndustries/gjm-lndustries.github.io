@@ -62,7 +62,7 @@ const tests = {
     const { c, page } = await ctx({ time: T });
     await page.goto(BASE + "/cuando-y-cuanto-cuesta", { waitUntil: "networkidle" });
     check("h1", (await page.getByRole("heading", { level: 1, name: "¿Cuándo es mi ICFES y cuánto cuesta?" }).count()) === 1);
-    check("dice que calendario B 2027 no está publicado", /no ha publicado el calendario B 2027/.test(await page.getByTestId("aviso-2027").innerText()));
+    check("dice que el calendario B 2027 es el 18 de abril", /18 de abril/.test(await page.getByTestId("aviso-2027").innerText()));
     const t = await page.getByTestId("tabla-tarifas").innerText();
     check("tabla de tarifas 2026 (72.000 / 108.000 / 430.000)", t.includes("$72.000") && t.includes("$108.000") && t.includes("$430.000") && t.includes("$646.000"));
     check("fechas oficiales 2026", /26 de julio de 2026/.test(await page.getByTestId("fechas-A-2026").innerText()) && /15 de marzo de 2026/.test(await page.getByTestId("fechas-B-2026").innerText()));

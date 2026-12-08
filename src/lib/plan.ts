@@ -9,6 +9,7 @@
 import { AREA_IDS, type AreaId, type Question } from "@/data/questions/types";
 import { weightedGlobalScore } from "./score";
 import { bogotaDateString } from "./streaks";
+import { EXAM_DATES_OFFICIAL } from "@/data/examInfo";
 
 export const SCORE_RANGES = [
   { id: "lt250", label: "Menos de 250", mid: 220 },
@@ -52,18 +53,30 @@ export interface ExamWindow {
 const MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
 /**
- * Próximas aplicaciones: el calendario A presenta a mitad de año (en 2026 fue el 26 de julio)
- * y el calendario B en marzo. Las fechas exactas las publica el ICFES cada año.
- * ACTUALIZAR cuando salgan las resoluciones oficiales de 2027 (A y B): hoy el A cuenta hasta
- * el 1 de julio y el B hasta el 1 de marzo, como aproximación.
+ * Próximas aplicaciones: el calendario A presenta a mitad de año y el B en marzo o abril. Las fechas
+ * exactas las publica el ICFES cada año: las de 2027 ya son oficiales (EXAM_DATES_OFFICIAL, ver examInfo.ts:
+ * B el 18 de abril y A el 22 de agosto). Para los años sin fecha oficial el A cuenta hasta el 1 de julio y
+ * el B hasta el 1 de marzo, como aproximación. ACTUALIZAR cuando salgan las resoluciones de 2028.
  */
 export function examWindows(now: Date = new Date()): ExamWindow[] {
-  const [y, m] = bogotaDateString(now).split("-").map(Number) as [number, number];
-  const next = (month: number) => (m < month ? y : y + 1);
-  const b = next(3), a = next(7);
+  const today = bogotaDateString(now);
+  const [y, m] = today.split("-").map(Number) as [number, number];
+  // Una ventana de este año sigue vigente si su fecha oficial aún no pasó (antes: «mes ya empezado»).
+  const vigente = (id: string, month: number) => {
+    const oficial = EXAM_DATES_OFFICIAL[id];
+    return oficial ? today <= oficial : m < month;
+  };
+  const b = vigente(`${y}-03`, 3) ? y : y + 1;
+  const a = vigente(`${y}-07`, 7) ? y : y + 1;
+  const etiqueta = (id: string, fallback: string, note: string) => {
+    const f = examDateParts(id);
+    return f.official
+      ? { id, label: `${f.day} de ${MONTHS[f.month - 1]} de ${f.year}`, note: `${note} · fecha oficial del ICFES` }
+      : { id, label: fallback, note };
+  };
   const list = [
-    { id: `${b}-03`, label: `Marzo de ${b}`, note: "Calendario B" },
-    { id: `${a}-07`, label: `Julio/agosto de ${a}`, note: "Calendario A" },
+    etiqueta(`${b}-03`, `Marzo de ${b}`, "Calendario B"),
+    etiqueta(`${a}-07`, `Julio/agosto de ${a}`, "Calendario A"),
   ].sort((p, q) => (p.id < q.id ? -1 : 1));
   return [...list, { id: "nose", label: "Todavía no sé", note: "Lo puedes cambiar después" }];
 }
@@ -74,17 +87,41 @@ export function windowStart(id: string): [number, number] {
   return [y, mm === 8 ? 7 : mm];
 }
 
+/** Fecha del examen de una ventana: la oficial si el ICFES ya la publicó; si no, el día 1 del mes (aproximada). */
+export function examDateParts(id: string): { year: number; month: number; day: number; official: boolean } {
+  const oficial = EXAM_DATES_OFFICIAL[id];
+  if (oficial) {
+    const [year, month, day] = oficial.split("-").map(Number) as [number, number, number];
+    return { year, month, day, official: true };
+  }
+  const [year, month] = windowStart(id);
+  return { year, month, day: 1, official: false };
+}
+
+const WEEKDAYS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+
+/** «domingo 18 de abril de 2027» (solo si la fecha es oficial), si no null. */
+export function examDateLabel(id: string | undefined): string | null {
+  if (!id || id === "nose") return null;
+  const f = examDateParts(id);
+  if (!f.official) return null;
+  const wd = WEEKDAYS[new Date(Date.UTC(f.year, f.month - 1, f.day)).getUTCDay()];
+  return `${wd} ${f.day} de ${MONTHS[f.month - 1]} de ${f.year}`;
+}
+
 export function examWindowLabel(id: string | undefined): string | null {
   if (!id || id === "nose") return null;
+  const f = examDateParts(id);
+  if (f.official) return `${f.day} de ${MONTHS[f.month - 1]} de ${f.year}`;
   const [y, mm] = windowStart(id);
   return mm === 7 ? `julio/agosto de ${y}` : `${MONTHS[mm - 1]} de ${y}`;
 }
 
-/** Semanas aproximadas hasta el inicio del mes del examen (null si no sabe). */
+/** Semanas hasta el examen (fecha oficial o, si no, el inicio del mes elegido; null si no sabe). */
 export function weeksUntil(id: string | undefined, now: Date = new Date()): number | null {
   if (!id || id === "nose") return null;
-  const [y, mm] = windowStart(id);
-  const ms = Date.UTC(y, mm - 1, 1) - now.getTime();
+  const f = examDateParts(id);
+  const ms = Date.UTC(f.year, f.month - 1, f.day) - now.getTime();
   return ms > 0 ? Math.max(1, Math.round(ms / (7 * 86400000))) : null;
 }
 
@@ -132,13 +169,13 @@ export function diagnosticEstimate(answers: { area: AreaId; correct: boolean }[]
 }
 
 /**
- * Días hasta el examen, contados hasta el primer día del mes elegido (aproximado: el ICFES
- * publica la fecha exacta). null si no hay fecha o ya pasó.
+ * Días hasta el examen: hasta la fecha oficial del ICFES si ya la publicó y, si no, hasta el primer
+ * día del mes elegido (aproximado). null si no hay fecha o ya pasó.
  */
 export function daysUntilExam(id: string | undefined, now: Date = new Date()): number | null {
   if (!id || id === "nose") return null;
-  const [y, mm] = windowStart(id);
+  const f = examDateParts(id);
   const [ty, tm, td] = bogotaDateString(now).split("-").map(Number) as [number, number, number];
-  const days = Math.round((Date.UTC(y, mm - 1, 1) - Date.UTC(ty, tm - 1, td)) / 86400000);
+  const days = Math.round((Date.UTC(f.year, f.month - 1, f.day) - Date.UTC(ty, tm - 1, td)) / 86400000);
   return days > 0 ? days : null;
 }

@@ -90,8 +90,8 @@ T("onboarding: rango, carrera, meta, fecha, minutos, momento y mini prueba", asy
   await shot(page, "02-meta-paso2-carrera-meta");
   await cont().click();
   await page.getByRole("heading", { name: "¿Cuándo presentas el ICFES?" }).waitFor();
-  check("paso 3: próximas fechas (marzo y julio-agosto de 2027)", (await page.getByRole("radio", { name: /Marzo de 2027/ }).count()) === 1 && (await page.getByRole("radio", { name: /Julio\/agosto de 2027/ }).count()) === 1);
-  await page.getByRole("radio", { name: /Julio\/agosto de 2027/ }).click();
+  check("paso 3: próximas fechas oficiales (18 de abril y 22 de agosto de 2027)", (await page.getByRole("radio", { name: /18 de abril de 2027/ }).count()) === 1 && (await page.getByRole("radio", { name: /22 de agosto de 2027/ }).count()) === 1);
+  await page.getByRole("radio", { name: /22 de agosto de 2027/ }).click();
   await shot(page, "03-meta-paso3-fecha");
   await cont().click();
   await page.getByRole("radio", { name: /10\s*minutos/ }).click();
