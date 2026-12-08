@@ -1621,7 +1621,7 @@
     "difficulty": 1,
     "parte": 4,
     "stimulusId": "ing-st-v3-p4-bogota",
-    "enunciado": "Espacio (1): «…my cousin Laura and I ___ the cable car to Monserrate.»",
+    "enunciado": "Espacio (1): «…my cousin Andrés and I ___ the cable car to Monserrate.»",
     "options": [
       {
         "id": "a",
@@ -1965,15 +1965,15 @@
       },
       {
         "id": "c",
-        "text": "To ask Sofía to move the party to another day.",
+        "text": "To ask Mateo to move the party to another day.",
         "trampa": "no-responde",
         "porQueNo": "No pide cambiar la fecha; propone llegar tarde."
       },
       {
         "id": "d",
-        "text": "To invite Sofía to her grandmother's lunch.",
+        "text": "To invite Mateo to her grandmother's lunch.",
         "trampa": "confunde-conceptos",
-        "porQueNo": "El almuerzo es de su abuela; no invita a Sofía a ir."
+        "porQueNo": "El almuerzo es de su abuela; no invita a Mateo a ir."
       }
     ],
     "answer": "a",
@@ -2035,13 +2035,13 @@
         "id": "a",
         "text": "She lives in another country.",
         "trampa": "fuera-de-contexto",
-        "porQueNo": "El texto dice que el almuerzo es en la ciudad y Camila lo atenderá."
+        "porQueNo": "El texto no dice dónde vive su abuela."
       },
       {
         "id": "b",
-        "text": "She is angry with Sofía's family.",
+        "text": "She is angry with Mateo's family.",
         "trampa": "fuera-de-contexto",
-        "porQueNo": "No hay ninguna relación con la familia de Sofía."
+        "porQueNo": "No hay ninguna relación con la familia de Mateo."
       },
       {
         "id": "c",
@@ -2068,7 +2068,7 @@
     "difficulty": 3,
     "parte": 6,
     "stimulusId": "ing-st-v3-p6-camila",
-    "enunciado": "What is true about Camila's gift for Sofía?",
+    "enunciado": "What is true about Camila's gift for Mateo?",
     "options": [
       {
         "id": "a",
@@ -2078,17 +2078,17 @@
       },
       {
         "id": "b",
-        "text": "It is already bought, but Sofía does not know what it is."
+        "text": "It is already bought, but Mateo does not know what it is."
       },
       {
         "id": "c",
         "text": "Camila will give it at her grandmother's lunch.",
         "trampa": "fuera-de-contexto",
-        "porQueNo": "Se la dará a Sofía; el almuerzo es otro evento."
+        "porQueNo": "Se la dará a Mateo; el almuerzo es otro evento."
       },
       {
         "id": "d",
-        "text": "Sofía has chosen it with Camila.",
+        "text": "Mateo has chosen it with Camila.",
         "trampa": "dato-equivocado",
         "porQueNo": "Camila dice que no le va a contar qué es."
       }
