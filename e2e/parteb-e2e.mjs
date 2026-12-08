@@ -50,9 +50,9 @@ const tests = {
     check("hora sugerida según el momento (bus 06:30)", (await page.getByLabel("Hora del recordatorio diario").inputValue()) === "06:30");
     await page.getByLabel("Hora del recordatorio diario").fill("19:15");
     const d = await dl(page, "ics-diario");
-    check("recordatorio diario .ics válido", d.name.endsWith(".ics") && /BEGIN:VCALENDAR[\s\S]*DTSTART;TZID=America\/Bogota:\d{8}T191500\r\nDURATION:PT10M\r\nRRULE:FREQ=DAILY;UNTIL=20270701T045900Z[\s\S]*END:VCALENDAR/.test(d.text), d.text.replace(/[\s\S]*END:VTIMEZONE/, "").slice(0, 400));
+    check("recordatorio diario .ics válido", d.name.endsWith(".ics") && /BEGIN:VCALENDAR[\s\S]*DTSTART;TZID=America\/Bogota:\d{8}T191500\r\nDURATION:PT10M\r\nRRULE:FREQ=DAILY;UNTIL=20270822T045900Z[\s\S]*END:VCALENDAR/.test(d.text), d.text.replace(/[\s\S]*END:VTIMEZONE/, "").slice(0, 400));
     const e = await dl(page, "ics-examen");
-    check("examen .ics de día completo con aviso de 30 días", /DTSTART;VALUE=DATE:20270701/.test(e.text) && /TRIGGER:-P30D/.test(e.text) && /confirma la fecha/i.test(e.text), e.text.slice(0, 400));
+    check("examen .ics de día completo con aviso de 30 días", /DTSTART;VALUE=DATE:20270822/.test(e.text) && /TRIGGER:-P30D/.test(e.text) && /22 de agosto de 2027/i.test(e.text), e.text.slice(0, 400));
     check("líneas CRLF y <= 75 bytes", e.text.split("\r\n").every(l => Buffer.byteLength(l) <= 75));
     await card.scrollIntoViewIfNeeded();
     await shot(page, "01-inicio-calendario", false);
@@ -68,7 +68,7 @@ const tests = {
     check("fechas oficiales 2026", /26 de julio de 2026/.test(await page.getByTestId("fechas-A-2026").innerText()) && /15 de marzo de 2026/.test(await page.getByTestId("fechas-B-2026").innerText()));
     const links = await page.locator("a[href*='icfes.gov.co']").count();
     check("cita fuentes de icfes.gov.co", links >= 6, String(links));
-    check("revisado con fecha", (await page.getByText(/Revisado el 19 de octubre de 2026/).count()) === 1);
+    check("revisado con fecha", (await page.getByText(/Revisado el 8 de diciembre de 2026/).count()) >= 1);
     check("sin examen elegido: lleva a elegir fecha", (await page.getByRole("link", { name: /Elegir mi fecha|elige/i }).count()) >= 1 || (await page.getByTestId("ics-examen").count()) === 0);
     await shot(page, "02-cuando-y-cuanto-cuesta");
     await c.close();
@@ -94,7 +94,7 @@ const tests = {
     check("nota de validación (221 preguntas)", /221 preguntas/.test(await page.getByTestId("nota-tipo").innerText()));
     await page.getByRole("radio", { name: /Pre Saber/ }).click();
     check("nota Pre Saber", /mismo día que el Saber 11/.test(await page.getByTestId("nota-tipo").innerText()));
-    await page.getByRole("radio", { name: /Julio\/agosto de 2027/ }).click();
+    await page.getByRole("radio", { name: /22 de agosto de 2027/ }).click();
     await shot(page, "04-meta-tipo-examen");
     await cont().click();
     await page.getByRole("radio", { name: /10\s*minutos/ }).click();

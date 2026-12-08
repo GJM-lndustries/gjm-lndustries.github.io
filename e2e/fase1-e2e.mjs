@@ -298,7 +298,7 @@ for (const width of [1280, 1440]) {
     await page.goto(BASE + "/inicio", { waitUntil: "networkidle" });
     const bar = page.getByTestId("barra-escritorio");
     await bar.getByTestId("header-countdown").waitFor();
-    check(`${width}: «Faltan 257 días para el ICFES»`, /Faltan\s+257\s+días para el ICFES/.test(await bar.getByTestId("header-countdown").innerText()));
+    check(`${width}: «Faltan 309 días para el ICFES»`, /Faltan\s+309\s+días para el ICFES/.test(await bar.getByTestId("header-countdown").innerText()));
     check(`${width}: racha «2 días»`, /2\s*días/.test(await bar.getByTestId("header-streak").innerText()));
     check(`${width}: entrada de cuenta`, await bar.getByTestId("header-account").isVisible());
     const main = await page.getByTestId("reto-boton").boundingBox();
@@ -334,7 +334,7 @@ T("móvil: encabezado compacto y cuenta regresiva dentro de /inicio", async () =
   const { c, page } = await ctx({ time: "2026-10-17T18:00:00-05:00", progress: BARRA_P });
   await page.goto(BASE + "/inicio", { waitUntil: "networkidle" });
   await page.locator("main header").getByTestId("header-countdown").waitFor();
-  check("móvil: cuenta regresiva en /inicio", /Faltan\s+257\s+días/.test(await page.locator("main header").getByTestId("header-countdown").innerText()));
+  check("móvil: cuenta regresiva en /inicio", /Faltan\s+309\s+días/.test(await page.locator("main header").getByTestId("header-countdown").innerText()));
   check("móvil: encabezado sin cuenta regresiva", (await page.locator("body > div header.fixed").getByTestId("header-countdown").count()) === 0);
   check("móvil: llama y cuenta en el encabezado", (await page.locator("header.fixed").getByTestId("header-streak").count()) === 1 && (await page.locator("header.fixed").getByTestId("header-account").count()) === 1);
   await shot(page, "23-movil-inicio");
