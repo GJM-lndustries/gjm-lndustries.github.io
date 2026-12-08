@@ -22,6 +22,28 @@ function isObj(v: unknown): v is Record<string, unknown> {
   return typeof v === "object" && v !== null && !Array.isArray(v);
 }
 
+/** Largo mínimo del texto alternativo: obliga a describir la figura, no a rotularla. */
+export const MIN_ALT_CHARS = 60;
+
+/**
+ * Revisa una figura SVG: alt obligatorio y descriptivo, SVG autocontenido y sin nada ejecutable
+ * ni recursos externos (se muestra como <img>, pero igual no debe traer scripts ni enlaces).
+ */
+export function validateFigure(f: unknown, where: string): string[] {
+  const errors: string[] = [];
+  if (!isObj(f)) return [`${where}: "figure" no es un objeto`];
+  if (!nonEmpty(f.alt)) errors.push(`${where}: la figura necesita texto alternativo ("alt")`);
+  else if (f.alt.trim().length < MIN_ALT_CHARS) errors.push(`${where}: el "alt" de la figura es muy corto (mínimo ${MIN_ALT_CHARS} caracteres; describe la figura)`);
+  if (!nonEmpty(f.svg)) return [...errors, `${where}: la figura necesita "svg"`];
+  const svg = f.svg;
+  if (!/^\s*<svg\b[^>]*\bxmlns="http:\/\/www\.w3\.org\/2000\/svg"/.test(svg)) errors.push(`${where}: el SVG debe empezar con <svg xmlns="http://www.w3.org/2000/svg" …>`);
+  if (!/<svg\b[^>]*\bviewBox="[\d.\s-]+"/.test(svg)) errors.push(`${where}: el SVG necesita viewBox (así se ajusta al ancho)`);
+  if (/<svg\b[^>]*\b(width|height)="\d/.test(svg.slice(0, svg.indexOf(">") + 1))) errors.push(`${where}: el SVG no debe fijar width/height (debe ser responsivo)`);
+  if (/<\s*(script|foreignObject|image|iframe|use|style)\b/i.test(svg)) errors.push(`${where}: el SVG tiene etiquetas no permitidas`);
+  if (/\son[a-z]+\s*=|javascript:|href\s*=|url\(\s*['"]?(?!#)/i.test(svg)) errors.push(`${where}: el SVG tiene eventos, enlaces o recursos externos`);
+  return errors;
+}
+
 function nonEmpty(v: unknown): v is string {
   return typeof v === "string" && v.trim().length > 0;
 }
@@ -43,6 +65,7 @@ export function validateBank(files: BankFile[], stimuli: unknown[]): string[] {
     else stimulusIds.add(s.id);
     if (!AREA_IDS.includes(s.area as AreaId)) errors.push(`${where}: área inválida "${String(s.area)}"`);
     if (!nonEmpty(s.text)) errors.push(`${where}: falta "text"`);
+    if (s.figure !== undefined) errors.push(...validateFigure(s.figure, `${where}.figure`));
   });
 
   const seen = new Map<string, string>();
@@ -68,6 +91,7 @@ export function validateBank(files: BankFile[], stimuli: unknown[]): string[] {
         errors.push(`${where}: "source" debe ser "original" o "proicfes-lecciones"`);
       }
       if (typeof q.reviewed !== "boolean") errors.push(`${where}: "reviewed" debe ser true/false`);
+      if (q.figure !== undefined) errors.push(...validateFigure(q.figure, `${where}.figure`));
       if (q.stimulusId !== undefined) {
         if (!nonEmpty(q.stimulusId) || !stimulusIds.has(q.stimulusId)) {
           errors.push(`${where}: stimulusId "${String(q.stimulusId)}" no existe en stimuli.json`);
@@ -106,6 +130,7 @@ export function validateBank(files: BankFile[], stimuli: unknown[]): string[] {
           errors.push(`${where}: la opción ${j} necesita "id" y "text"`);
           return;
         }
+        if (o.figure !== undefined) errors.push(...validateFigure(o.figure, `${where} opción ${String(o.id)}`));
         if (o.trampa !== undefined && !(String(o.trampa) in TRAPS)) errors.push(`${where}: trampa inválida "${String(o.trampa)}" en la opción ${String(o.id)}`);
         if (o.trampa !== undefined && !nonEmpty(o.porQueNo)) errors.push(`${where}: la opción ${String(o.id)} tiene trampa pero no "porQueNo"`);
         if ((o.trampa !== undefined || o.porQueNo !== undefined) && o.id === q.answer) errors.push(`${where}: la respuesta correcta no lleva trampa`);

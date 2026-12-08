@@ -65,9 +65,22 @@ export const TRAPS: Record<TrapType, { nombre: string; idea: string }> = {
   "palabra-parecida": { nombre: "Palabra parecida", idea: "Se parece en forma o en tema a la correcta, pero no significa lo que se necesita." },
 };
 
+/**
+ * Figura vectorial propia de ProICFES (gráfica, modelo, diagrama, cartel).
+ * `svg` es un documento SVG completo (con xmlns y viewBox) sin scripts ni recursos externos;
+ * `alt` es obligatorio: describe la figura con los datos que hacen falta para resolver la pregunta
+ * (lo que lee un lector de pantalla). Se muestra como imagen que se ajusta al ancho del celular.
+ */
+export interface Figure {
+  svg: string;
+  alt: string;
+}
+
 export interface QuestionOption {
   id: string;
   text: string;
+  /** Figura opcional dentro de la opción (por ejemplo «¿cuál gráfica describe…?»). */
+  figure?: Figure;
   /** Inglés parte 1: palabra usada en el ejemplo resuelto; se muestra pero no se puede elegir. */
   ejemplo?: boolean;
   /** Distractores: tipo de trampa. */
@@ -106,6 +119,8 @@ export interface Question {
   /** Matemáticas: categoría de contenido. */
   categoria?: CategoriaMat;
   enunciado: string;
+  /** Figura opcional del enunciado (se muestra bajo el texto de la pregunta). */
+  figure?: Figure;
   options: QuestionOption[];
   /** id de la opción correcta */
   answer: string;
@@ -122,6 +137,8 @@ export interface Stimulus {
   title?: string;
   /** Texto en Markdown sencillo: párrafos, **negrita** y tablas con | */
   text: string;
+  /** Figura opcional del estímulo (se muestra bajo el texto). */
+  figure?: Figure;
 }
 
 export const AREA_IDS: AreaId[] = [

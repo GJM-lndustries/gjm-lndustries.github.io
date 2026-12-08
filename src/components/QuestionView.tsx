@@ -10,6 +10,7 @@ import {
 } from "@/data/questions";
 import { TRAPS } from "@/data/questions/types";
 import RichText from "./RichText";
+import FigureView from "./FigureView";
 import AreaIcon from "@/components/AreaIcon";
 import { haptic } from "@/lib/feedback";
 
@@ -77,6 +78,7 @@ export default function QuestionView({
             {stimulus.title ?? "Lee este texto:"}
           </p>
           <RichText text={stimulus.text} className="text-sm text-foreground" />
+          {stimulus.figure && <FigureView figure={stimulus.figure} className="mt-3" />}
         </section>
       )}
 
@@ -84,6 +86,7 @@ export default function QuestionView({
         <p className="text-sm font-semibold text-foreground leading-relaxed">
           <RichText text={question.enunciado} inline />
         </p>
+        {question.figure && <FigureView figure={question.figure} className="mt-3" />}
       </div>
 
       <div
@@ -137,7 +140,14 @@ export default function QuestionView({
               >
                 {option.id.toUpperCase()}
               </span>
-              <span className="text-sm">{option.text}</span>
+              {option.figure ? (
+                <span className="flex min-w-0 flex-1 flex-col gap-2">
+                  <span className="text-sm">{option.text}</span>
+                  <FigureView figure={option.figure} compact />
+                </span>
+              ) : (
+                <span className="text-sm">{option.text}</span>
+              )}
               {markCorrect && (
                 <CheckCircle2
                   className="anim-pop w-5 h-5 text-green-500 ml-auto flex-shrink-0"
