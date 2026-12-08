@@ -187,5 +187,41 @@
     "area": "ingles",
     "title": "Parte 7 · The river of five colours",
     "text": "Lee el texto y elige la palabra correcta para cada espacio.\n\n**The river of five colours**\n\nCaño Cristales is a river in the Serranía de La Macarena, in Meta. Between July and November, plants **(1)** ___ grow on the rocks turn the water red, yellow, green and blue. Visitors **(2)** ___ follow the rules of the park: for example, they cannot swim in some areas or use sunscreen in the water. If tourists respect these rules, the river **(3)** ___ stay beautiful for many years."
+  },
+  {
+    "id": "mat-st-v3-deportes",
+    "area": "matematicas",
+    "title": "Deporte favorito en el grado 11",
+    "text": "En un colegio de Ibagué se le preguntó a 80 estudiantes de grado 11 cuál es su deporte favorito. Los resultados fueron:\n\n| Deporte | Estudiantes |\n|---|---|\n| Fútbol | 32 |\n| Baloncesto | 20 |\n| Voleibol | 16 |\n| Natación | 12 |"
+  },
+  {
+    "id": "mat-st-v3-alturas",
+    "area": "matematicas",
+    "title": "Estaturas de un equipo de voleibol",
+    "text": "El profesor de educación física midió a 30 estudiantes que probaron para el equipo de voleibol y organizó las estaturas por intervalos:\n\n| Estatura (cm) | Número de estudiantes |\n|---|---|\n| De 150 a menos de 155 | 4 |\n| De 155 a menos de 160 | 9 |\n| De 160 a menos de 165 | 12 |\n| De 165 a menos de 170 | 5 |"
+  },
+  {
+    "id": "mat-st-v3-ingresos",
+    "area": "matematicas",
+    "title": "Ingresos mensuales de cinco familias",
+    "text": "Un alcalde presenta los ingresos mensuales de cinco familias de un barrio:\n\n| Familia | Ingreso mensual |\n|---|---|\n| 1 | $800.000 |\n| 2 | $900.000 |\n| 3 | $1.000.000 |\n| 4 | $1.100.000 |\n| 5 | $6.200.000 |\n\nEl alcalde dice: «El ingreso promedio del barrio es de $2.000.000»."
+  },
+  {
+    "id": "mat-st-v3-edades",
+    "area": "matematicas",
+    "title": "Edades de un grupo de teatro",
+    "text": "Estas son las edades de los 8 integrantes de un grupo de teatro juvenil de Pasto: 15, 16, 15, 18, 17, 19, 16 y 20 años."
+  },
+  {
+    "id": "cn-st-v3-ph",
+    "area": "ciencias-naturales",
+    "title": "pH de algunas sustancias",
+    "text": "| Sustancia | pH |\n|---|---|\n| Jugo gástrico | 2 |\n| Vinagre | 3 |\n| Agua pura | 7 |\n| Leche de magnesia | 10 |"
+  },
+  {
+    "id": "cn-st-v3-solub",
+    "area": "ciencias-naturales",
+    "title": "Solubilidad de una sal en 100 mL de agua",
+    "text": "Un grupo de estudiantes midió cuántos gramos de una misma sal se disuelven como máximo en 100 mL de agua, a diferentes temperaturas:\n\n| Temperatura (°C) | Gramos que se disuelven |\n|---|---|\n| 30 | 9 |\n| 50 | 14 |\n| 70 | 20 |"
   }
 ]

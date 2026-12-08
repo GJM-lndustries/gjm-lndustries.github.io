@@ -26,9 +26,9 @@ export const DIFFICULTY_LABEL: Record<1 | 2 | 3, string> = {
  * bank.test.ts comprueba que coincida con los JSON (actualízalo al agregar preguntas).
  */
 export const BANK_COUNTS: Record<AreaId, number> = {
-  matematicas: 48,
+  matematicas: 81,
   "lectura-critica": 37,
-  "ciencias-naturales": 44,
+  "ciencias-naturales": 77,
   "sociales-ciudadanas": 45,
   ingles: 33,
 };

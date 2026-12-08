@@ -158,7 +158,7 @@
     "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
     "difficulty": 2,
     "categoria": "Estadística",
-    "enunciado": "Una gráfica de barras muestra el número de usuarios de 4 medios de transporte: Bicicleta=225, Automóvil=300, Tren=100, Metro=275. ¿Cuáles medios de transporte tienen un número de usuarios superior a la mediana de los 4 valores?",
+    "enunciado": "La gráfica de barras muestra el número de usuarios de 4 medios de transporte. ¿Cuáles medios de transporte tienen un número de usuarios superior a la mediana de los 4 valores?",
     "options": [
       {
         "id": "a",
@@ -187,7 +187,11 @@
     "explanation": "Ordenamos: 100, 225, 275, 300. La mediana de 4 datos es el promedio de los dos del medio: (225+275)/2 = 250. Los que superan 250 son: Automóvil (300) y Metro (275).",
     "tip": "Para la mediana de un número par de datos, promedia los dos del centro.",
     "source": "proicfes-lecciones",
-    "reviewed": false
+    "reviewed": false,
+    "figure": {
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" font-family=\"Arial, Helvetica, sans-serif\"><rect width=\"320\" height=\"210\" fill=\"#ffffff\"/><line x1=\"48\" y1=\"14\" x2=\"48\" y2=\"176\" stroke=\"#14274e\" stroke-width=\"1.5\"/><line x1=\"48\" y1=\"176\" x2=\"310\" y2=\"176\" stroke=\"#14274e\" stroke-width=\"1.5\"/><text x=\"179\" y=\"204\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#14274e\">Medio de transporte</text><text x=\"11\" y=\"95\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#14274e\" transform=\"rotate(-90 11 95.0)\">Usuarios</text><line x1=\"45\" y1=\"176\" x2=\"48\" y2=\"176\" stroke=\"#14274e\" stroke-width=\"1.5\"/><text x=\"42\" y=\"180\" font-size=\"10\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#14274e\">0</text><line x1=\"48\" y1=\"176\" x2=\"310\" y2=\"176\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"152.857\" x2=\"48\" y2=\"152.857\" stroke=\"#14274e\" stroke-width=\"1.5\"/><text x=\"42\" y=\"156.857\" font-size=\"10\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#14274e\">50</text><line x1=\"48\" y1=\"152.857\" x2=\"310\" y2=\"152.857\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"129.714\" x2=\"48\" y2=\"129.714\" stroke=\"#14274e\" stroke-width=\"1.5\"/><text x=\"42\" y=\"133.714\" font-size=\"10\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#14274e\">100</text><line x1=\"48\" y1=\"129.714\" x2=\"310\" y2=\"129.714\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"106.571\" x2=\"48\" y2=\"106.571\" stroke=\"#14274e\" stroke-width=\"1.5\"/><text x=\"42\" y=\"110.571\" font-size=\"10\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#14274e\">150</text><line x1=\"48\" y1=\"106.571\" x2=\"310\" y2=\"106.571\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"83.4286\" x2=\"48\" y2=\"83.4286\" stroke=\"#14274e\" stroke-width=\"1.5\"/><text x=\"42\" y=\"87.4286\" font-size=\"10\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#14274e\">200</text><line x1=\"48\" y1=\"83.4286\" x2=\"310\" y2=\"83.4286\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"60.2857\" x2=\"48\" y2=\"60.2857\" stroke=\"#14274e\" stroke-width=\"1.5\"/><text x=\"42\" y=\"64.2857\" font-size=\"10\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#14274e\">250</text><line x1=\"48\" y1=\"60.2857\" x2=\"310\" y2=\"60.2857\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"37.1429\" x2=\"48\" y2=\"37.1429\" stroke=\"#14274e\" stroke-width=\"1.5\"/><text x=\"42\" y=\"41.1429\" font-size=\"10\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#14274e\">300</text><line x1=\"48\" y1=\"37.1429\" x2=\"310\" y2=\"37.1429\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><line x1=\"45\" y1=\"14\" x2=\"48\" y2=\"14\" stroke=\"#14274e\" stroke-width=\"1.5\"/><text x=\"42\" y=\"18\" font-size=\"10\" text-anchor=\"end\" font-weight=\"normal\" fill=\"#14274e\">350</text><line x1=\"48\" y1=\"14\" x2=\"310\" y2=\"14\" stroke=\"#e5e7eb\" stroke-width=\"0.8\"/><rect x=\"61.1\" y=\"71.8571\" width=\"39.3\" height=\"104.143\" rx=\"0\" fill=\"#93c5fd\" stroke=\"#14274e\" stroke-width=\"1.2\"/><text x=\"80.75\" y=\"67.8571\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#14274e\">225</text><text x=\"80.75\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#14274e\">Bicicleta</text><rect x=\"126.6\" y=\"37.1429\" width=\"39.3\" height=\"138.857\" rx=\"0\" fill=\"#93c5fd\" stroke=\"#14274e\" stroke-width=\"1.2\"/><text x=\"146.25\" y=\"33.1429\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#14274e\">300</text><text x=\"146.25\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#14274e\">Automóvil</text><rect x=\"192.1\" y=\"129.714\" width=\"39.3\" height=\"46.2857\" rx=\"0\" fill=\"#93c5fd\" stroke=\"#14274e\" stroke-width=\"1.2\"/><text x=\"211.75\" y=\"125.714\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#14274e\">100</text><text x=\"211.75\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#14274e\">Tren</text><rect x=\"257.6\" y=\"48.7143\" width=\"39.3\" height=\"127.286\" rx=\"0\" fill=\"#93c5fd\" stroke=\"#14274e\" stroke-width=\"1.2\"/><text x=\"277.25\" y=\"44.7143\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#14274e\">275</text><text x=\"277.25\" y=\"190\" font-size=\"10\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#14274e\">Metro</text></svg>",
+      "alt": "Gráfica de barras con el número de usuarios de cuatro medios de transporte. Bicicleta: 225 usuarios. Automóvil: 300. Tren: 100. Metro: 275. El eje vertical va de 0 a 350 de 50 en 50."
+    }
   },
   {
     "id": "math-4-q1",
@@ -1835,6 +1839,1264 @@
     "answer": "d",
     "explanation": "Por 6 meses: 20.000 × 6 + 50.000 = $170.000; por 3 meses: $110.000. El doble de 110.000 sería 220.000, así que no es el doble: el pago inicial no se duplica.",
     "tip": "En una función lineal con término fijo, duplicar la variable no duplica el resultado.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-001",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 1,
+    "categoria": "Estadística",
+    "enunciado": "Los puntajes de Laura en cinco simulacros de Matemáticas fueron 52, 60, 58, 64 y 71. ¿Cuál fue su promedio?",
+    "options": [
+      {
+        "id": "a",
+        "text": "60",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es la mediana (el dato del centro al ordenar), no el promedio."
+      },
+      {
+        "id": "b",
+        "text": "58",
+        "trampa": "error-calculo",
+        "porQueNo": "Sale de dividir una suma equivocada; la suma correcta es 305."
+      },
+      {
+        "id": "c",
+        "text": "61"
+      },
+      {
+        "id": "d",
+        "text": "71",
+        "trampa": "no-responde",
+        "porQueNo": "Es el puntaje más alto, no el promedio de los cinco."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Se suman los cinco puntajes: 52 + 60 + 58 + 64 + 71 = 305, y se divide entre 5: 305 ÷ 5 = 61.",
+    "tip": "El promedio se calcula sumando todos los datos y dividiendo entre cuántos son.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-002",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Estadística",
+    "enunciado": "En una bolsa hay 3 balotas rojas, 5 azules y 2 amarillas, todas del mismo tamaño. Si se saca una al azar, ¿cuál es la probabilidad de que NO sea roja?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3/10",
+        "trampa": "lectura-literal",
+        "porQueNo": "Es la probabilidad de que SÍ sea roja; la pregunta pide la contraria."
+      },
+      {
+        "id": "b",
+        "text": "7/3",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Compara no rojas con rojas; una probabilidad compara con el total de balotas."
+      },
+      {
+        "id": "c",
+        "text": "1/2",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Cuenta solo las azules (5 de 10) y olvida las amarillas."
+      },
+      {
+        "id": "d",
+        "text": "7/10"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Hay 10 balotas y 3 son rojas, así que 10 − 3 = 7 no son rojas. La probabilidad es 7/10. También se puede calcular como 1 − 3/10.",
+    "tip": "Para «no ocurre», resta de 1 la probabilidad de que sí ocurra.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-003",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 1,
+    "categoria": "Estadística",
+    "stimulusId": "mat-st-v3-deportes",
+    "enunciado": "¿Qué porcentaje de los estudiantes encuestados prefiere voleibol o natación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "28 %",
+        "trampa": "error-calculo",
+        "porQueNo": "28 es la suma de estudiantes (16 + 12), no un porcentaje."
+      },
+      {
+        "id": "b",
+        "text": "35 %"
+      },
+      {
+        "id": "c",
+        "text": "20 %",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Es el porcentaje de voleibol solo (16 de 80); falta sumar natación."
+      },
+      {
+        "id": "d",
+        "text": "40 %",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Es el porcentaje del fútbol (32 de 80)."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Voleibol y natación suman 16 + 12 = 28 estudiantes. 28 de 80 es 28 ÷ 80 = 0,35, es decir, 35 %.",
+    "tip": "Un porcentaje compara una parte con el total, no con 100 estudiantes.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-004",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 2,
+    "categoria": "Estadística",
+    "stimulusId": "mat-st-v3-edades",
+    "enunciado": "¿Cuál es la mediana de las edades del grupo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "16,5 años"
+      },
+      {
+        "id": "b",
+        "text": "17 años",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es el promedio de las edades; la mediana es el valor central al ordenar."
+      },
+      {
+        "id": "c",
+        "text": "16 años",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Toma uno solo de los dos datos centrales; con 8 datos hay que promediar los dos."
+      },
+      {
+        "id": "d",
+        "text": "17,5 años",
+        "trampa": "error-calculo",
+        "porQueNo": "Es el punto medio entre la menor y la mayor edad (15 y 20), no entre los datos centrales."
+      }
+    ],
+    "answer": "a",
+    "explanation": "Ordenadas: 15, 15, 16, 16, 17, 18, 19, 20. Con 8 datos, la mediana es el promedio de los dos centrales (16 y 17): (16 + 17) ÷ 2 = 16,5.",
+    "tip": "Con una cantidad par de datos, la mediana es el promedio de los dos del centro.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-005",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 3,
+    "categoria": "Estadística",
+    "enunciado": "El grado 11-A tiene 20 estudiantes y un promedio de 3,8 en Matemáticas. El grado 11-B tiene 30 estudiantes y un promedio de 4,2. ¿Cuál es el promedio de los 50 estudiantes juntos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "4,00",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Promedia los dos promedios sin tener en cuenta que 11-B tiene más estudiantes."
+      },
+      {
+        "id": "b",
+        "text": "4,04"
+      },
+      {
+        "id": "c",
+        "text": "4,20",
+        "trampa": "no-responde",
+        "porQueNo": "Es el promedio solo de 11-B; los 20 estudiantes de 11-A también cuentan."
+      },
+      {
+        "id": "d",
+        "text": "3,90",
+        "trampa": "error-calculo",
+        "porQueNo": "Pesa más a 11-A, que tiene menos estudiantes, y por eso queda por debajo de 4."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Suma total de notas: 20 × 3,8 = 76 y 30 × 4,2 = 126, que da 202. Se divide entre los 50 estudiantes: 202 ÷ 50 = 4,04. Queda más cerca de 4,2 porque 11-B tiene más estudiantes.",
+    "tip": "Para combinar promedios de grupos de distinto tamaño, suma los totales y divide entre el total de datos.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-006",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 1,
+    "categoria": "Estadística",
+    "enunciado": "En un diagrama circular de 360° que muestra cómo llegan 400 personas a un evento, el sector «Bus» mide 90°. ¿Cuántas personas llegan en bus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "100 personas"
+      },
+      {
+        "id": "b",
+        "text": "90 personas",
+        "trampa": "lectura-literal",
+        "porQueNo": "Toma los grados como si fueran personas; hay que convertir el ángulo en parte del total."
+      },
+      {
+        "id": "c",
+        "text": "25 personas",
+        "trampa": "dato-equivocado",
+        "porQueNo": "25 % es la parte del círculo, pero se debe aplicar a las 400 personas."
+      },
+      {
+        "id": "d",
+        "text": "360 personas",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "360° es el círculo completo, que representa a todas las personas, no a las del bus."
+      }
+    ],
+    "answer": "a",
+    "explanation": "90° de 360° es la cuarta parte del círculo (90 ÷ 360 = 1/4). La cuarta parte de 400 personas es 100.",
+    "tip": "Un sector circular es una fracción de 360°; aplica esa fracción al total.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-007",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Estadística",
+    "enunciado": "Se lanza una moneda y un dado de seis caras. ¿Cuál es la probabilidad de obtener cara en la moneda y un número mayor que 4 en el dado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "5/6",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Suma las probabilidades (1/2 + 1/3); cuando se piden los dos sucesos a la vez se multiplican."
+      },
+      {
+        "id": "b",
+        "text": "1/3",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Es la probabilidad del dado solo (5 o 6); falta la moneda."
+      },
+      {
+        "id": "c",
+        "text": "1/6"
+      },
+      {
+        "id": "d",
+        "text": "1/12",
+        "trampa": "error-calculo",
+        "porQueNo": "Cuenta solo un número del dado (1/6) en vez de dos (5 y 6)."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Cara: 1/2. Mayor que 4 en el dado: 5 o 6, que es 2/6 = 1/3. Los sucesos son independientes, así que se multiplica: 1/2 × 1/3 = 1/6.",
+    "tip": "Sucesos independientes que deben ocurrir a la vez: multiplica sus probabilidades.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-008",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Plantea y ejecuta estrategias de conteo para resolver problemas en contextos cotidianos.",
+    "difficulty": 1,
+    "categoria": "Estadística",
+    "enunciado": "Un restaurante del centro ofrece un almuerzo con 3 sopas, 4 platos fuertes y 2 jugos. Si cada almuerzo lleva una sopa, un plato fuerte y un jugo, ¿cuántos almuerzos distintos se pueden armar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "9",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Suma las opciones (3 + 4 + 2); las opciones se combinan, por eso se multiplican."
+      },
+      {
+        "id": "b",
+        "text": "12",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Multiplica solo la sopa por el plato (3 × 4) y olvida el jugo."
+      },
+      {
+        "id": "c",
+        "text": "14",
+        "trampa": "error-calculo",
+        "porQueNo": "Es 3 × 4 + 2: multiplica dos grupos y suma el tercero."
+      },
+      {
+        "id": "d",
+        "text": "24"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Por el principio de la multiplicación: 3 sopas × 4 platos fuertes × 2 jugos = 24 almuerzos distintos.",
+    "tip": "Si se elige una cosa de cada grupo, multiplica el número de opciones de cada grupo.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-009",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Plantea y ejecuta estrategias de conteo para resolver problemas en contextos cotidianos.",
+    "difficulty": 3,
+    "categoria": "Estadística",
+    "enunciado": "Cuatro amigos, Camila, Andrés, Lucía y Mateo, se sientan en cuatro sillas puestas en fila. Camila y Andrés quieren quedar uno al lado del otro. ¿De cuántas maneras se pueden sentar los cuatro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "24",
+        "trampa": "extremo",
+        "porQueNo": "Es el total de formas sin ninguna condición (4 × 3 × 2 × 1)."
+      },
+      {
+        "id": "b",
+        "text": "6",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Tiene en cuenta el bloque de Camila y Andrés, pero no que ellos dos pueden cambiar de lugar entre sí."
+      },
+      {
+        "id": "c",
+        "text": "12"
+      },
+      {
+        "id": "d",
+        "text": "8",
+        "trampa": "error-calculo",
+        "porQueNo": "Multiplica 4 × 2 y no cuenta las formas de ordenar a Lucía y Mateo con el bloque."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Se toma a Camila y Andrés como un bloque. Con el bloque, Lucía y Mateo hay 3 elementos, que se ordenan de 3 × 2 × 1 = 6 maneras. Dentro del bloque, Camila y Andrés se pueden ordenar de 2 maneras. Total: 6 × 2 = 12.",
+    "tip": "Cuando dos elementos deben ir juntos, trátalos como un bloque y luego multiplica por las formas de ordenar el bloque por dentro.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-010",
+    "area": "matematicas",
+    "competencia": "Argumentación",
+    "afirmacion": "Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas.",
+    "difficulty": 2,
+    "categoria": "Estadística",
+    "stimulusId": "mat-st-v3-ingresos",
+    "enunciado": "¿Cuál es el mejor argumento para mostrar que la conclusión del alcalde («la mayoría de las familias gana cerca de $2.000.000») no es correcta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El promedio está mal calculado, porque la suma de los ingresos no da $10.000.000.",
+        "trampa": "error-calculo",
+        "porQueNo": "La suma sí es $10.000.000 y el promedio sí es $2.000.000; el problema es qué tan representativo es."
+      },
+      {
+        "id": "b",
+        "text": "Cuatro de las cinco familias ganan $1.100.000 o menos, y un ingreso muy alto sube el promedio."
+      },
+      {
+        "id": "c",
+        "text": "La mediana es mayor que el promedio, así que el promedio es muy bajo.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "La mediana es $1.000.000, menor que el promedio."
+      },
+      {
+        "id": "d",
+        "text": "Con cinco familias no se puede calcular un promedio confiable de ingresos.",
+        "trampa": "extremo",
+        "porQueNo": "Siempre se puede calcular un promedio; el problema es que un dato extremo lo distorsiona."
+      }
+    ],
+    "answer": "b",
+    "explanation": "El promedio es 10.000.000 ÷ 5 = 2.000.000, bien calculado. Pero solo una familia gana más que eso ($6.200.000) y las otras cuatro ganan $1.100.000 o menos. Un dato muy alto sube el promedio; la mediana ($1.000.000) describe mejor al grupo.",
+    "tip": "Si hay un dato muy alejado de los demás, compara el promedio con la mediana.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-011",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 1,
+    "categoria": "Estadística",
+    "stimulusId": "mat-st-v3-alturas",
+    "enunciado": "¿Cuántos de los 30 estudiantes miden menos de 165 cm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "12",
+        "trampa": "lectura-literal",
+        "porQueNo": "Es el número de estudiantes del intervalo 160 a menos de 165, no de todos los anteriores."
+      },
+      {
+        "id": "b",
+        "text": "21",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Suma solo los dos intervalos de 155 a 165; falta el primero (150 a menos de 155)."
+      },
+      {
+        "id": "c",
+        "text": "30",
+        "trampa": "extremo",
+        "porQueNo": "Es el total de estudiantes, incluidos los 5 que miden 165 cm o más."
+      },
+      {
+        "id": "d",
+        "text": "25"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Miden menos de 165 cm los tres primeros intervalos: 4 + 9 + 12 = 25 estudiantes.",
+    "tip": "«Menos de» incluye todos los intervalos anteriores al límite.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-012",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 1,
+    "categoria": "Geometría",
+    "enunciado": "Don Hernán quiere cercar con alambre todo el borde de una huerta rectangular de 12 m de largo por 7 m de ancho. ¿Cuántos metros de alambre necesita para una vuelta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "38 m"
+      },
+      {
+        "id": "b",
+        "text": "84 m",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es el área (12 × 7), que mide la superficie y no el borde."
+      },
+      {
+        "id": "c",
+        "text": "19 m",
+        "trampa": "error-calculo",
+        "porQueNo": "Suma largo y ancho una sola vez; el borde tiene dos largos y dos anchos."
+      },
+      {
+        "id": "d",
+        "text": "31 m",
+        "trampa": "error-calculo",
+        "porQueNo": "Suma dos largos y un ancho (12 + 12 + 7); falta un ancho."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El perímetro es la suma de todos los lados: 12 + 7 + 12 + 7 = 38 m, o 2 × (12 + 7) = 38 m.",
+    "tip": "Cercar o bordear es perímetro; cubrir una superficie es área.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-013",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Geometría",
+    "enunciado": "Un terreno tiene forma de triángulo rectángulo con catetos de 9 m y 12 m. ¿Cuál es su perímetro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "54 m",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es el área (9 × 12 ÷ 2); el perímetro suma los tres lados."
+      },
+      {
+        "id": "b",
+        "text": "36 m"
+      },
+      {
+        "id": "c",
+        "text": "21 m",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Suma solo los dos catetos; falta la hipotenusa."
+      },
+      {
+        "id": "d",
+        "text": "33 m",
+        "trampa": "error-calculo",
+        "porQueNo": "Toma la hipotenusa como 12 en vez de calcularla con Pitágoras."
+      }
+    ],
+    "answer": "b",
+    "explanation": "La hipotenusa es √(9² + 12²) = √225 = 15 m. El perímetro es 9 + 12 + 15 = 36 m.",
+    "tip": "Con dos catetos, la hipotenusa sale de Pitágoras: c² = a² + b².",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-014",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Geometría",
+    "enunciado": "Una pizza mediana tiene 10 cm de radio. Usando π ≈ 3,14, ¿cuál es el área de su superficie?",
+    "options": [
+      {
+        "id": "a",
+        "text": "314 cm²"
+      },
+      {
+        "id": "b",
+        "text": "62,8 cm²",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es la longitud del borde (2 × π × r); el área usa el radio al cuadrado."
+      },
+      {
+        "id": "c",
+        "text": "31,4 cm²",
+        "trampa": "error-calculo",
+        "porQueNo": "Calcula π × 10 en vez de π × 10²."
+      },
+      {
+        "id": "d",
+        "text": "1.000 cm²",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Es r³, no el área del círculo."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El área del círculo es π × r² = 3,14 × 10 × 10 = 314 cm².",
+    "tip": "Área del círculo: π por el radio al cuadrado. Longitud de la circunferencia: 2 por π por el radio.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-015",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 2,
+    "categoria": "Geometría",
+    "enunciado": "En un mapa con escala 1 : 50.000, la distancia entre dos veredas mide 3 cm. ¿Cuál es la distancia real entre ellas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "15 km",
+        "trampa": "error-calculo",
+        "porQueNo": "Se pasó un lugar decimal al convertir centímetros a kilómetros."
+      },
+      {
+        "id": "b",
+        "text": "150 m",
+        "trampa": "error-calculo",
+        "porQueNo": "Convierte mal: 150.000 cm son 1.500 m, no 150 m."
+      },
+      {
+        "id": "c",
+        "text": "0,15 km",
+        "trampa": "error-calculo",
+        "porQueNo": "Se quedó corto por un lugar decimal en la conversión."
+      },
+      {
+        "id": "d",
+        "text": "1,5 km"
+      }
+    ],
+    "answer": "d",
+    "explanation": "La escala dice que 1 cm del mapa son 50.000 cm reales. Entonces 3 cm son 150.000 cm. Como 100.000 cm = 1 km, son 1,5 km.",
+    "tip": "Multiplica por el denominador de la escala y luego convierte las unidades paso a paso.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-016",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 1,
+    "categoria": "Geometría",
+    "enunciado": "Un triángulo isósceles tiene dos ángulos de 50° en la base. ¿Cuánto mide el ángulo del vértice, el que está entre los lados iguales?",
+    "options": [
+      {
+        "id": "a",
+        "text": "130°",
+        "trampa": "error-calculo",
+        "porQueNo": "Resta de 180° solo uno de los ángulos de la base; hay que restar los dos."
+      },
+      {
+        "id": "b",
+        "text": "50°",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Repite el ángulo de la base; el vértice es otro ángulo del triángulo."
+      },
+      {
+        "id": "c",
+        "text": "80°"
+      },
+      {
+        "id": "d",
+        "text": "100°",
+        "trampa": "error-calculo",
+        "porQueNo": "Es la suma de los dos ángulos de la base; el vértice es lo que falta para llegar a 180°."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Los tres ángulos de un triángulo suman 180°. Los dos de la base suman 100°, así que el del vértice mide 180° − 100° = 80°.",
+    "tip": "Los ángulos internos de un triángulo siempre suman 180°.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-017",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Geometría",
+    "enunciado": "Un tanque con forma de caja mide 40 cm de largo, 25 cm de ancho y 30 cm de alto. Si 1 litro equivale a 1.000 cm³, ¿cuántos litros de agua le caben cuando está lleno?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3 litros",
+        "trampa": "error-calculo",
+        "porQueNo": "Se equivocó al pasar de cm³ a litros: 30.000 cm³ no son 3 litros."
+      },
+      {
+        "id": "b",
+        "text": "300 litros",
+        "trampa": "error-calculo",
+        "porQueNo": "Se equivocó al pasar de cm³ a litros: 30.000 cm³ no son 300 litros."
+      },
+      {
+        "id": "c",
+        "text": "30 litros"
+      },
+      {
+        "id": "d",
+        "text": "95 litros",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Suma las tres medidas (40 + 25 + 30); el volumen se calcula multiplicándolas."
+      }
+    ],
+    "answer": "c",
+    "explanation": "El volumen es 40 × 25 × 30 = 30.000 cm³. Como 1.000 cm³ es 1 litro, 30.000 cm³ son 30 litros.",
+    "tip": "Volumen de una caja: largo × ancho × alto; luego convierte unidades.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-018",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Geometría",
+    "enunciado": "Un poste de 2 m de alto proyecta una sombra de 3 m. En ese mismo momento, un edificio proyecta una sombra de 27 m. ¿Cuánto mide de alto el edificio?",
+    "options": [
+      {
+        "id": "a",
+        "text": "13,5 m",
+        "trampa": "error-calculo",
+        "porQueNo": "Divide 27 entre 2 en vez de usar la razón entre altura y sombra."
+      },
+      {
+        "id": "b",
+        "text": "18 m"
+      },
+      {
+        "id": "c",
+        "text": "24 m",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Resta (27 − 3); las alturas y las sombras son proporcionales, no se relacionan por resta."
+      },
+      {
+        "id": "d",
+        "text": "40,5 m",
+        "trampa": "error-calculo",
+        "porQueNo": "Usa la razón al revés (sombra ÷ altura = 1,5) y la multiplica por 27."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Los triángulos que forman el poste y el edificio con sus sombras son semejantes. Altura ÷ sombra = 2 ÷ 3 en el poste, así que en el edificio: altura = 27 × 2 ÷ 3 = 18 m.",
+    "tip": "Con sombras al mismo tiempo, altura y sombra son proporcionales: usa una regla de tres.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-019",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 3,
+    "categoria": "Geometría",
+    "enunciado": "Una escalera de 25 m de largo está apoyada en una pared con su pie a 7 m de la pared. Si el extremo de arriba baja 4 m deslizándose por la pared, ¿cuántos metros se aleja el pie de la escalera de su posición inicial?",
+    "options": [
+      {
+        "id": "a",
+        "text": "8 m"
+      },
+      {
+        "id": "b",
+        "text": "4 m",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Supone que el pie se aleja lo mismo que baja la punta; en un triángulo rectángulo no cambian igual."
+      },
+      {
+        "id": "c",
+        "text": "15 m",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Es la nueva distancia entre el pie y la pared, no cuánto se movió."
+      },
+      {
+        "id": "d",
+        "text": "20 m",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Es la nueva altura de la punta en la pared, no cuánto se movió el pie."
+      }
+    ],
+    "answer": "a",
+    "explanation": "Al inicio, la altura es √(25² − 7²) = 24 m. Después de bajar 4 m, la altura es 20 m y el pie queda a √(25² − 20²) = 15 m de la pared. Se movió 15 − 7 = 8 m.",
+    "tip": "En una escalera apoyada, usa Pitágoras en cada posición y compara.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-020",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Geometría",
+    "enunciado": "Una ventana tiene forma de trapecio con bases de 8 dm y 12 dm y una altura de 5 dm. ¿Cuál es su área?",
+    "options": [
+      {
+        "id": "a",
+        "text": "100 dm²",
+        "trampa": "error-calculo",
+        "porQueNo": "Multiplica la suma de las bases por la altura y olvida dividir entre 2."
+      },
+      {
+        "id": "b",
+        "text": "40 dm²",
+        "trampa": "error-calculo",
+        "porQueNo": "Multiplica solo la base menor por la altura (8 × 5)."
+      },
+      {
+        "id": "c",
+        "text": "480 dm²",
+        "trampa": "error-calculo",
+        "porQueNo": "Multiplica los tres datos (8 × 12 × 5); no es la fórmula del trapecio."
+      },
+      {
+        "id": "d",
+        "text": "50 dm²"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Área del trapecio = (base mayor + base menor) × altura ÷ 2 = (12 + 8) × 5 ÷ 2 = 50 dm².",
+    "tip": "Trapecio: suma las bases, multiplica por la altura y divide entre 2.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-021",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 2,
+    "categoria": "Geometría",
+    "enunciado": "Un rectángulo de 4 cm por 3 cm se amplía duplicando su largo y su ancho. ¿Qué pasa con su perímetro y con su área?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El perímetro y el área se duplican.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Es cierto para el perímetro, pero el área depende de largo por ancho: queda multiplicada por 2 × 2."
+      },
+      {
+        "id": "b",
+        "text": "El perímetro y el área se multiplican por 4.",
+        "trampa": "extremo",
+        "porQueNo": "El perímetro suma lados y solo se duplica; únicamente el área se multiplica por 4."
+      },
+      {
+        "id": "c",
+        "text": "El perímetro se multiplica por 4 y el área se duplica.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Invierte lo que pasa: el perímetro se duplica y el área se cuadruplica."
+      },
+      {
+        "id": "d",
+        "text": "El perímetro se duplica y el área se multiplica por 4."
+      }
+    ],
+    "answer": "d",
+    "explanation": "El rectángulo original tiene perímetro 14 cm y área 12 cm². El ampliado mide 8 cm por 6 cm: perímetro 28 cm (el doble) y área 48 cm² (cuatro veces el original).",
+    "tip": "Si todas las longitudes se multiplican por k, el perímetro se multiplica por k y el área por k².",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-022",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 1,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "Una camiseta cuesta $85.000 y tiene un descuento del 20 %. ¿Cuánto hay que pagar por ella?",
+    "options": [
+      {
+        "id": "a",
+        "text": "$17.000",
+        "trampa": "lectura-literal",
+        "porQueNo": "Es el valor del descuento, no lo que se paga después de aplicarlo."
+      },
+      {
+        "id": "b",
+        "text": "$68.000"
+      },
+      {
+        "id": "c",
+        "text": "$65.000",
+        "trampa": "error-calculo",
+        "porQueNo": "Resta $20.000, tomando el 20 como pesos y no como porcentaje."
+      },
+      {
+        "id": "d",
+        "text": "$102.000",
+        "trampa": "causa-efecto",
+        "porQueNo": "Suma el descuento al precio en vez de restarlo."
+      }
+    ],
+    "answer": "b",
+    "explanation": "El 20 % de $85.000 es $17.000. Se paga $85.000 − $17.000 = $68.000. También: 0,8 × $85.000 = $68.000.",
+    "tip": "Un descuento se resta del precio; pagar el 80 % es lo mismo que descontar el 20 %.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-023",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 1,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "Tres kilos de arroz cuestan $13.500 en una tienda de barrio. Con el mismo precio por kilo, ¿cuánto cuestan 5 kilos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "$22.500"
+      },
+      {
+        "id": "b",
+        "text": "$18.000",
+        "trampa": "error-calculo",
+        "porQueNo": "Es el precio de 4 kilos: solo suma un kilo al precio de 3, y faltan dos."
+      },
+      {
+        "id": "c",
+        "text": "$27.000",
+        "trampa": "error-calculo",
+        "porQueNo": "Calcula el costo de 6 kilos (el doble), no de 5."
+      },
+      {
+        "id": "d",
+        "text": "$2.700",
+        "trampa": "error-calculo",
+        "porQueNo": "Divide $13.500 entre 5 en lugar de calcular el precio por kilo y multiplicar."
+      }
+    ],
+    "answer": "a",
+    "explanation": "Cada kilo cuesta $13.500 ÷ 3 = $4.500. Cinco kilos cuestan 5 × $4.500 = $22.500.",
+    "tip": "En proporcionalidad directa, halla primero el valor de una unidad.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-024",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "Tres veces un número, menos 7, es igual a 20. ¿Cuál es ese número?",
+    "options": [
+      {
+        "id": "a",
+        "text": "13/3",
+        "trampa": "error-calculo",
+        "porQueNo": "Resta 7 en vez de sumarlo al pasarlo al otro lado de la ecuación."
+      },
+      {
+        "id": "b",
+        "text": "27",
+        "trampa": "error-calculo",
+        "porQueNo": "Suma 7 pero no divide entre 3 después."
+      },
+      {
+        "id": "c",
+        "text": "9"
+      },
+      {
+        "id": "d",
+        "text": "6",
+        "trampa": "error-calculo",
+        "porQueNo": "Divide 20 entre 3 y redondea; se salta el paso del 7."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Se plantea 3x − 7 = 20. Se suma 7 a ambos lados: 3x = 27, y se divide entre 3: x = 9. Se comprueba: 3 × 9 − 7 = 20.",
+    "tip": "Traduce la frase a una ecuación y deshaz las operaciones en orden contrario.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-025",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 3,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "Un taxi cobra $5.000 de banderazo más $1.200 por cada kilómetro recorrido completo. Con $30.000, ¿cuál es el mayor número de kilómetros completos que se puede recorrer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "25 km",
+        "trampa": "error-calculo",
+        "porQueNo": "Divide todo el dinero entre el precio del kilómetro y olvida el banderazo."
+      },
+      {
+        "id": "b",
+        "text": "20 km"
+      },
+      {
+        "id": "c",
+        "text": "21 km",
+        "trampa": "error-calculo",
+        "porQueNo": "Redondea hacia arriba, pero el kilómetro 21 costaría más de lo que queda."
+      },
+      {
+        "id": "d",
+        "text": "29 km",
+        "trampa": "error-calculo",
+        "porQueNo": "Suma el banderazo al dinero en lugar de restarlo antes de dividir."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Después del banderazo quedan $30.000 − $5.000 = $25.000. Con $1.200 por km: 25.000 ÷ 1.200 ≈ 20,8. Solo se cobran kilómetros completos, así que se pueden recorrer 20 km (cuestan $24.000, y con 21 km serían $30.200).",
+    "tip": "Primero resta el cobro fijo; luego, en cobros por unidad completa, redondea hacia abajo.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-026",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "Una cooperativa presta $500.000 con un interés simple del 2 % mensual. ¿Cuánto interés se paga en total después de 6 meses?",
+    "options": [
+      {
+        "id": "a",
+        "text": "$10.000",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Es el interés de un solo mes; faltan los otros cinco."
+      },
+      {
+        "id": "b",
+        "text": "$120.000",
+        "trampa": "error-calculo",
+        "porQueNo": "Calcula 12 meses o usa un 4 % mensual."
+      },
+      {
+        "id": "c",
+        "text": "$60.000"
+      },
+      {
+        "id": "d",
+        "text": "$63.081",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es el interés compuesto; en el interés simple siempre se calcula sobre los $500.000 iniciales."
+      }
+    ],
+    "answer": "c",
+    "explanation": "En interés simple, cada mes se paga el 2 % de $500.000, es decir, $10.000. En 6 meses: 6 × $10.000 = $60.000.",
+    "tip": "Interés simple = capital × tasa × tiempo.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-027",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 3,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "En el cine, 3 entradas de adulto y 2 de niño cuestan $59.000. Dos entradas de adulto y 2 de niño cuestan $46.000. ¿Cuánto cuesta una entrada de niño?",
+    "options": [
+      {
+        "id": "a",
+        "text": "$10.000"
+      },
+      {
+        "id": "b",
+        "text": "$13.000",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es el precio de la entrada de adulto, que sale de restar las dos compras."
+      },
+      {
+        "id": "c",
+        "text": "$11.500",
+        "trampa": "error-calculo",
+        "porQueNo": "Resulta de dividir $46.000 entre 4 como si todas las entradas costaran lo mismo."
+      },
+      {
+        "id": "d",
+        "text": "$6.500",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Divide el precio de un adulto entre 2, como si el niño costara la mitad; no hay ese dato."
+      }
+    ],
+    "answer": "a",
+    "explanation": "Al restar las dos compras queda 1 entrada de adulto = $59.000 − $46.000 = $13.000. Entonces 2 adultos cuestan $26.000 y los 2 niños cuestan $46.000 − $26.000 = $20.000, es decir, $10.000 cada uno.",
+    "tip": "Si dos compras difieren en un solo tipo de entrada, resta para hallar su precio.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-028",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "Un plan de datos cuesta $8.000 fijos más $1.500 por cada GB adicional. Si Valentina quiere gastar máximo $21.000, ¿cuántos GB adicionales completos puede comprar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "9",
+        "trampa": "error-calculo",
+        "porQueNo": "Redondea hacia arriba, pero con 9 GB pagaría $21.500, más de su presupuesto."
+      },
+      {
+        "id": "b",
+        "text": "14",
+        "trampa": "error-calculo",
+        "porQueNo": "Divide todo el presupuesto entre el precio del GB y olvida el cargo fijo."
+      },
+      {
+        "id": "c",
+        "text": "13",
+        "trampa": "error-calculo",
+        "porQueNo": "Divide $13.000 entre $1.000 en vez de entre $1.500, que es lo que cuesta cada GB."
+      },
+      {
+        "id": "d",
+        "text": "8"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Plantea 8.000 + 1.500x ≤ 21.000, así que 1.500x ≤ 13.000 y x ≤ 8,67. El mayor número completo de GB es 8 (cuestan $20.000 en total).",
+    "tip": "En una desigualdad con límite de dinero, redondea hacia abajo para no pasarte del presupuesto.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-029",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 1,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "La distancia de la Tierra al Sol se escribe 1,5 × 10⁸ km. ¿Cuál es ese número escrito completo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "15.000.000 km",
+        "trampa": "error-calculo",
+        "porQueNo": "Mueve la coma 7 lugares en vez de 8."
+      },
+      {
+        "id": "b",
+        "text": "150.000.000 km"
+      },
+      {
+        "id": "c",
+        "text": "1.500.000.000 km",
+        "trampa": "error-calculo",
+        "porQueNo": "Mueve la coma 9 lugares en vez de 8."
+      },
+      {
+        "id": "d",
+        "text": "150.000 km",
+        "trampa": "error-calculo",
+        "porQueNo": "Mueve la coma 5 lugares; el exponente indica 8."
+      }
+    ],
+    "answer": "b",
+    "explanation": "10⁸ significa 100.000.000. Entonces 1,5 × 100.000.000 = 150.000.000 km.",
+    "tip": "El exponente de 10 dice cuántos lugares se corre la coma a la derecha.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-030",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 2,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "Una sucesión empieza así: 5, 9, 13, 17, 21… ¿Cuál es el término número 20?",
+    "options": [
+      {
+        "id": "a",
+        "text": "85",
+        "trampa": "error-calculo",
+        "porQueNo": "Suma 4 veinte veces a partir de 5, pero el primer término ya está dado."
+      },
+      {
+        "id": "b",
+        "text": "80",
+        "trampa": "error-calculo",
+        "porQueNo": "Multiplica 20 × 4 sin tener en cuenta el término inicial."
+      },
+      {
+        "id": "c",
+        "text": "100",
+        "trampa": "causa-efecto",
+        "porQueNo": "Supone que cada término se multiplica por 5, pero la sucesión crece sumando 4."
+      },
+      {
+        "id": "d",
+        "text": "81"
+      }
+    ],
+    "answer": "d",
+    "explanation": "La sucesión crece de 4 en 4 y empieza en 5. El término n es 5 + 4 × (n − 1). Para n = 20: 5 + 4 × 19 = 81.",
+    "tip": "En una sucesión aritmética, término n = primero + diferencia × (n − 1).",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-031",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "Seis obreros construyen un muro en 10 días, trabajando al mismo ritmo. ¿Cuántos días tardarían 4 obreros en construir el mismo muro?",
+    "options": [
+      {
+        "id": "a",
+        "text": "6,7 días",
+        "trampa": "causa-efecto",
+        "porQueNo": "Supone que con menos obreros se tarda menos; es una relación inversa."
+      },
+      {
+        "id": "b",
+        "text": "20 días",
+        "trampa": "error-calculo",
+        "porQueNo": "Cree que quitar 2 obreros duplica el tiempo, pero 4 obreros hacen dos tercios del trabajo de 6."
+      },
+      {
+        "id": "c",
+        "text": "15 días"
+      },
+      {
+        "id": "d",
+        "text": "12 días",
+        "trampa": "error-calculo",
+        "porQueNo": "Suma 2 días por cada obrero que falta, sin una relación proporcional."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Hay 6 × 10 = 60 «días de obrero» de trabajo. Con 4 obreros: 60 ÷ 4 = 15 días. A menos obreros, más días: la relación es inversamente proporcional.",
+    "tip": "Si una cantidad sube y la otra baja, y su producto es constante, es proporcionalidad inversa.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-032",
+    "area": "matematicas",
+    "competencia": "Interpretación y representación",
+    "afirmacion": "Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.",
+    "difficulty": 3,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "La altura de un balón lanzado hacia arriba se modela con h = −5t² + 20t, donde h es la altura en metros y t el tiempo en segundos. ¿Cuál es la altura máxima que alcanza?",
+    "options": [
+      {
+        "id": "a",
+        "text": "20 m"
+      },
+      {
+        "id": "b",
+        "text": "40 m",
+        "trampa": "error-calculo",
+        "porQueNo": "Es el valor de 20t cuando t = 2; falta restar 5t²."
+      },
+      {
+        "id": "c",
+        "text": "2 m",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es el momento en que alcanza la altura máxima (en segundos), no la altura."
+      },
+      {
+        "id": "d",
+        "text": "15 m",
+        "trampa": "error-calculo",
+        "porQueNo": "Es la altura en t = 1 s (−5 + 20), antes de llegar al punto más alto."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El máximo está en el vértice, t = −b ÷ (2a) = −20 ÷ (−10) = 2 s. La altura es h = −5(2)² + 20(2) = −20 + 40 = 20 m.",
+    "tip": "En una parábola que abre hacia abajo, el máximo está en el vértice: t = −b/(2a).",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "mat-v3-033",
+    "area": "matematicas",
+    "competencia": "Formulación y ejecución",
+    "afirmacion": "Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.",
+    "difficulty": 2,
+    "categoria": "Álgebra y cálculo",
+    "enunciado": "Camila gastó 1/4 de su mesada en transporte y 2/5 en comida. ¿Qué fracción de la mesada le queda?",
+    "options": [
+      {
+        "id": "a",
+        "text": "13/20",
+        "trampa": "lectura-literal",
+        "porQueNo": "Es la fracción que ya gastó (5/20 + 8/20), no la que queda."
+      },
+      {
+        "id": "b",
+        "text": "3/9",
+        "trampa": "error-calculo",
+        "porQueNo": "Suma numeradores y denominadores por separado (1 + 2 y 4 + 5), que no es sumar fracciones."
+      },
+      {
+        "id": "c",
+        "text": "9/20",
+        "trampa": "error-calculo",
+        "porQueNo": "Resta 1/4 pero no 2/5 completo, por un error al pasar a denominador común."
+      },
+      {
+        "id": "d",
+        "text": "7/20"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Con denominador 20: 1/4 = 5/20 y 2/5 = 8/20. Gastó 5/20 + 8/20 = 13/20. Le queda 20/20 − 13/20 = 7/20.",
+    "tip": "Para sumar o restar fracciones, busca un denominador común.",
     "source": "original",
     "reviewed": false
   }
