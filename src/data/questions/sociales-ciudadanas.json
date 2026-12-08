@@ -1665,5 +1665,1270 @@
     "tip": "Revisa cada efecto con la pregunta: ¿esto puede pasar por la medida? El que no tiene relación es la respuesta.",
     "source": "original",
     "reviewed": false
+  },
+  {
+    "id": "soc-v3-001",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Conoce los mecanismos que los ciudadanos tienen a su disposición para participar en la democracia y garantizar sus derechos.",
+    "difficulty": 1,
+    "enunciado": "A un estudiante migrante le niegan el cupo en un colegio público por no tener documentos al día. Su familia cree que se está violando su derecho a la educación. ¿Qué mecanismo les permite pedir a un juez protección inmediata?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La acción popular.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Protege derechos colectivos como el ambiente; aquí se trata del derecho de una persona."
+      },
+      {
+        "id": "b",
+        "text": "La revocatoria del mandato.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Sirve para terminar el mandato de un alcalde o gobernador, no para proteger un derecho."
+      },
+      {
+        "id": "c",
+        "text": "La acción de tutela."
+      },
+      {
+        "id": "d",
+        "text": "El voto en blanco.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Es una forma de expresar una posición en las elecciones; no protege derechos individuales."
+      }
+    ],
+    "answer": "c",
+    "explanation": "La tutela (art. 86) permite a cualquier persona pedir a un juez la protección inmediata de sus derechos fundamentales cuando están amenazados o violados. La educación de un niño es un derecho fundamental.",
+    "tip": "Tutela: derechos fundamentales de una persona; acción popular: derechos colectivos.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-002",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Conoce la organización del Estado de acuerdo con la Constitución de 1991.",
+    "difficulty": 1,
+    "enunciado": "Un grupo de ciudadanos demanda que una ley del Congreso es contraria a la Constitución. ¿Qué órgano decide si la ley se mantiene o se retira del sistema jurídico?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La Corte Constitucional."
+      },
+      {
+        "id": "b",
+        "text": "El Consejo de Estado.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es el máximo tribunal de lo contencioso administrativo; no decide la constitucionalidad de las leyes."
+      },
+      {
+        "id": "c",
+        "text": "La Procuraduría General de la Nación.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Vigila la conducta de los funcionarios públicos; no juzga las leyes."
+      },
+      {
+        "id": "d",
+        "text": "La Registraduría Nacional del Estado Civil.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Organiza las elecciones y registra a las personas; no tiene función de control de leyes."
+      }
+    ],
+    "answer": "a",
+    "explanation": "La Corte Constitucional guarda la integridad y supremacía de la Constitución; decide las demandas de inconstitucionalidad contra las leyes.",
+    "tip": "Corte Constitucional = guardiana de la Constitución.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-003",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Conoce los mecanismos que los ciudadanos tienen a su disposición para participar en la democracia y garantizar sus derechos.",
+    "difficulty": 2,
+    "enunciado": "Un grupo de ciudadanos reúne las firmas necesarias y presenta un proyecto de ley al Congreso para que lo discuta. ¿Qué mecanismo de participación están usando?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El cabildo abierto.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es una reunión pública con el concejo o la junta de un municipio, no un proyecto de ley para el Congreso."
+      },
+      {
+        "id": "b",
+        "text": "La iniciativa popular."
+      },
+      {
+        "id": "c",
+        "text": "El plebiscito.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es una votación para respaldar o rechazar una decisión del Presidente."
+      },
+      {
+        "id": "d",
+        "text": "La revocatoria del mandato.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Busca terminar el mandato de un gobernante elegido, no proponer una ley."
+      }
+    ],
+    "answer": "b",
+    "explanation": "La iniciativa popular permite que un grupo de ciudadanos presente proyectos de ley y de reforma ante el Congreso, y que sean tramitados con apoyo de firmas.",
+    "tip": "Iniciativa popular: los ciudadanos proponen la norma; el referendo y el plebiscito: los ciudadanos votan.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-004",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Conoce los mecanismos que los ciudadanos tienen a su disposición para participar en la democracia y garantizar sus derechos.",
+    "difficulty": 2,
+    "enunciado": "El Presidente de la República convoca al pueblo para que, mediante el voto, apoye o rechace una decisión del Ejecutivo. ¿Cómo se llama este mecanismo de participación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Referendo.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Sirve para aprobar o rechazar una norma jurídica, como una ley o una reforma."
+      },
+      {
+        "id": "b",
+        "text": "Revocatoria del mandato.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Se usa para terminar el mandato de un alcalde o gobernador."
+      },
+      {
+        "id": "c",
+        "text": "Cabildo abierto.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Es una reunión pública en un concejo municipal para discutir asuntos de la comunidad."
+      },
+      {
+        "id": "d",
+        "text": "Plebiscito."
+      }
+    ],
+    "answer": "d",
+    "explanation": "El plebiscito es el pronunciamiento del pueblo convocado por el Presidente para apoyar o rechazar una decisión del Ejecutivo. El referendo se usa para normas.",
+    "tip": "Plebiscito: decisión del Ejecutivo; referendo: una norma.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-005",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales.",
+    "difficulty": 1,
+    "enunciado": "¿En qué año se abolió definitivamente la esclavitud en Colombia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1810",
+        "trampa": "desfase-temporal",
+        "porQueNo": "Es el año del Grito de Independencia en Santafé, no de la abolición definitiva."
+      },
+      {
+        "id": "b",
+        "text": "1851"
+      },
+      {
+        "id": "c",
+        "text": "1886",
+        "trampa": "desfase-temporal",
+        "porQueNo": "Es el año de la Constitución que consolidó el Estado centralista, no de la abolición."
+      },
+      {
+        "id": "d",
+        "text": "1991",
+        "trampa": "desfase-temporal",
+        "porQueNo": "Es el año de la actual Constitución; la esclavitud ya había sido abolida hacía más de un siglo."
+      }
+    ],
+    "answer": "b",
+    "explanation": "La ley de 21 de mayo de 1851, bajo el gobierno de José Hilario López, declaró la libertad de todos los esclavizados en Colombia.",
+    "tip": "Relaciona el hecho con la época: la abolición fue a mediados del siglo XIX.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-006",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende modelos conceptuales, hechos históricos y los mecanismos de participación y protección de derechos de la Constitución.",
+    "difficulty": 2,
+    "enunciado": "¿Cuál de los siguientes cambios introdujo la Constitución de 1991?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Estableció que el Presidente solo puede ser elegido por el Congreso de la República.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El Presidente se elige por voto popular."
+      },
+      {
+        "id": "b",
+        "text": "Eliminó la separación de poderes para agilizar las decisiones.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "La separación de poderes se mantuvo: ramas legislativa, ejecutiva y judicial."
+      },
+      {
+        "id": "c",
+        "text": "Declaró al catolicismo como la religión oficial del Estado.",
+        "trampa": "desfase-temporal",
+        "porQueNo": "Eso lo establecía la Constitución de 1886; la de 1991 protege la libertad de cultos."
+      },
+      {
+        "id": "d",
+        "text": "Definió a Colombia como Estado social de derecho y creó la acción de tutela."
+      }
+    ],
+    "answer": "d",
+    "explanation": "La Constitución de 1991 definió a Colombia como Estado social de derecho, amplió los derechos fundamentales y creó mecanismos como la tutela para protegerlos.",
+    "tip": "Constitución de 1991: más derechos y más mecanismos de protección.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-007",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales.",
+    "difficulty": 2,
+    "enunciado": "Entre 1958 y 1974, Colombia vivió el Frente Nacional. ¿Cuál fue su principal característica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Liberales y conservadores se alternaron la presidencia y se repartieron los cargos públicos."
+      },
+      {
+        "id": "b",
+        "text": "Todos los partidos políticos compitieron libremente en todas las elecciones presidenciales.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El acuerdo limitó la competencia a dos partidos."
+      },
+      {
+        "id": "c",
+        "text": "El Presidente fue elegido por los militares y no por votos, mediante un golpe.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Fue un acuerdo civil entre dos partidos, ratificado en un plebiscito en 1957."
+      },
+      {
+        "id": "d",
+        "text": "Se eliminaron los partidos políticos para gobernar con un solo líder nacional.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El Frente Nacional se basaba en el reparto entre dos partidos, no en eliminarlos."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El Frente Nacional fue un pacto entre liberales y conservadores para alternarse la presidencia cada cuatro años y repartirse por igual los cargos del Estado, con el fin de terminar la violencia entre ambos partidos.",
+    "tip": "Frente Nacional = alternancia y paridad entre los dos partidos tradicionales.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-008",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación.",
+    "difficulty": 1,
+    "enunciado": "En febrero, por el Día de San Valentín, aumenta mucho la compra de rosas, pero los cultivadores no pueden producir más flores de un día para otro. Según el modelo de oferta y demanda, ¿qué pasa con el precio de las rosas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Baja, porque hay más compradores.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Con más compradores y la misma cantidad de rosas, la tendencia es a subir, no a bajar."
+      },
+      {
+        "id": "b",
+        "text": "No cambia, porque el precio lo fija siempre el Gobierno.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "En el modelo de mercado, el precio responde a la oferta y la demanda."
+      },
+      {
+        "id": "c",
+        "text": "Sube, porque aumenta la demanda y la oferta casi no cambia."
+      },
+      {
+        "id": "d",
+        "text": "Baja, porque los cultivadores venden las flores más rápido que antes.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Vender más rápido no baja el precio; lo sube la mayor demanda."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Si la demanda aumenta y la oferta es casi constante, hay más compradores que rosas disponibles y el precio tiende a subir.",
+    "tip": "Más demanda con igual oferta: sube el precio.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-009",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación.",
+    "difficulty": 2,
+    "enunciado": "En un país los precios suben en promedio 6 % al año, y el salario de una familia sube 4 %. ¿Qué pasa con su capacidad de compra?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Disminuye, porque los precios suben más rápido que su ingreso."
+      },
+      {
+        "id": "b",
+        "text": "Aumenta, porque su salario también subió.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "El salario subió, pero menos que los precios."
+      },
+      {
+        "id": "c",
+        "text": "Se mantiene igual, porque ambas cifras suben.",
+        "trampa": "extremo",
+        "porQueNo": "Para que se mantuviera, el ingreso tendría que subir lo mismo que los precios."
+      },
+      {
+        "id": "d",
+        "text": "Aumenta, porque con inflación todos los productos son más baratos.",
+        "trampa": "causa-efecto",
+        "porQueNo": "La inflación es un aumento general de los precios, no una baja."
+      }
+    ],
+    "answer": "a",
+    "explanation": "La capacidad de compra depende de la relación entre ingreso y precios. Si los precios suben 6 % y el ingreso solo 4 %, la familia puede comprar menos.",
+    "tip": "Compara el aumento del ingreso con el de los precios.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-010",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento reflexivo y sistémico",
+    "afirmacion": "Comprende que los problemas sociales y sus soluciones involucran distintas dimensiones y reconoce relaciones entre ellas.",
+    "difficulty": 3,
+    "enunciado": "La región Pacífica colombiana recibe algunas de las lluvias más abundantes del mundo. ¿Qué combinación de factores explica mejor esta situación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hay pocas montañas y el aire frío del océano se queda siempre sobre el mar abierto.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "La región está bordeada por la cordillera Occidental, que obliga al aire a subir."
+      },
+      {
+        "id": "b",
+        "text": "La región está lejos del mar y recibe todo el vapor de agua desde la Amazonia.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El Pacífico limita con el océano Pacífico; el vapor viene del mar."
+      },
+      {
+        "id": "c",
+        "text": "Las lluvias se deben únicamente a que en la región hay muchos ríos grandes.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Los ríos son consecuencia de las lluvias, no su causa."
+      },
+      {
+        "id": "d",
+        "text": "Los vientos húmedos del mar chocan con la cordillera Occidental, suben y se condensan."
+      }
+    ],
+    "answer": "d",
+    "explanation": "El aire húmedo del océano Pacífico, al encontrar la cordillera Occidental, asciende, se enfría y se condensa, lo que produce lluvias muy abundantes. El Chocó es uno de los lugares más lluviosos del planeta.",
+    "tip": "Relaciona el relieve con el clima: las montañas obligan al aire húmedo a subir y llover.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-011",
+    "area": "sociales-ciudadanas",
+    "competencia": "Interpretación y análisis de perspectivas",
+    "afirmacion": "Contextualiza y evalúa usos de fuentes y argumentos.",
+    "difficulty": 1,
+    "enunciado": "Una carta que un soldado escribió en 1819 a su familia, contando cómo fue la batalla de Boyacá, es para los historiadores una fuente",
+    "options": [
+      {
+        "id": "a",
+        "text": "secundaria, porque está escrita a mano y es muy antigua.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Una fuente es secundaria cuando analiza hechos que su autor no vivió, no por su antigüedad."
+      },
+      {
+        "id": "b",
+        "text": "secundaria, porque la escribió un militar y no un historiador.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Lo que cuenta es que quien escribe estuvo en los hechos."
+      },
+      {
+        "id": "c",
+        "text": "primaria, porque fue escrita por alguien que vivió los hechos."
+      },
+      {
+        "id": "d",
+        "text": "dudosa, porque ninguna carta puede servir como prueba histórica.",
+        "trampa": "extremo",
+        "porQueNo": "Las cartas sirven si se contrastan con otras fuentes."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Una fuente primaria nace en la época de los hechos y por quienes los vivieron: cartas, diarios o documentos oficiales. Las fuentes secundarias analizan esos hechos después, como un libro de historia.",
+    "tip": "Primaria: de la época y de testigos. Secundaria: análisis posterior.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-012",
+    "area": "sociales-ciudadanas",
+    "competencia": "Interpretación y análisis de perspectivas",
+    "afirmacion": "Contextualiza y evalúa usos de fuentes y argumentos.",
+    "difficulty": 2,
+    "enunciado": "Dos relatos sobre el mismo suceso, escritos por autores con intereses distintos, cuentan los hechos de forma diferente. ¿Qué debe hacer un historiador?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quedarse con el relato más antiguo, porque es el más cercano a los hechos.",
+        "trampa": "extremo",
+        "porQueNo": "Ser más antiguo no lo hace más confiable; puede estar sesgado."
+      },
+      {
+        "id": "b",
+        "text": "Contrastarlos con otras fuentes y considerar los intereses de cada autor."
+      },
+      {
+        "id": "c",
+        "text": "Descartar los dos relatos y no seguir investigando el suceso en otras fuentes.",
+        "trampa": "extremo",
+        "porQueNo": "Aunque tengan sesgos, ambos aportan pistas que se pueden contrastar."
+      },
+      {
+        "id": "d",
+        "text": "Elegir el relato que más se parezca a lo que él ya piensa del tema.",
+        "trampa": "opinion",
+        "porQueNo": "Eso sería usar la fuente para confirmar una creencia, no para investigar."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Toda fuente tiene un punto de vista. Para reconstruir un hecho se comparan varias fuentes y se analiza quién las escribió, para qué y desde qué interés.",
+    "tip": "Pregúntate quién habla, para qué y qué otras fuentes lo confirman.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-013",
+    "area": "sociales-ciudadanas",
+    "competencia": "Interpretación y análisis de perspectivas",
+    "afirmacion": "Reconoce y compara perspectivas de actores y grupos sociales frente a una problemática.",
+    "difficulty": 1,
+    "stimulusId": "soc-st-v3-mina",
+    "enunciado": "¿Cuál enunciado resume la posición de la comunidad campesina?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El proyecto es bueno porque generará muchos empleos y regalías para todo el municipio.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Esa es la posición de la empresa, no de la comunidad."
+      },
+      {
+        "id": "b",
+        "text": "El agua del páramo es indispensable para sus cultivos y no se repone si se contamina."
+      },
+      {
+        "id": "c",
+        "text": "La alcaldía debe decidir cuanto antes sin consultar a nadie más en el municipio.",
+        "trampa": "causa-efecto",
+        "porQueNo": "La comunidad no pide eso; es la alcaldía la que habla de consultar."
+      },
+      {
+        "id": "d",
+        "text": "Las vías y los colegios son más importantes que el agua del páramo.",
+        "trampa": "opinion",
+        "porQueNo": "La comunidad dice lo contrario: da prioridad al agua."
+      }
+    ],
+    "answer": "b",
+    "explanation": "La comunidad campesina dice que el páramo es fuente de agua para sus cultivos y para los acueductos y que, si se contamina, no podrá reponerse.",
+    "tip": "Identifica qué valor defiende cada actor: empleo, agua o decisión informada.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-014",
+    "area": "sociales-ciudadanas",
+    "competencia": "Interpretación y análisis de perspectivas",
+    "afirmacion": "Reconoce y compara perspectivas de actores y grupos sociales frente a una problemática.",
+    "difficulty": 2,
+    "stimulusId": "soc-st-v3-mina",
+    "enunciado": "¿Qué diferencia hay entre la posición de la alcaldía y la de la empresa minera?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La alcaldía propone estudiar el impacto antes de decidir; la empresa presenta los beneficios."
+      },
+      {
+        "id": "b",
+        "text": "La alcaldía rechaza el proyecto de entrada y la empresa minera lo propone con apoyo del Gobierno.",
+        "trampa": "extremo",
+        "porQueNo": "La alcaldía no lo rechaza: dice que necesita ingresos y quiere estudiar antes de decidir."
+      },
+      {
+        "id": "c",
+        "text": "La alcaldía se preocupa solo por el agua y la empresa solo por los empleos.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "La alcaldía menciona ingresos y estudios; la preocupación central por el agua es de la comunidad."
+      },
+      {
+        "id": "d",
+        "text": "Las dos opinan lo mismo sobre el proyecto, pero con palabras distintas.",
+        "trampa": "extremo",
+        "porQueNo": "La empresa solo destaca beneficios; la alcaldía propone antes revisar impactos y consultar."
+      }
+    ],
+    "answer": "a",
+    "explanation": "La empresa resalta empleo y regalías. La alcaldía reconoce que necesita ingresos, pero no decide todavía: propone estudios de impacto y consulta a la comunidad.",
+    "tip": "Compara qué pide cada actor: aprobar, rechazar o decidir con información.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-015",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento reflexivo y sistémico",
+    "afirmacion": "Evalúa decisiones, acciones u omisiones en relación con sus efectos sobre distintos actores y dimensiones.",
+    "difficulty": 3,
+    "stimulusId": "soc-st-v3-mina",
+    "enunciado": "¿Cuál información sería más útil para que la alcaldía evalúe las consecuencias del proyecto sobre los distintos actores?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El número de habitantes que apoyan a la empresa en las redes sociales de la región.",
+        "trampa": "opinion",
+        "porQueNo": "Las opiniones en redes no miden los efectos sobre el agua ni sobre la economía."
+      },
+      {
+        "id": "b",
+        "text": "La historia de la fundación del municipio, con sus fiestas y sus costumbres.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Es información valiosa, pero no ayuda a evaluar los efectos del proyecto."
+      },
+      {
+        "id": "c",
+        "text": "Un estudio de impacto con datos sobre el agua, los empleos y los ingresos esperados."
+      },
+      {
+        "id": "d",
+        "text": "El precio internacional del oro durante la última semana en los mercados mundiales.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Tiene que ver con los ingresos, pero deja por fuera los impactos en el agua y la comunidad."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Para decidir con criterio hay que conocer los efectos en varias dimensiones: ambiental (agua del páramo), social (comunidades) y económica (empleos y regalías). Un estudio de impacto reúne esos datos.",
+    "tip": "Una decisión informada mira varias dimensiones: ambiental, económica y social.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-016",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Conoce los derechos y deberes que la Constitución consagra.",
+    "difficulty": 2,
+    "enunciado": "Una norma de una universidad pública reserva algunos cupos para jóvenes de comunidades indígenas, que históricamente han tenido menos acceso a la educación superior. ¿Qué principio busca aplicar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La igualdad formal, que trata exactamente igual a todos.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "La igualdad formal no distingue; la acción afirmativa sí lo hace para corregir desventajas."
+      },
+      {
+        "id": "b",
+        "text": "La libertad de culto, que protege las creencias religiosas.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "No se trata de religión, sino de acceso a la educación."
+      },
+      {
+        "id": "c",
+        "text": "El derecho de petición, que permite pedir información a las autoridades.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "No es lo que busca una reserva de cupos."
+      },
+      {
+        "id": "d",
+        "text": "La igualdad material, mediante una acción afirmativa."
+      }
+    ],
+    "answer": "d",
+    "explanation": "Las acciones afirmativas son medidas que dan un trato especial temporal a grupos con desventajas históricas para lograr igualdad real. La Constitución (art. 13) ordena promover condiciones para una igualdad real y efectiva.",
+    "tip": "Igualdad material = corregir desventajas reales; igualdad formal = misma regla para todos.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-017",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Conoce los derechos y deberes que la Constitución consagra.",
+    "difficulty": 1,
+    "enunciado": "¿Cuál de los siguientes derechos hace parte de los derechos fundamentales de la Constitución de 1991?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El derecho a la vida."
+      },
+      {
+        "id": "b",
+        "text": "El derecho a una pensión de jubilación a los 50 años.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "La pensión es un derecho social regulado por la ley, no un derecho fundamental con esa edad fija."
+      },
+      {
+        "id": "c",
+        "text": "El derecho a tener vivienda propia.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "La vivienda digna es un derecho social y económico; el Estado promueve su acceso, pero no la entrega a cada persona."
+      },
+      {
+        "id": "d",
+        "text": "El derecho a que el Estado pague todos los estudios universitarios.",
+        "trampa": "extremo",
+        "porQueNo": "La Constitución protege el derecho a la educación, pero no ordena la gratuidad de toda la educación superior."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El derecho a la vida (art. 11) es el primero de los derechos fundamentales. Los otros son derechos sociales y económicos que el Estado debe promover según sus posibilidades.",
+    "tip": "Fundamental, de aplicación inmediata: la vida, la libertad, la igualdad, la integridad.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-018",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento reflexivo y sistémico",
+    "afirmacion": "Evalúa decisiones, acciones u omisiones en relación con sus efectos sobre distintos actores y dimensiones.",
+    "difficulty": 1,
+    "enunciado": "Dos estudiantes discuten porque ambos quieren usar la cancha en el descanso. Según el manual de convivencia, ¿cuál es la mejor manera de resolver el conflicto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resolverlo con una pelea para saber quién tiene la razón al final del descanso.",
+        "trampa": "opinion",
+        "porQueNo": "La violencia no resuelve el conflicto y va contra el manual."
+      },
+      {
+        "id": "b",
+        "text": "Acudir a un mediador, escuchar a cada uno y llegar a un acuerdo."
+      },
+      {
+        "id": "c",
+        "text": "Ignorar al otro y ocupar la cancha sin hablar.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Evitar el diálogo suele aumentar el problema."
+      },
+      {
+        "id": "d",
+        "text": "Pedirle a un profesor que decida sin escuchar a nadie.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Acudir a un adulto ayuda, pero la mediación implica escuchar a las dos partes."
+      }
+    ],
+    "answer": "b",
+    "explanation": "La mediación es una forma pacífica de resolver conflictos: una tercera persona escucha a ambos y los ayuda a construir un acuerdo.",
+    "tip": "Conflicto escolar: dialogar, mediar y llegar a acuerdos, sin violencia.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-019",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento reflexivo y sistémico",
+    "afirmacion": "Evalúa decisiones, acciones u omisiones en relación con sus efectos sobre distintos actores y dimensiones.",
+    "difficulty": 2,
+    "enunciado": "Un candidato a personero escolar ofrece regalar boletas para un concierto a quienes voten por él. ¿Qué problema muestra esta práctica?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es una forma legítima de participación democrática entre los estudiantes del colegio.",
+        "trampa": "opinion",
+        "porQueNo": "Votar por regalos y no por propuestas debilita la democracia."
+      },
+      {
+        "id": "b",
+        "text": "Es un derecho de todos los candidatos para ganar más votos en la elección.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Ofrecer beneficios a cambio de votos es una práctica que se considera ilegal."
+      },
+      {
+        "id": "c",
+        "text": "Es un tipo de voto programático, basado en las ideas del candidato.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "El voto programático se basa en propuestas, no en favores personales."
+      },
+      {
+        "id": "d",
+        "text": "Es clientelismo, porque cambia votos por favores sin proponer nada."
+      }
+    ],
+    "answer": "d",
+    "explanation": "El clientelismo intercambia favores o bienes por votos. Afecta la libertad del voto y la igualdad entre candidatos, porque gana quien más ofrece y no quien tiene mejores propuestas.",
+    "tip": "Voto libre: se decide por las propuestas, no por regalos.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-020",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación.",
+    "difficulty": 2,
+    "enunciado": "Colombia firma un tratado de libre comercio con otro país y ambos reducen los aranceles a los productos que se intercambian. ¿Cuál es un efecto esperado?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los productos importados de ese país subirán de precio para todos.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Reducir los aranceles abarata la importación; no la encarece."
+      },
+      {
+        "id": "b",
+        "text": "Se prohibirá la venta de todos los productos nacionales en el país.",
+        "trampa": "extremo",
+        "porQueNo": "Un TLC no prohíbe la venta de productos nacionales; los hace competir con los importados."
+      },
+      {
+        "id": "c",
+        "text": "Los productos importados de ese país pueden llegar más baratos."
+      },
+      {
+        "id": "d",
+        "text": "Todos los productores nacionales saldrán beneficiados por igual.",
+        "trampa": "extremo",
+        "porQueNo": "Algunos sectores se benefician al exportar y otros enfrentan la competencia de importaciones."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Un arancel es un impuesto a las importaciones. Si disminuye, los productos importados cuestan menos. Eso beneficia a consumidores y exportadores, pero puede afectar a productores nacionales que compiten con esos productos.",
+    "tip": "Menos aranceles: importar es más barato; compara efectos en consumidores y productores.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-021",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales.",
+    "difficulty": 3,
+    "enunciado": "En un país, la proporción de personas mayores de 65 años aumenta cada década mientras que la de niños menores de 10 disminuye. ¿Cuál es la consecuencia social y económica más probable a largo plazo?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aumentará la demanda de colegios de primaria y de útiles escolares.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Hay menos niños, así que la demanda de primaria tiende a disminuir."
+      },
+      {
+        "id": "b",
+        "text": "La economía crecerá rápido gracias a la llegada de más trabajadores jóvenes.",
+        "trampa": "causa-efecto",
+        "porQueNo": "La proporción de jóvenes baja, no sube."
+      },
+      {
+        "id": "c",
+        "text": "Crece la demanda de salud y pensiones, y disminuye la población que trabaja."
+      },
+      {
+        "id": "d",
+        "text": "Los servicios de salud perderán importancia para toda la sociedad futura.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Con más personas mayores, esos servicios cobran más importancia."
+      }
+    ],
+    "answer": "c",
+    "explanation": "El envejecimiento de la población aumenta la demanda de servicios de salud y de pensiones, y reduce la proporción de personas en edad de trabajar que sostienen esos sistemas.",
+    "tip": "Si la población envejece: más salud y pensiones, menos población en edad de trabajar.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-022",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento reflexivo y sistémico",
+    "afirmacion": "Comprende que los problemas sociales y sus soluciones involucran distintas dimensiones y reconoce relaciones entre ellas.",
+    "difficulty": 2,
+    "enunciado": "Un municipio autoriza el uso de un pesticida muy barato que mejora las cosechas, pero contamina el agua de la quebrada que usan varias familias. ¿Qué enunciado reconoce mejor las dimensiones del problema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tiene efectos económicos positivos, pero afecta la salud y el ambiente, por lo que exige equilibrio."
+      },
+      {
+        "id": "b",
+        "text": "Es un problema solo económico, porque lo importante es el precio de la cosecha.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "El precio es una dimensión; la salud y el ambiente también están en juego."
+      },
+      {
+        "id": "c",
+        "text": "Es un problema solo ambiental, porque el pesticida no trae ningún beneficio económico.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto dice que mejora las cosechas: hay beneficio económico."
+      },
+      {
+        "id": "d",
+        "text": "No es un problema, porque el pesticida no afecta a las personas de la vereda.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El agua contaminada afecta a las familias que la usan."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El caso tiene dimensiones económica (cosechas y costos), ambiental (la quebrada) y social y de salud (las familias). Una buena decisión busca equilibrarlas.",
+    "tip": "Los problemas sociales rara vez son de una sola dimensión.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-023",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende modelos conceptuales, hechos históricos y los mecanismos de participación y protección de derechos de la Constitución.",
+    "difficulty": 2,
+    "enunciado": "La Comisión para el Esclarecimiento de la Verdad, creada tras el Acuerdo de Paz de 2016, tiene como propósito principal",
+    "options": [
+      {
+        "id": "a",
+        "text": "juzgar y encarcelar a todos los responsables del conflicto armado en todo el país.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Esa es una función de la justicia; la Comisión no juzga ni condena."
+      },
+      {
+        "id": "b",
+        "text": "negociar nuevos acuerdos de paz con los grupos armados que todavía siguen activos.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "La negociación se hace a través del Gobierno y no es función de la Comisión."
+      },
+      {
+        "id": "c",
+        "text": "decidir quiénes pueden ser candidatos en las elecciones de cada municipio.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "No tiene ninguna función electoral."
+      },
+      {
+        "id": "d",
+        "text": "esclarecer lo ocurrido en el conflicto, reconocer a las víctimas y promover la convivencia."
+      }
+    ],
+    "answer": "d",
+    "explanation": "La Comisión de la Verdad es un mecanismo extrajudicial del sistema de justicia transicional. Busca esclarecer lo sucedido en el conflicto, reconocer a las víctimas y contribuir a la convivencia y la no repetición.",
+    "tip": "Verdad, justicia, reparación y no repetición: cada mecanismo cumple una función distinta.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-024",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende modelos conceptuales, hechos históricos y los mecanismos de participación y protección de derechos de la Constitución.",
+    "difficulty": 2,
+    "enunciado": "El 20 de julio de 1810 se produjo en Santafé el llamado «Grito de Independencia». ¿Qué significó este hecho?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El fin de la guerra de independencia y el reconocimiento de España.",
+        "trampa": "desfase-temporal",
+        "porQueNo": "La guerra continuó casi una década; la independencia se consolidó en 1819."
+      },
+      {
+        "id": "b",
+        "text": "El inicio de un proceso en el que se formaron juntas de gobierno propias."
+      },
+      {
+        "id": "c",
+        "text": "La creación de la república de Colombia con su primera Constitución escrita.",
+        "trampa": "desfase-temporal",
+        "porQueNo": "La república y sus constituciones vinieron después, en los años siguientes."
+      },
+      {
+        "id": "d",
+        "text": "La llegada de los virreyes españoles a la ciudad de Santafé de Bogotá.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El virreinato existía desde antes; lo ocurrido fue una revuelta contra su autoridad."
+      }
+    ],
+    "answer": "b",
+    "explanation": "El 20 de julio de 1810, una discusión entre criollos y un comerciante español se convirtió en un movimiento que formó una Junta de Gobierno en Santafé. Fue un paso inicial hacia la independencia, que se consolidó en 1819 con la batalla de Boyacá.",
+    "tip": "Distingue el inicio del proceso (1810) de su consolidación (1819).",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-025",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Conoce la organización del Estado de acuerdo con la Constitución de 1991.",
+    "difficulty": 2,
+    "enunciado": "Un municipio decide cómo invertir una parte de su presupuesto: construye un parque con sus propios recursos y elige a su alcalde por voto. ¿Qué característica de la organización del Estado colombiano ilustra?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La descentralización y la autonomía de las entidades territoriales."
+      },
+      {
+        "id": "b",
+        "text": "El centralismo, porque todas las decisiones las toma el Presidente.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "En el centralismo las decisiones locales las toma el gobierno nacional; aquí decide el municipio."
+      },
+      {
+        "id": "c",
+        "text": "El federalismo, porque cada municipio tiene su propia Constitución.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Colombia es una república unitaria; los municipios no tienen constitución propia."
+      },
+      {
+        "id": "d",
+        "text": "La separación de poderes, porque el alcalde no puede ser juzgado.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El alcalde puede ser investigado y juzgado; la separación de poderes es otra cosa."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El artículo 1 de la Constitución dice que Colombia es una república unitaria, descentralizada y con autonomía de sus entidades territoriales. Los municipios eligen sus autoridades y manejan sus recursos dentro de la ley.",
+    "tip": "Unitaria no es lo mismo que centralizada: Colombia está descentralizada.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-026",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Conoce la organización del Estado de acuerdo con la Constitución de 1991.",
+    "difficulty": 2,
+    "enunciado": "El Congreso cita a un ministro para que responda por la política de su ministerio y puede votar una moción de censura. ¿Qué función cumple el Congreso en este caso?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Función judicial, porque condena al ministro.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "El Congreso no condena; su control es político, y la justicia penal es de los jueces."
+      },
+      {
+        "id": "b",
+        "text": "Control político sobre el gobierno."
+      },
+      {
+        "id": "c",
+        "text": "Función legislativa, porque aprueba una ley.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Citar al ministro no es aprobar una ley."
+      },
+      {
+        "id": "d",
+        "text": "Función electoral, porque elige a un nuevo ministro.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "El Presidente nombra a los ministros; el Congreso solo puede censurarlos."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Además de hacer las leyes, el Congreso ejerce control político: cita a los ministros, les pide explicaciones y puede aprobar una moción de censura, que obliga al ministro a dejar el cargo.",
+    "tip": "Congreso: hace leyes, controla políticamente al gobierno y reforma la Constitución.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-027",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento reflexivo y sistémico",
+    "afirmacion": "Evalúa decisiones, acciones u omisiones en relación con sus efectos sobre distintos actores y dimensiones.",
+    "difficulty": 3,
+    "enunciado": "Un estudiante publica en redes un meme falso con la foto y el nombre de un compañero para burlarse de él. ¿Qué derechos están en tensión en esta situación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El derecho al voto del compañero y el derecho de petición ante el colegio.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Ninguno de esos derechos se ve afectado por la publicación."
+      },
+      {
+        "id": "b",
+        "text": "La libertad de culto de ambos estudiantes y el derecho a la propiedad privada.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "No hay creencias religiosas ni bienes en juego."
+      },
+      {
+        "id": "c",
+        "text": "El derecho de huelga de los profesores y la libertad de asociación.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Son derechos laborales y de reunión, ajenos a esta situación."
+      },
+      {
+        "id": "d",
+        "text": "La libertad de expresión de quien publica y la honra y el buen nombre del compañero."
+      }
+    ],
+    "answer": "d",
+    "explanation": "La libertad de expresión protege opinar y comunicar, pero tiene límites cuando afecta la honra y el buen nombre de otra persona, sobre todo con información falsa. El caso exige ponderar ambos derechos.",
+    "tip": "Los derechos se ponderan: la libertad de expresión no justifica afectar la honra de otros.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-028",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende modelos conceptuales, sus características y contextos de aplicación.",
+    "difficulty": 2,
+    "enunciado": "En Colombia, los inmuebles se clasifican en estratos del 1 al 6 para cobrar los servicios públicos. ¿Cuál es el propósito de esta clasificación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decidir qué estudiantes pueden entrar a cada colegio público de su localidad o ciudad.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "No es un criterio de admisión; se usa para servicios públicos y algunos subsidios."
+      },
+      {
+        "id": "b",
+        "text": "Determinar el valor del voto de cada ciudadano en las elecciones de su zona.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Todos los votos valen igual."
+      },
+      {
+        "id": "c",
+        "text": "Cobrar tarifas distintas, de modo que los estratos altos pagan más y ayudan a subsidiar a los bajos."
+      },
+      {
+        "id": "d",
+        "text": "Evitar que las familias de estratos altos vivan en ciertos barrios de la ciudad.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El estrato no restringe dónde se puede vivir."
+      }
+    ],
+    "answer": "c",
+    "explanation": "El esquema de estratificación se usa para que los usuarios de estratos 5 y 6 paguen sobrecostos que ayudan a financiar subsidios a los estratos 1, 2 y 3 en los servicios públicos domiciliarios.",
+    "tip": "Estrato: criterio para tarifas de servicios públicos y subsidios.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-029",
+    "area": "sociales-ciudadanas",
+    "competencia": "Interpretación y análisis de perspectivas",
+    "afirmacion": "Evalúa usos sociales de las ciencias sociales.",
+    "difficulty": 2,
+    "stimulusId": "soc-st-v3-desempleo",
+    "enunciado": "Según la tabla, ¿cuál afirmación está respaldada por los datos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "El desempleo es mayor entre los jóvenes de 14 a 28 años que en los otros grupos."
+      },
+      {
+        "id": "b",
+        "text": "Los jóvenes no quieren trabajar, por eso hay más desempleo en ese grupo.",
+        "trampa": "opinion",
+        "porQueNo": "La tabla muestra cifras, no las razones ni las intenciones de los jóvenes."
+      },
+      {
+        "id": "c",
+        "text": "Las personas mayores de 50 años nunca tienen ningún problema para conseguir empleo.",
+        "trampa": "extremo",
+        "porQueNo": "La tabla muestra un 6 por cada 100: menor, pero no cero."
+      },
+      {
+        "id": "d",
+        "text": "El desempleo disminuye siempre que aumenta la edad.",
+        "trampa": "extremo",
+        "porQueNo": "La tabla solo muestra tres grupos; no permite generalizar «siempre»."
+      }
+    ],
+    "answer": "a",
+    "explanation": "En la tabla, 17 de cada 100 jóvenes buscan trabajo, frente a 8 y 6 en los otros grupos. Eso respalda decir que el desempleo es mayor en los jóvenes. Las razones no aparecen en los datos.",
+    "tip": "No confundas un dato (cuánto) con una explicación (por qué).",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-030",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento reflexivo y sistémico",
+    "afirmacion": "Evalúa usos sociales de las ciencias sociales.",
+    "difficulty": 3,
+    "stimulusId": "soc-st-v3-desempleo",
+    "enunciado": "Un político dice: «Como el desempleo juvenil es 17 % y el de los demás es menos, hay que obligar a las empresas a contratar a todos los jóvenes». ¿Cuál es la mejor crítica a este argumento?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La cifra del 17 % es falsa, porque en realidad en el país nadie pierde su empleo.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El enunciado y la tabla indican que sí hay desempleo juvenil."
+      },
+      {
+        "id": "b",
+        "text": "Los jóvenes no necesitan empleo porque los estudios son suficientes para vivir bien siempre.",
+        "trampa": "opinion",
+        "porQueNo": "Es una opinión sin sustento y no responde a la crítica del argumento."
+      },
+      {
+        "id": "c",
+        "text": "La cifra muestra el problema, pero no demuestra que la medida sea la solución adecuada."
+      },
+      {
+        "id": "d",
+        "text": "El argumento es correcto, porque cualquier medida que baje las cifras siempre es buena.",
+        "trampa": "opinion",
+        "porQueNo": "Una medida se evalúa por sus efectos para todos los actores, no solo por bajar una cifra."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Un dato puede mostrar que hay un problema, pero la medida propuesta debe evaluarse por separado: ¿por qué hay desempleo?, ¿qué efectos tendría obligar a contratar?, ¿hay alternativas como formación o incentivos?",
+    "tip": "Distingue entre diagnóstico (el dato) y propuesta (la solución).",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-031",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento social",
+    "afirmacion": "Comprende dimensiones espaciales y temporales de eventos, problemáticas y prácticas sociales.",
+    "difficulty": 2,
+    "enunciado": "La Guerra de los Mil Días (1899-1902) fue un conflicto civil entre",
+    "options": [
+      {
+        "id": "a",
+        "text": "colombianos y españoles, y terminó con la independencia definitiva en 1902.",
+        "trampa": "desfase-temporal",
+        "porQueNo": "La independencia se consolidó en 1819; la guerra de 1899 fue entre colombianos."
+      },
+      {
+        "id": "b",
+        "text": "colombianos y peruanos, y terminó con la pérdida de Panamá.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Esa es otra confrontación; Panamá se separó en 1903, en un contexto de debilidad posterior a la guerra civil."
+      },
+      {
+        "id": "c",
+        "text": "federalistas y centralistas, y terminó con la Constitución de 1991.",
+        "trampa": "desfase-temporal",
+        "porQueNo": "La Constitución de 1991 llegó casi un siglo después."
+      },
+      {
+        "id": "d",
+        "text": "liberales y conservadores, y terminó con el Tratado de Neerlandia."
+      }
+    ],
+    "answer": "d",
+    "explanation": "La Guerra de los Mil Días enfrentó a liberales y conservadores y dejó un país devastado. Terminó con tratados como el de Neerlandia en 1902. Un año después, Panamá se separó de Colombia.",
+    "tip": "Ubica la guerra a finales del siglo XIX y relaciona sus causas: la disputa entre dos partidos.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-032",
+    "area": "sociales-ciudadanas",
+    "competencia": "Interpretación y análisis de perspectivas",
+    "afirmacion": "Reconoce y compara perspectivas de actores y grupos sociales frente a una problemática.",
+    "difficulty": 2,
+    "stimulusId": "soc-st-v3-espacio",
+    "enunciado": "¿Qué interés defiende cada una de las dos voces?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Los dos defienden el derecho al trabajo y piden que haya más puestos en la calle.",
+        "trampa": "extremo",
+        "porQueNo": "El peatón no pide más puestos: se queja de los problemas de movilidad."
+      },
+      {
+        "id": "b",
+        "text": "La vendedora defiende su trabajo y su ingreso; el peatón defiende su seguridad y el espacio público."
+      },
+      {
+        "id": "c",
+        "text": "La vendedora defiende la seguridad vial y el peatón defiende el comercio informal.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Es al contrario: la seguridad la reclama el peatón, el comercio la vendedora."
+      },
+      {
+        "id": "d",
+        "text": "Los dos piden que se prohíba cualquier tipo de venta ambulante en toda la ciudad.",
+        "trampa": "extremo",
+        "porQueNo": "La vendedora quiere seguir vendiendo, y el peatón dice que le parece bien que la gente trabaje."
+      }
+    ],
+    "answer": "b",
+    "explanation": "La vendedora basa su posición en el derecho al trabajo y la subsistencia de su familia. El peatón se apoya en la seguridad y en que el espacio público es de todos. Ambos defienden valores legítimos que entran en conflicto.",
+    "tip": "En un conflicto, identifica qué derecho o valor defiende cada actor.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-033",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento reflexivo y sistémico",
+    "afirmacion": "Evalúa decisiones, acciones u omisiones en relación con sus efectos sobre distintos actores y dimensiones.",
+    "difficulty": 3,
+    "stimulusId": "soc-st-v3-espacio",
+    "enunciado": "Ante el conflicto por el uso de la acera, ¿cuál decisión de la alcaldía tiene en cuenta mejor los intereses de ambos actores?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prohibir toda la venta ambulante y multar a quienes sigan vendiendo en la calle.",
+        "trampa": "extremo",
+        "porQueNo": "Soluciona el problema del peatón, pero deja sin ingreso a las familias sin ofrecer alternativa."
+      },
+      {
+        "id": "b",
+        "text": "No hacer nada, porque cada persona debe resolver sus propios problemas sin ayuda.",
+        "trampa": "opinion",
+        "porQueNo": "Ignora el conflicto y mantiene el riesgo para los peatones."
+      },
+      {
+        "id": "c",
+        "text": "Reubicar a los vendedores en zonas habilitadas cercanas y dejar la acera libre."
+      },
+      {
+        "id": "d",
+        "text": "Permitir que los vendedores ocupen toda la acera sin ningún límite de horario.",
+        "trampa": "extremo",
+        "porQueNo": "Favorece a la vendedora, pero mantiene el peligro para los peatones."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Una decisión que atiende a ambos reconoce el derecho al trabajo y el derecho a transitar con seguridad, y busca una solución intermedia: reubicación en zonas autorizadas con acompañamiento.",
+    "tip": "Las soluciones más justas reconocen los intereses de todos los actores involucrados.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "soc-v3-034",
+    "area": "sociales-ciudadanas",
+    "competencia": "Pensamiento reflexivo y sistémico",
+    "afirmacion": "Comprende que los problemas sociales y sus soluciones involucran distintas dimensiones y reconoce relaciones entre ellas.",
+    "difficulty": 2,
+    "enunciado": "En una ciudad ubicada en ladera, familias de bajos ingresos construyen sus casas en zonas inclinadas sin permisos y sin obras de contención. ¿Qué enunciado relaciona mejor la dimensión espacial con la social?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La falta de vivienda asequible lleva a ocupar terrenos riesgosos y aumenta el peligro."
+      },
+      {
+        "id": "b",
+        "text": "Los deslizamientos ocurren únicamente porque llueve mucho en los meses de invierno.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "La lluvia influye, pero el riesgo aumenta por ocupar zonas inestables."
+      },
+      {
+        "id": "c",
+        "text": "Las familias construyen allí porque les gusta vivir en lugares altos y con vista a la ciudad.",
+        "trampa": "opinion",
+        "porQueNo": "Atribuye una preferencia sin evidencia; el caso apunta a falta de opciones."
+      },
+      {
+        "id": "d",
+        "text": "El riesgo es igual en cualquier zona de la ciudad, sea plana o inclinada.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El riesgo de deslizamiento es mayor en terrenos inclinados y sin obras."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El riesgo combina dimensión espacial (terrenos inclinados e inestables) y social (pobreza y falta de vivienda asequible). Resolverlo exige políticas de vivienda y de gestión del riesgo.",
+    "tip": "Cuando un riesgo parece natural, mira también qué decisiones sociales lo aumentan.",
+    "source": "original",
+    "reviewed": false
   }
 ]

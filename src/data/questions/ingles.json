@@ -1228,5 +1228,1070 @@
     "tip": "Primer condicional: If + presente, will + verbo.",
     "source": "original",
     "reviewed": false
+  },
+  {
+    "id": "ing-v3-001",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 2. Comprende el propósito de avisos y letreros e identifica el lugar donde podrían aparecer (A1–A2).",
+    "difficulty": 1,
+    "parte": 2,
+    "enunciado": "¿Dónde puedes ver este aviso? «CAUTION: WET FLOOR. Please walk slowly.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "On a street with heavy traffic.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Un aviso de piso mojado habla de un piso interior, no de una calle."
+      },
+      {
+        "id": "b",
+        "text": "In a hallway that has just been cleaned."
+      },
+      {
+        "id": "c",
+        "text": "In a room where people are sleeping.",
+        "trampa": "no-responde",
+        "porQueNo": "El aviso pide caminar despacio, no hacer silencio."
+      }
+    ],
+    "answer": "b",
+    "explanation": "«Wet floor» significa piso mojado y «walk slowly» pide caminar despacio. Es un aviso típico de un pasillo o un baño recién trapeado.",
+    "tip": "wet = mojado; floor = piso; slowly = despacio.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-002",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 2. Comprende el propósito de avisos y letreros e identifica el lugar donde podrían aparecer (A1–A2).",
+    "difficulty": 1,
+    "parte": 2,
+    "enunciado": "¿Dónde puedes ver este aviso? «SILENCE, PLEASE. Exams in progress.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "Outside a classroom with a test."
+      },
+      {
+        "id": "b",
+        "text": "Next to a football field during a school match.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "En una cancha no se pide silencio por un examen."
+      },
+      {
+        "id": "c",
+        "text": "In a restaurant kitchen at lunchtime today.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Una cocina es un lugar de trabajo, no un lugar de exámenes."
+      }
+    ],
+    "answer": "a",
+    "explanation": "«Exams in progress» significa que hay exámenes en curso, y «silence, please» pide silencio. Se ve en la puerta o en el pasillo de un salón.",
+    "tip": "in progress = en curso, en proceso.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-003",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 2. Comprende el propósito de avisos y letreros e identifica el lugar donde podrían aparecer (A1–A2).",
+    "difficulty": 2,
+    "parte": 2,
+    "enunciado": "¿Dónde puedes ver este aviso? «Keep your receipt. Items can be returned within 15 days.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "In a hospital waiting room in town.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "En un hospital no se devuelven productos con recibo."
+      },
+      {
+        "id": "b",
+        "text": "In a post office that sends letters.",
+        "trampa": "palabra-parecida",
+        "porQueNo": "«Return» también se usa con cartas devueltas, pero el aviso habla de devolver artículos comprados."
+      },
+      {
+        "id": "c",
+        "text": "In a store that sells shoes."
+      }
+    ],
+    "answer": "c",
+    "explanation": "«Receipt» es el recibo de compra e «items can be returned» dice que los artículos se pueden devolver. Es una política de tiendas.",
+    "tip": "receipt = recibo (la «p» no se pronuncia).",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-004",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 2. Comprende el propósito de avisos y letreros e identifica el lugar donde podrían aparecer (A1–A2).",
+    "difficulty": 2,
+    "parte": 2,
+    "enunciado": "¿Dónde puedes ver este aviso? «No flash photography. Please do not touch the paintings.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "In a movie theater.",
+        "trampa": "palabra-parecida",
+        "porQueNo": "Hay pantallas y pocas luces, pero allí no hay pinturas que tocar."
+      },
+      {
+        "id": "b",
+        "text": "In an art museum."
+      },
+      {
+        "id": "c",
+        "text": "In a supermarket.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Un supermercado no tiene pinturas ni restricciones de flash."
+      }
+    ],
+    "answer": "b",
+    "explanation": "«Paintings» son pinturas. Un lugar donde no se debe usar flash ni tocar las pinturas es un museo de arte.",
+    "tip": "flash photography = fotografía con flash.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-005",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 2. Comprende el propósito de avisos y letreros e identifica el lugar donde podrían aparecer (A1–A2).",
+    "difficulty": 2,
+    "parte": 2,
+    "enunciado": "¿Dónde puedes ver este aviso? «Passengers must show a valid ticket to the driver when they get on.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "In an airport check-in line.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Allí también se muestra un tiquete, pero se presenta al personal de la aerolínea y no al conductor."
+      },
+      {
+        "id": "b",
+        "text": "In a taxi without a meter.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El aviso menciona a los pasajeros y un tiquete válido, no una tarifa fija."
+      },
+      {
+        "id": "c",
+        "text": "On a city bus."
+      }
+    ],
+    "answer": "c",
+    "explanation": "«Driver» es el conductor y «get on» significa subir. Un aviso que pide mostrar un tiquete al conductor al subir corresponde a un bus.",
+    "tip": "get on = subir (a un bus, tren o avión); get off = bajar.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-006",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 2. Comprende el propósito de avisos y letreros e identifica el lugar donde podrían aparecer (A1–A2).",
+    "difficulty": 3,
+    "parte": 2,
+    "enunciado": "¿Dónde puedes ver este aviso? «All visitors must wash their hands before entering the ward.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "In a hospital."
+      },
+      {
+        "id": "b",
+        "text": "In a swimming pool.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "En la piscina también hay normas de higiene, pero no se habla de entrar a una sala («ward»)."
+      },
+      {
+        "id": "c",
+        "text": "In a hotel lobby.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Un lobby de hotel no tiene salas con ese tipo de normas."
+      }
+    ],
+    "answer": "a",
+    "explanation": "«Ward» es una sala de hospital y «visitors» son las visitas. Lavarse las manos antes de entrar es una norma de higiene hospitalaria.",
+    "tip": "ward = sala de un hospital; visitor = visitante.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-007",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 3. Elige la respuesta adecuada en conversaciones cortas de la vida cotidiana (A1–A2).",
+    "difficulty": 1,
+    "parte": 3,
+    "enunciado": "Completa la conversación. — «How was your weekend?»",
+    "options": [
+      {
+        "id": "a",
+        "text": "It was great. We went to the beach."
+      },
+      {
+        "id": "b",
+        "text": "I am twelve years old, and you?",
+        "trampa": "no-responde",
+        "porQueNo": "Responde a una pregunta sobre la edad, no sobre el fin de semana."
+      },
+      {
+        "id": "c",
+        "text": "Yes, I was at home on Friday.",
+        "trampa": "lectura-literal",
+        "porQueNo": "Usa «was», pero la pregunta no es de sí o no."
+      }
+    ],
+    "answer": "a",
+    "explanation": "«How was…?» pide una opinión o descripción. La respuesta natural cuenta cómo estuvo («great») y qué se hizo.",
+    "tip": "How was…? = ¿Cómo estuvo…?",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-008",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 3. Elige la respuesta adecuada en conversaciones cortas de la vida cotidiana (A1–A2).",
+    "difficulty": 1,
+    "parte": 3,
+    "enunciado": "Completa la conversación. — «Excuse me, where is the bathroom?»",
+    "options": [
+      {
+        "id": "a",
+        "text": "It's about five dollars, I think, sir.",
+        "trampa": "no-responde",
+        "porQueNo": "Habla de un precio; la pregunta es por un lugar."
+      },
+      {
+        "id": "b",
+        "text": "It's down the hall, on the left."
+      },
+      {
+        "id": "c",
+        "text": "Yes, I like it very much, thanks.",
+        "trampa": "no-responde",
+        "porQueNo": "No se responde con «yes» a una pregunta con «where»."
+      }
+    ],
+    "answer": "b",
+    "explanation": "«Where» pregunta por un lugar. La respuesta correcta indica una ubicación: al final del pasillo, a la izquierda.",
+    "tip": "Where = dónde. La respuesta debe dar un lugar.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-009",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 3. Elige la respuesta adecuada en conversaciones cortas de la vida cotidiana (A1–A2).",
+    "difficulty": 2,
+    "parte": 3,
+    "enunciado": "Completa la conversación. — «Would you mind opening the window?»",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, I would. I opened it a minute ago.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«Yes» aquí sería negarse («sí me molesta»), y la frase no encaja."
+      },
+      {
+        "id": "b",
+        "text": "No, I wouldn't. It's on the big table.",
+        "trampa": "no-responde",
+        "porQueNo": "Habla de ubicar un objeto; nadie preguntó dónde está algo."
+      },
+      {
+        "id": "c",
+        "text": "Not at all. It's very hot."
+      }
+    ],
+    "answer": "c",
+    "explanation": "«Would you mind…?» significa «¿te molestaría…?». Para aceptar se dice «Not at all» (para nada), porque la respuesta negativa indica que no hay problema.",
+    "tip": "Would you mind…? Aceptas con «Not at all» o «Sure».",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-010",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 3. Elige la respuesta adecuada en conversaciones cortas de la vida cotidiana (A1–A2).",
+    "difficulty": 2,
+    "parte": 3,
+    "enunciado": "Completa la conversación. — «I'd like a table for two, please.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, I have two tables at home now.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "La frase no tiene sentido en un restaurante."
+      },
+      {
+        "id": "b",
+        "text": "Of course. Inside or outside?"
+      },
+      {
+        "id": "c",
+        "text": "No problem. The bill is thirty dollars.",
+        "trampa": "desfase-temporal",
+        "porQueNo": "La cuenta se paga al final, no antes de sentarse."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Es una conversación entre un cliente y un mesero. La respuesta natural acepta y pregunta una preferencia para ubicarlo.",
+    "tip": "Piensa en la situación (restaurante) antes de elegir.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-011",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 3. Elige la respuesta adecuada en conversaciones cortas de la vida cotidiana (A1–A2).",
+    "difficulty": 3,
+    "parte": 3,
+    "enunciado": "Completa la conversación. — «Have you finished your homework?»",
+    "options": [
+      {
+        "id": "a",
+        "text": "Not yet. I'm on the last exercise."
+      },
+      {
+        "id": "b",
+        "text": "Yes, I did it yesterday at school, in class.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Contesta con pasado simple, pero la pregunta («Have you…?») pide «I have / I haven't»."
+      },
+      {
+        "id": "c",
+        "text": "No, I will finish it two days ago at home.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Mezcla futuro con una expresión del pasado."
+      }
+    ],
+    "answer": "a",
+    "explanation": "«Have you finished…?» pregunta si ya terminó. Responder «Not yet» es la forma natural de decir que todavía no.",
+    "tip": "yet = todavía (en negativas) o ya (en preguntas).",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-012",
+    "area": "ingles",
+    "competencia": "Uso pragmático del lenguaje",
+    "afirmacion": "Parte 3. Elige la respuesta adecuada en conversaciones cortas de la vida cotidiana (A1–A2).",
+    "difficulty": 3,
+    "parte": 3,
+    "enunciado": "Completa la conversación. — «I'm really sorry, I broke your pencil.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "You're welcome. I like your pencil.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«You're welcome» responde a un «thank you», no a una disculpa."
+      },
+      {
+        "id": "b",
+        "text": "Of course. I broke it on purpose.",
+        "trampa": "no-responde",
+        "porQueNo": "Contradice la situación: la persona se disculpa por un accidente."
+      },
+      {
+        "id": "c",
+        "text": "Don't worry. I have another."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Para responder a una disculpa se usa «Don't worry», «It's OK» o «No problem». «You're welcome» es para dar gracias.",
+    "tip": "Sorry: It's OK / Don't worry. Thanks: You're welcome.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-013",
+    "area": "ingles",
+    "competencia": "Gramática y léxico",
+    "afirmacion": "Parte 4. Selecciona la forma gramatical correcta para completar un texto (A2).",
+    "difficulty": 1,
+    "parte": 4,
+    "stimulusId": "ing-st-v3-p4-bogota",
+    "enunciado": "Espacio (1): «…my cousin Laura and I ___ the cable car to Monserrate.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "take",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "El texto cuenta algo del sábado pasado y necesita pasado."
+      },
+      {
+        "id": "b",
+        "text": "took"
+      },
+      {
+        "id": "c",
+        "text": "taking",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Sin un verbo auxiliar («were taking») no completa la oración."
+      }
+    ],
+    "answer": "b",
+    "explanation": "«Last Saturday» indica pasado. El pasado simple de «take» es «took».",
+    "tip": "Last + tiempo = pasado simple.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-014",
+    "area": "ingles",
+    "competencia": "Gramática y léxico",
+    "afirmacion": "Parte 4. Selecciona la forma gramatical correcta para completar un texto (A2).",
+    "difficulty": 1,
+    "parte": 4,
+    "stimulusId": "ing-st-v3-p4-bogota",
+    "enunciado": "Espacio (2): «It ___ a beautiful day…»",
+    "options": [
+      {
+        "id": "a",
+        "text": "was"
+      },
+      {
+        "id": "b",
+        "text": "were",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«Were» va con you, we y they; «it» lleva «was»."
+      },
+      {
+        "id": "c",
+        "text": "is",
+        "trampa": "desfase-temporal",
+        "porQueNo": "Es presente, pero el texto habla de un sábado pasado."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El texto está en pasado y el sujeto es «it», que va con «was».",
+    "tip": "I, he, she, it: was. You, we, they: were.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-015",
+    "area": "ingles",
+    "competencia": "Gramática y léxico",
+    "afirmacion": "Parte 4. Selecciona la forma gramatical correcta para completar un texto (A2).",
+    "difficulty": 2,
+    "parte": 4,
+    "stimulusId": "ing-st-v3-p4-bogota",
+    "enunciado": "Espacio (3): «…the view was ___ than I expected…»",
+    "options": [
+      {
+        "id": "a",
+        "text": "more good",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«Good» tiene comparativo irregular: «better»."
+      },
+      {
+        "id": "b",
+        "text": "best",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«Best» es superlativo; con «than» se necesita un comparativo."
+      },
+      {
+        "id": "c",
+        "text": "better"
+      }
+    ],
+    "answer": "c",
+    "explanation": "Con «than» se usa el comparativo. El comparativo de «good» es «better», que es irregular.",
+    "tip": "good, better, best. Con «than» va el comparativo.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-016",
+    "area": "ingles",
+    "competencia": "Gramática y léxico",
+    "afirmacion": "Parte 4. Selecciona la forma gramatical correcta para completar un texto (A2).",
+    "difficulty": 2,
+    "parte": 4,
+    "stimulusId": "ing-st-v3-p4-bogota",
+    "enunciado": "Espacio (4): «…there weren't ___ people in the restaurant…»",
+    "options": [
+      {
+        "id": "a",
+        "text": "much",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«Much» se usa con sustantivos incontables; «people» es contable."
+      },
+      {
+        "id": "b",
+        "text": "a little",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«A little» también va con incontables y no se usa en negaciones así."
+      },
+      {
+        "id": "c",
+        "text": "many"
+      }
+    ],
+    "answer": "c",
+    "explanation": "«People» es contable en plural, así que se usa «many» en negativas y preguntas.",
+    "tip": "many + contables; much + incontables.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-017",
+    "area": "ingles",
+    "competencia": "Gramática y léxico",
+    "afirmacion": "Parte 4. Selecciona la forma gramatical correcta para completar un texto (A2).",
+    "difficulty": 3,
+    "parte": 4,
+    "stimulusId": "ing-st-v3-p4-bogota",
+    "enunciado": "Espacio (5): «…we were tired, ___ we were also very happy.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "because",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«Because» da una causa; estar felices no es causa de estar cansados."
+      },
+      {
+        "id": "b",
+        "text": "but"
+      },
+      {
+        "id": "c",
+        "text": "so",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«So» expresa consecuencia, pero aquí se contrastan dos ideas."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Cansados y felices son ideas que se contrastan: «but» (pero) une ideas opuestas.",
+    "tip": "but = contraste; so = consecuencia; because = causa.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-018",
+    "area": "ingles",
+    "competencia": "Comprensión de lectura",
+    "afirmacion": "Parte 5. Comprende información explícita de un texto sencillo (A2).",
+    "difficulty": 1,
+    "parte": 5,
+    "stimulusId": "ing-st-v3-p5-verde",
+    "enunciado": "When do the classes collect the material?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every Friday."
+      },
+      {
+        "id": "b",
+        "text": "Every day.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El nombre del proyecto y el texto dicen que es los viernes."
+      },
+      {
+        "id": "c",
+        "text": "Once a month.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto dice «every Friday», no una vez al mes."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El texto dice: «Every Friday, each class collects…».",
+    "tip": "Busca la expresión de tiempo (every Friday).",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-019",
+    "area": "ingles",
+    "competencia": "Comprensión de lectura",
+    "afirmacion": "Parte 5. Comprende información explícita de un texto sencillo (A2).",
+    "difficulty": 1,
+    "parte": 5,
+    "stimulusId": "ing-st-v3-p5-verde",
+    "enunciado": "Who takes the material to the recycling center?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A group of ninth-grade students."
+      },
+      {
+        "id": "b",
+        "text": "The cafeteria workers.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Las trabajadoras de la cafetería solo se mencionan en el proyecto de compostaje."
+      },
+      {
+        "id": "c",
+        "text": "The teachers of each class.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto no dice que lo hagan los profesores."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El texto dice: «A group of ninth-grade students counts the material and takes it to a recycling center».",
+    "tip": "Subraya quién hace cada acción (who).",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-020",
+    "area": "ingles",
+    "competencia": "Comprensión de lectura",
+    "afirmacion": "Parte 5. Comprende información explícita de un texto sencillo (A2).",
+    "difficulty": 2,
+    "parte": 5,
+    "stimulusId": "ing-st-v3-p5-verde",
+    "enunciado": "What did the students do with the money from selling the material?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They paid for a school trip.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto no menciona ningún viaje."
+      },
+      {
+        "id": "b",
+        "text": "They bought plants for the school garden."
+      },
+      {
+        "id": "c",
+        "text": "They bought new boxes for the classes.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto no dice que compraran cajas."
+      }
+    ],
+    "answer": "b",
+    "explanation": "El texto dice: «With the money… the students bought plants for the school garden».",
+    "tip": "Con preguntas «What did…», busca el verbo en pasado.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-021",
+    "area": "ingles",
+    "competencia": "Comprensión de lectura",
+    "afirmacion": "Parte 5. Comprende información explícita de un texto sencillo (A2).",
+    "difficulty": 2,
+    "parte": 5,
+    "stimulusId": "ing-st-v3-p5-verde",
+    "enunciado": "What does the school want to do next year?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Collect more plastic bottles than paper.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "El texto no habla de recolectar más botellas."
+      },
+      {
+        "id": "b",
+        "text": "Build a new cafeteria.",
+        "trampa": "palabra-parecida",
+        "porQueNo": "La cafetería se menciona solo como fuente de los residuos de comida."
+      },
+      {
+        "id": "c",
+        "text": "Start a compost project with food waste."
+      }
+    ],
+    "answer": "c",
+    "explanation": "El texto dice: «Next year, the school wants to start a compost project with food waste from the cafeteria».",
+    "tip": "next year = el próximo año; busca la palabra en el texto.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-022",
+    "area": "ingles",
+    "competencia": "Comprensión de lectura",
+    "afirmacion": "Parte 5. Comprende información explícita de un texto sencillo (A2).",
+    "difficulty": 3,
+    "parte": 5,
+    "stimulusId": "ing-st-v3-p5-verde",
+    "enunciado": "Which sentence is true according to the text?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Students separate the material at the recycling center.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Las clases lo separan en cajas en el colegio, no en el centro de reciclaje."
+      },
+      {
+        "id": "b",
+        "text": "The school collected more than 900 kilos in 2026."
+      },
+      {
+        "id": "c",
+        "text": "Green Fridays only collects paper and cans.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "También se recogen botellas de plástico."
+      }
+    ],
+    "answer": "b",
+    "explanation": "La segunda parte del texto dice que en 2026 se recolectaron más de 900 kilos.",
+    "tip": "Verifica cada opción con el texto, no con lo que supones.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-023",
+    "area": "ingles",
+    "competencia": "Comprensión de lectura",
+    "afirmacion": "Parte 6. Comprende las ideas implícitas, las intenciones y las opiniones de un texto (B1).",
+    "difficulty": 2,
+    "parte": 6,
+    "stimulusId": "ing-st-v3-p6-camila",
+    "enunciado": "What is the main purpose of Camila's note?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To accept the invitation and say she will arrive later."
+      },
+      {
+        "id": "b",
+        "text": "To cancel her visit because she is ill.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "La que no está bien es su abuela, no Camila, y ella sí quiere ir."
+      },
+      {
+        "id": "c",
+        "text": "To ask Sofía to move the party to another day.",
+        "trampa": "no-responde",
+        "porQueNo": "No pide cambiar la fecha; propone llegar tarde."
+      },
+      {
+        "id": "d",
+        "text": "To invite Sofía to her grandmother's lunch.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "El almuerzo es de su abuela; no invita a Sofía a ir."
+      }
+    ],
+    "answer": "a",
+    "explanation": "Camila agradece la invitación, explica que tiene un almuerzo familiar y propone llegar sobre las 5:00. Acepta, pero más tarde.",
+    "tip": "Lee la idea completa: aceptar con una condición no es rechazar.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-024",
+    "area": "ingles",
+    "competencia": "Comprensión de lectura",
+    "afirmacion": "Parte 6. Comprende las ideas implícitas, las intenciones y las opiniones de un texto (B1).",
+    "difficulty": 2,
+    "parte": 6,
+    "stimulusId": "ing-st-v3-p6-camila",
+    "enunciado": "What does Camila mean when she says \"I can't miss it\"?",
+    "options": [
+      {
+        "id": "a",
+        "text": "She cannot find the restaurant.",
+        "trampa": "palabra-parecida",
+        "porQueNo": "«Miss» aquí es «faltar a», no «no encontrar»."
+      },
+      {
+        "id": "b",
+        "text": "She doesn't want to eat lunch.",
+        "trampa": "no-responde",
+        "porQueNo": "No habla de comer, sino de la obligación de asistir."
+      },
+      {
+        "id": "c",
+        "text": "She has to be at the lunch."
+      },
+      {
+        "id": "d",
+        "text": "She will lose her grandmother's address.",
+        "trampa": "palabra-parecida",
+        "porQueNo": "«Miss» no significa «perder» un objeto en esta frase."
+      }
+    ],
+    "answer": "c",
+    "explanation": "«I can't miss it» significa que no puede faltar al almuerzo. Su madre insiste porque la abuela no se siente bien.",
+    "tip": "miss puede ser «perderse» algo, «extrañar» o «faltar a» según el contexto.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-025",
+    "area": "ingles",
+    "competencia": "Comprensión de lectura",
+    "afirmacion": "Parte 6. Comprende las ideas implícitas, las intenciones y las opiniones de un texto (B1).",
+    "difficulty": 3,
+    "parte": 6,
+    "stimulusId": "ing-st-v3-p6-camila",
+    "enunciado": "What can we infer about Camila's grandmother?",
+    "options": [
+      {
+        "id": "a",
+        "text": "She lives in another country.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "El texto dice que el almuerzo es en la ciudad y Camila lo atenderá."
+      },
+      {
+        "id": "b",
+        "text": "She is angry with Sofía's family.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "No hay ninguna relación con la familia de Sofía."
+      },
+      {
+        "id": "c",
+        "text": "She wants to go to the birthday party.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "El texto no habla de que ella vaya."
+      },
+      {
+        "id": "d",
+        "text": "Her family is worried about her health."
+      }
+    ],
+    "answer": "d",
+    "explanation": "La nota dice que la abuela «has not been feeling well», y por eso la madre de Camila insiste en no faltar. Se infiere preocupación de la familia por su salud.",
+    "tip": "Una inferencia se apoya en pistas del texto, no en datos nuevos.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-026",
+    "area": "ingles",
+    "competencia": "Comprensión de lectura",
+    "afirmacion": "Parte 6. Comprende las ideas implícitas, las intenciones y las opiniones de un texto (B1).",
+    "difficulty": 3,
+    "parte": 6,
+    "stimulusId": "ing-st-v3-p6-camila",
+    "enunciado": "What is true about Camila's gift for Sofía?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Camila will buy it before the party.",
+        "trampa": "desfase-temporal",
+        "porQueNo": "Dice «I already have your present»: ya la tiene."
+      },
+      {
+        "id": "b",
+        "text": "It is already bought, but Sofía does not know what it is."
+      },
+      {
+        "id": "c",
+        "text": "Camila will give it at her grandmother's lunch.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Se la dará a Sofía; el almuerzo es otro evento."
+      },
+      {
+        "id": "d",
+        "text": "Sofía has chosen it with Camila.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Camila dice que no le va a contar qué es."
+      }
+    ],
+    "answer": "b",
+    "explanation": "«I already have your present» indica que ya lo tiene; «I won't tell you what it is» indica que es una sorpresa.",
+    "tip": "already = ya; won't tell = no voy a decir.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-027",
+    "area": "ingles",
+    "competencia": "Gramática y léxico",
+    "afirmacion": "Parte 7. Completa un texto con la palabra de significado o estructura correcta (B1).",
+    "difficulty": 2,
+    "parte": 7,
+    "stimulusId": "ing-st-v3-p7-marta",
+    "enunciado": "Espacio (1): «___ she didn't have much money, she collected books…»",
+    "options": [
+      {
+        "id": "a",
+        "text": "Although"
+      },
+      {
+        "id": "b",
+        "text": "Because",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Indicaría causa: no tener dinero no explica que recogiera libros."
+      },
+      {
+        "id": "c",
+        "text": "Unless",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Significa «a menos que» y no encaja con un hecho ya ocurrido."
+      },
+      {
+        "id": "d",
+        "text": "Therefore",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Significa «por lo tanto» y no se usa al comienzo para contrastar."
+      }
+    ],
+    "answer": "a",
+    "explanation": "«Although» introduce un contraste: a pesar de tener poco dinero, consiguió libros.",
+    "tip": "although = aunque, a pesar de que.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-028",
+    "area": "ingles",
+    "competencia": "Gramática y léxico",
+    "afirmacion": "Parte 7. Completa un texto con la palabra de significado o estructura correcta (B1).",
+    "difficulty": 2,
+    "parte": 7,
+    "stimulusId": "ing-st-v3-p7-marta",
+    "enunciado": "Espacio (2): «…she rides to farms ___ children cannot go to a library.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "who",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«Who» se refiere a personas; «farms» es un lugar."
+      },
+      {
+        "id": "b",
+        "text": "which",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Con «which» faltaría una preposición («in which»)."
+      },
+      {
+        "id": "c",
+        "text": "when",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«When» se refiere a un momento, no a un lugar."
+      },
+      {
+        "id": "d",
+        "text": "where"
+      }
+    ],
+    "answer": "d",
+    "explanation": "Para hablar de un lugar se usa el relativo «where».",
+    "tip": "where = lugar; when = tiempo; who = persona.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-029",
+    "area": "ingles",
+    "competencia": "Vocabulario",
+    "afirmacion": "Parte 7. Completa un texto con la palabra de significado o estructura correcta (B1).",
+    "difficulty": 3,
+    "parte": 7,
+    "stimulusId": "ing-st-v3-p7-marta",
+    "enunciado": "Espacio (3): «Last year, she ___ more than 300 books to families.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "borrowed",
+        "trampa": "palabra-parecida",
+        "porQueNo": "«Borrow» es tomar prestado; Marta los presta a otros."
+      },
+      {
+        "id": "b",
+        "text": "lent"
+      },
+      {
+        "id": "c",
+        "text": "lend",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Es presente o infinitivo; el texto está en pasado («last year»)."
+      },
+      {
+        "id": "d",
+        "text": "has lent",
+        "trampa": "desfase-temporal",
+        "porQueNo": "El presente perfecto no se usa con «last year»."
+      }
+    ],
+    "answer": "b",
+    "explanation": "«Lend» significa prestar y su pasado es «lent». Marta presta libros a las familias.",
+    "tip": "lend = prestar (lent); borrow = pedir prestado.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-030",
+    "area": "ingles",
+    "competencia": "Gramática y léxico",
+    "afirmacion": "Parte 7. Completa un texto con la palabra de significado o estructura correcta (B1).",
+    "difficulty": 2,
+    "parte": 7,
+    "stimulusId": "ing-st-v3-p7-marta",
+    "enunciado": "Espacio (4): «…reading is ___ important as eating…»",
+    "options": [
+      {
+        "id": "a",
+        "text": "so",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«So important as» no es la estructura de comparación de igualdad."
+      },
+      {
+        "id": "b",
+        "text": "more",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«More important as» mezcla dos estructuras; se diría «more important than»."
+      },
+      {
+        "id": "c",
+        "text": "as"
+      },
+      {
+        "id": "d",
+        "text": "the",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«The» no forma una comparación de igualdad."
+      }
+    ],
+    "answer": "c",
+    "explanation": "La comparación de igualdad es «as + adjetivo + as».",
+    "tip": "as + adjetivo + as: igualdad.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "ing-v3-031",
+    "area": "ingles",
+    "competencia": "Gramática y léxico",
+    "afirmacion": "Parte 7. Completa un texto con la palabra de significado o estructura correcta (B1).",
+    "difficulty": 3,
+    "parte": 7,
+    "stimulusId": "ing-st-v3-p7-marta",
+    "enunciado": "Espacio (5): «…reading is as important as eating, ___ it helps children learn about the world.»",
+    "options": [
+      {
+        "id": "a",
+        "text": "but",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«But» expresa contraste, y aquí se da una razón."
+      },
+      {
+        "id": "b",
+        "text": "because"
+      },
+      {
+        "id": "c",
+        "text": "so",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "«So» expresa consecuencia, y aquí se necesita la causa."
+      },
+      {
+        "id": "d",
+        "text": "unless",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Significa «a menos que» y rompe el sentido de la frase."
+      }
+    ],
+    "answer": "b",
+    "explanation": "La segunda parte da la razón de por qué leer es importante: ayuda a aprender del mundo. Por eso se usa «because».",
+    "tip": "because = causa; so = consecuencia.",
+    "source": "original",
+    "reviewed": false
   }
 ]

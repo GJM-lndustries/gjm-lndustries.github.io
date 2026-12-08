@@ -27,10 +27,10 @@ export const DIFFICULTY_LABEL: Record<1 | 2 | 3, string> = {
  */
 export const BANK_COUNTS: Record<AreaId, number> = {
   matematicas: 81,
-  "lectura-critica": 37,
+  "lectura-critica": 63,
   "ciencias-naturales": 77,
-  "sociales-ciudadanas": 45,
-  ingles: 33,
+  "sociales-ciudadanas": 79,
+  ingles: 64,
 };
 
 export const BANK_TOTAL = Object.values(BANK_COUNTS).reduce((s, n) => s + n, 0);

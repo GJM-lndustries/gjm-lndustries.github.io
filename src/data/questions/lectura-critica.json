@@ -1441,5 +1441,1019 @@
     "tip": "En una caricatura, el remate (la última frase) suele contener la crítica.",
     "source": "original",
     "reviewed": false
+  },
+  {
+    "id": "lc-v3-001",
+    "area": "lectura-critica",
+    "competencia": "Identificar y entender los contenidos locales",
+    "afirmacion": "Identifica y entiende los eventos, ideas, afirmaciones y demás elementos locales presentes en un texto.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo literario",
+    "stimulusId": "lc-st-v3-reloj",
+    "enunciado": "Según el texto, ¿por qué el abuelo Efraín dejó el reloj detenido en las cuatro y diez?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Porque era la hora en que llegaba su esposa y el reloj se detuvo el día en que murió."
+      },
+      {
+        "id": "b",
+        "text": "Porque no sabía cómo se arreglan los relojes de pared y le daba pena decirlo a los demás.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto no dice eso; lo cuenta la tía Lucía y la causa es afectiva."
+      },
+      {
+        "id": "c",
+        "text": "Porque era la hora a la que cerraba la ferretería y se iba a descansar a casa.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Cerraba cinco minutos para ir a esperar a su esposa, pero no cerraba la tienda a esa hora."
+      },
+      {
+        "id": "d",
+        "text": "Porque la pila costaba demasiado y prefería ahorrar el dinero de la ferretería.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "La narradora compra una pila con su propio dinero; el costo no es la razón."
+      }
+    ],
+    "answer": "a",
+    "explanation": "La tía Lucía le cuenta que a las cuatro y diez llegaba el bus de la escuela donde enseñaba la abuela Rosa, y que el reloj se detuvo a esa hora el día de su muerte; el abuelo decidió no moverlo.",
+    "tip": "Cuando el narrador no dice la causa al principio, busca el momento del texto donde otro personaje la revela.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-002",
+    "area": "lectura-critica",
+    "competencia": "Identificar y entender los contenidos locales",
+    "afirmacion": "Identifica y entiende los eventos, ideas, afirmaciones y demás elementos locales presentes en un texto.",
+    "difficulty": 1,
+    "tipoTexto": "Continuo literario",
+    "stimulusId": "lc-st-v3-reloj",
+    "enunciado": "¿Qué respondía el abuelo cuando le decían que su reloj «se había muerto»?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que lo mandaría a arreglar cuando tuviera tiempo.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Nunca dijo que lo fuera a arreglar; defendía que el reloj estaba como debía estar."
+      },
+      {
+        "id": "b",
+        "text": "Que el reloj era un regalo y no se podía cambiar.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "El texto no dice que fuera un regalo; la razón es la historia con su esposa."
+      },
+      {
+        "id": "c",
+        "text": "Que no estaba muerto, sino en su hora."
+      },
+      {
+        "id": "d",
+        "text": "Que los clientes no debían preocuparse por el tiempo.",
+        "trampa": "no-responde",
+        "porQueNo": "No habla de la preocupación de los clientes, sino del reloj."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Cuando el panadero le dice que el reloj se le murió, el abuelo responde: «No se murió. Está en su hora».",
+    "tip": "Las respuestas literales se encuentran subrayando lo que dice el personaje con sus propias palabras.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-003",
+    "area": "lectura-critica",
+    "competencia": "Comprender cómo se articulan las partes de un texto",
+    "afirmacion": "Comprende cómo se relacionan las partes de un texto (conectores, estructura) para darle un sentido global.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo literario",
+    "stimulusId": "lc-st-v3-reloj",
+    "enunciado": "¿Qué función cumple el cuarto párrafo, en el que el abuelo ve las manecillas movidas y las devuelve a su lugar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Describe el paisaje de Pamplona y las calles para ubicar el lugar de la historia.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "El párrafo se centra en las acciones del abuelo, no en el paisaje."
+      },
+      {
+        "id": "b",
+        "text": "Resume la vida del abuelo y los trabajos que tuvo antes de montar la ferretería en la esquina.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "No hay datos biográficos en ese párrafo, solo una escena."
+      },
+      {
+        "id": "c",
+        "text": "Presenta la solución definitiva del conflicto entre la narradora y su abuelo.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Aún no hay solución: la reconciliación aparece después de saber la historia."
+      },
+      {
+        "id": "d",
+        "text": "Muestra con acciones el dolor del abuelo y prepara la revelación del párrafo siguiente."
+      }
+    ],
+    "answer": "d",
+    "explanation": "El abuelo no habla: se queda mirando la pared, sube con lentitud y devuelve las manecillas. Esa reacción muestra lo importante que era el reloj y crea la pregunta que se resuelve cuando la tía Lucía cuenta la historia.",
+    "tip": "En un cuento, las reacciones sin palabras suelen anunciar algo que se explica más adelante.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-004",
+    "area": "lectura-critica",
+    "competencia": "Comprender cómo se articulan las partes de un texto",
+    "afirmacion": "Identifica y caracteriza las diferentes voces o situaciones presentes en un texto.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo literario",
+    "stimulusId": "lc-st-v3-reloj",
+    "enunciado": "¿Cómo cambia, a lo largo del cuento, la forma en que la narradora mira el reloj?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pasa de quererlo mucho a considerarlo un estorbo para el negocio de la tienda.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Es al contrario: al principio quiere arreglarlo y al final lo cuida."
+      },
+      {
+        "id": "b",
+        "text": "Pasa de verlo como un aparato dañado a entender que guarda un recuerdo."
+      },
+      {
+        "id": "c",
+        "text": "Pasa de ignorarlo a creer que tiene un valor económico muy alto en el mercado.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El valor que descubre es afectivo, no económico."
+      },
+      {
+        "id": "d",
+        "text": "No cambia: al final todavía piensa que el reloj debe funcionar bien.",
+        "trampa": "extremo",
+        "porQueNo": "Cambia: limpia el marco y defiende el reloj ante el panadero."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Al principio la narradora, «muy lista», cree que el reloj solo necesita una pila. Después de conocer la historia de la abuela Rosa, limpia el reloj y repite la respuesta de su abuelo.",
+    "tip": "Para ver el cambio de un personaje, compara su actitud al inicio con la del final.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-005",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Reconoce contenidos valorativos presentes en un texto.",
+    "difficulty": 3,
+    "tipoTexto": "Continuo literario",
+    "stimulusId": "lc-st-v3-reloj",
+    "enunciado": "¿Qué representa, en el cuento, el reloj detenido en las cuatro y diez?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La manera en que el abuelo conserva viva la memoria de su esposa."
+      },
+      {
+        "id": "b",
+        "text": "El atraso de los pueblos pequeños frente a las ciudades más grandes.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Nada en el texto compara el pueblo con la ciudad; el reloj es una cuestión personal."
+      },
+      {
+        "id": "c",
+        "text": "El descuido del abuelo con sus propios negocios.",
+        "trampa": "opinion",
+        "porQueNo": "Atiende bien la ferretería; el reloj parado es una decisión, no un descuido."
+      },
+      {
+        "id": "d",
+        "text": "La rutina de un trabajo que no deja tiempo para nada más.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Habla del trabajo, pero el reloj señala el momento que el abuelo espera a su esposa, no el trabajo."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El reloj marca la hora en que llegaba la abuela Rosa. Al dejarlo ahí, el abuelo mantiene ese momento de su vida con ella; por eso dice que el reloj «está en su hora».",
+    "tip": "Un objeto que se repite en un cuento suele ser un símbolo: pregúntate qué guarda para el personaje.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-006",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Reconoce las estrategias discursivas en un texto.",
+    "difficulty": 3,
+    "tipoTexto": "Continuo literario",
+    "stimulusId": "lc-st-v3-reloj",
+    "enunciado": "Al final, la narradora responde por su abuelo: «No, señor. Está en su hora». ¿Qué muestra esta frase?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que ella se burla del panadero igual que lo hacía su abuelo desde siempre.",
+        "trampa": "opinion",
+        "porQueNo": "El tono no es de burla: es de respeto por lo que el reloj significa."
+      },
+      {
+        "id": "b",
+        "text": "Que ella ya olvidó el error que cometió al ponerle la pila nueva al reloj.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Su gesto de limpiar el reloj y repetir la frase muestra que lo recuerda y lo ha entendido."
+      },
+      {
+        "id": "c",
+        "text": "Que ella adoptó la mirada del abuelo y protege el sentido del reloj."
+      },
+      {
+        "id": "d",
+        "text": "Que ella quiere convencer al panadero de que el reloj sí funciona bien.",
+        "trampa": "lectura-literal",
+        "porQueNo": "Repite la frase del abuelo no para convencer sobre el mecanismo, sino para defender su sentido."
+      }
+    ],
+    "answer": "c",
+    "explanation": "La narradora repite las mismas palabras del abuelo, pero ahora entiende qué significan. La repetición cierra el cuento: ella se vuelve cuidadora de ese recuerdo sin necesidad de explicarlo a nadie.",
+    "tip": "Cuando un final repite una frase del comienzo, fíjate en cómo cambia su sentido.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-007",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Reconoce las estrategias discursivas en un texto.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo literario",
+    "stimulusId": "lc-st-v3-reloj",
+    "enunciado": "En el texto se dice que los clientes trataban el reloj «con la confianza con que se trata a un pariente raro». ¿Qué sugiere esta comparación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que los clientes sentían miedo del reloj por su aspecto tan antiguo y oscuro.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "La confianza de la comparación indica cercanía, no miedo."
+      },
+      {
+        "id": "b",
+        "text": "Que los clientes lo aceptaban con cariño, aunque les parecía extraño."
+      },
+      {
+        "id": "c",
+        "text": "Que el reloj era en realidad un familiar lejano del abuelo Efraín.",
+        "trampa": "lectura-literal",
+        "porQueNo": "Es una comparación, no un dato literal: el reloj no es una persona."
+      },
+      {
+        "id": "d",
+        "text": "Que los clientes querían comprarle ese reloj al abuelo Efraín.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Nada sugiere que quisieran comprarlo; solo se burlaban con afecto."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Un pariente raro es alguien que nos parece extraño, pero a quien aceptamos y queremos. La comparación indica que los clientes bromeaban sobre el reloj sin dejar de aceptarlo como parte de la tienda.",
+    "tip": "En una comparación, pasa a lo figurado: no leas la palabra de forma literal.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-008",
+    "area": "lectura-critica",
+    "competencia": "Identificar y entender los contenidos locales",
+    "afirmacion": "Identifica y entiende los eventos, ideas, afirmaciones y demás elementos locales presentes en un texto.",
+    "difficulty": 1,
+    "tipoTexto": "Discontinuo informativo",
+    "stimulusId": "lc-st-v3-agua",
+    "enunciado": "Según la tabla, ¿cuántos litros por segundo se pierden en la etapa de distribución?",
+    "options": [
+      {
+        "id": "a",
+        "text": "160",
+        "trampa": "lectura-literal",
+        "porQueNo": "Es la pérdida total de todas las etapas, no la de la distribución."
+      },
+      {
+        "id": "b",
+        "text": "15",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Es la pérdida en la etapa de tratamiento."
+      },
+      {
+        "id": "c",
+        "text": "135"
+      },
+      {
+        "id": "d",
+        "text": "475",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Es el agua que entra a la distribución, no la que se pierde."
+      }
+    ],
+    "answer": "c",
+    "explanation": "En la fila «3. Distribución», la columna «Agua que se pierde» dice 135 litros por segundo.",
+    "tip": "En una tabla, confirma la fila y la columna antes de elegir el número.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-009",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Establece la validez e implicaciones de un enunciado de un texto argumentativo o expositivo.",
+    "difficulty": 2,
+    "tipoTexto": "Discontinuo informativo",
+    "stimulusId": "lc-st-v3-agua",
+    "enunciado": "¿Cuál conclusión está respaldada por la infografía y la tabla?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La mayor pérdida ocurre en la captación, porque el río es de montaña.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "En la captación se pierden 10 litros por segundo, la cifra más baja."
+      },
+      {
+        "id": "b",
+        "text": "La mayor pérdida de agua ocurre en la red de distribución."
+      },
+      {
+        "id": "c",
+        "text": "La planta de tratamiento es la etapa que más agua desperdicia.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Pierde 15 litros por segundo, mucho menos que la distribución."
+      },
+      {
+        "id": "d",
+        "text": "Todas las etapas pierden aproximadamente la misma cantidad de agua.",
+        "trampa": "extremo",
+        "porQueNo": "Las pérdidas son muy distintas: de 10 a 135 litros por segundo."
+      }
+    ],
+    "answer": "b",
+    "explanation": "En la distribución se pierden 135 de los 160 litros por segundo, más de las tres cuartas partes del total. Por eso es la etapa de mayor pérdida.",
+    "tip": "Para concluir con una tabla, compara los valores entre las filas.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-010",
+    "area": "lectura-critica",
+    "competencia": "Identificar y entender los contenidos locales",
+    "afirmacion": "Identifica y entiende los eventos, ideas, afirmaciones y demás elementos locales presentes en un texto.",
+    "difficulty": 2,
+    "tipoTexto": "Discontinuo informativo",
+    "stimulusId": "lc-st-v3-agua",
+    "enunciado": "¿Qué porcentaje del agua captada llega a las viviendas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "68 %"
+      },
+      {
+        "id": "b",
+        "text": "32 %",
+        "trampa": "lectura-literal",
+        "porQueNo": "Es el porcentaje que se pierde, no el que llega."
+      },
+      {
+        "id": "c",
+        "text": "85 %",
+        "trampa": "error-calculo",
+        "porQueNo": "Resulta de dividir 340 entre 400, un valor que no aparece en la tabla."
+      },
+      {
+        "id": "d",
+        "text": "72 %",
+        "trampa": "error-calculo",
+        "porQueNo": "Sale de dividir un dato equivocado; 340 ÷ 500 = 0,68."
+      }
+    ],
+    "answer": "a",
+    "explanation": "Llegan 340 de los 500 litros por segundo captados: 340 ÷ 500 = 0,68, es decir, el 68 %.",
+    "tip": "Un porcentaje compara la parte con el total de partida.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-011",
+    "area": "lectura-critica",
+    "competencia": "Comprender cómo se articulan las partes de un texto",
+    "afirmacion": "Comprende cómo se relacionan formal y semánticamente los elementos locales de un texto para darle un sentido global.",
+    "difficulty": 2,
+    "tipoTexto": "Discontinuo informativo",
+    "stimulusId": "lc-st-v3-agua",
+    "enunciado": "¿Qué función cumple el «Texto de apoyo» respecto a la tabla?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Repite uno por uno los datos de la tabla sin agregar ninguna información.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Retoma cifras, pero además interpreta y agrega información (edad de tuberías, propuestas)."
+      },
+      {
+        "id": "b",
+        "text": "Contradice las cifras de la tabla con datos de otro estudio sobre el río.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Las cifras del texto (500, 340, 160) coinciden con la tabla."
+      },
+      {
+        "id": "c",
+        "text": "Explica cómo se fabrican y se instalan las tuberías de toda la ciudad de Villa Aurora.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "El texto habla de su estado y de las pérdidas, no de su fabricación."
+      },
+      {
+        "id": "d",
+        "text": "Interpreta los datos, señala el problema y presenta las propuestas de la empresa."
+      }
+    ],
+    "answer": "d",
+    "explanation": "El texto de apoyo toma las cifras de la tabla (500 captados, 340 entregados, 160 perdidos), identifica la red de distribución como el mayor problema y describe las dos propuestas de la empresa.",
+    "tip": "Un texto de apoyo suele interpretar y ampliar lo que muestra una tabla o gráfica.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-012",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Reconoce contenidos valorativos presentes en un texto.",
+    "difficulty": 3,
+    "tipoTexto": "Discontinuo informativo",
+    "stimulusId": "lc-st-v3-agua",
+    "enunciado": "La asociación de vecinos pide que se muestre cuánta agua se pierde por conexiones ilegales y cuánta por tuberías dañadas antes de subir la tarifa. ¿Cuál es la razón de esa petición?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quieren que la empresa nunca cobre por el agua que entrega a las familias.",
+        "trampa": "extremo",
+        "porQueNo": "No piden eliminar el cobro, sino justificarlo con información."
+      },
+      {
+        "id": "b",
+        "text": "Creen que las tuberías dañadas no tienen ninguna importancia en las pérdidas.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto dice que las tuberías son parte del problema; piden separar las causas."
+      },
+      {
+        "id": "c",
+        "text": "Cada causa exige una solución distinta, y subir la tarifa sirve solo para una."
+      },
+      {
+        "id": "d",
+        "text": "Prefieren que la empresa capte más agua del río en lugar de reparar toda la red.",
+        "trampa": "no-responde",
+        "porQueNo": "Los vecinos no plantean esa alternativa; piden más información antes de decidir."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Si la pérdida viene de tuberías dañadas, cambiar tuberías (y financiarlo) tiene sentido; si viene de conexiones ilegales, la solución es controlarlas. Por eso piden separar las dos causas antes de decidir.",
+    "tip": "Una buena decisión pública empieza por entender la causa del problema.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-013",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Establece la validez e implicaciones de un enunciado de un texto argumentativo o expositivo.",
+    "difficulty": 3,
+    "tipoTexto": "Discontinuo informativo",
+    "stimulusId": "lc-st-v3-agua",
+    "enunciado": "¿Cuál afirmación está respaldada por el texto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La tarifa del 8 % se aplicaría sobre el recibo completo de las familias de la ciudad.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto dice que se aplicaría únicamente al cargo por consumo."
+      },
+      {
+        "id": "b",
+        "text": "Captar más agua sería más rápido, pero no reduce las pérdidas y el río tiene poco caudal."
+      },
+      {
+        "id": "c",
+        "text": "Cambiar 3 km de tubería en 2020 eliminó por completo las pérdidas de ese barrio antiguo.",
+        "trampa": "extremo",
+        "porQueNo": "El texto dice que las pérdidas bajaron a la mitad, no a cero."
+      },
+      {
+        "id": "d",
+        "text": "Las conexiones ilegales explican casi toda la pérdida de agua de la red de la ciudad entera.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto no da cifras sobre conexiones ilegales; los vecinos piden precisamente ese dato."
+      }
+    ],
+    "answer": "b",
+    "explanation": "El texto dice que captar más agua sería más rápido, pero el río ya tiene caudales bajos en temporada seca, y que la mayor pérdida está en la red. Las otras afirmaciones contradicen o exceden lo que dice el texto.",
+    "tip": "Una afirmación respaldada se puede rastrear en una frase del texto; si no, es una suposición.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-014",
+    "area": "lectura-critica",
+    "competencia": "Identificar y entender los contenidos locales",
+    "afirmacion": "Identifica y entiende los eventos, ideas, afirmaciones y demás elementos locales presentes en un texto.",
+    "difficulty": 1,
+    "tipoTexto": "Continuo filosófico",
+    "stimulusId": "lc-st-v3-libertad",
+    "enunciado": "Según el texto, ¿qué es la «libertad de indiferencia»?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La idea de que somos libres si ningún obstáculo externo nos impide hacer lo que queremos."
+      },
+      {
+        "id": "b",
+        "text": "La capacidad de no importarle nada a nadie y de no depender de otras personas del entorno.",
+        "trampa": "palabra-parecida",
+        "porQueNo": "«Indiferencia» aquí no significa desinterés, sino no tener obstáculos para actuar."
+      },
+      {
+        "id": "c",
+        "text": "La obligación de obedecer las órdenes de las instituciones y de los demás.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Es lo contrario: describe la ausencia de órdenes y de obstáculos externos."
+      },
+      {
+        "id": "d",
+        "text": "La libertad que se consigue después de aprender a elegir bien y con calma.",
+        "trampa": "no-responde",
+        "porQueNo": "Eso describe la autonomía, que el texto presenta como una idea más completa."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El primer párrafo dice que solemos llamar libre a quien puede hacer lo que quiere sin obstáculos externos, y llama a esa idea libertad de indiferencia.",
+    "tip": "Si una palabra técnica aparece definida en el texto, busca la frase que la explica.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-015",
+    "area": "lectura-critica",
+    "competencia": "Comprender cómo se articulan las partes de un texto",
+    "afirmacion": "Comprende cómo se relacionan las partes de un texto (conectores, estructura) para darle un sentido global.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo filosófico",
+    "stimulusId": "lc-st-v3-libertad",
+    "enunciado": "¿Qué función cumple el ejemplo de la persona que revisa su teléfono cada pocos minutos?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Demostrar que el uso del teléfono es dañino para todas las personas por igual.",
+        "trampa": "extremo",
+        "porQueNo": "El ejemplo ilustra una idea sobre la libertad; no habla de todas las personas ni del teléfono en general."
+      },
+      {
+        "id": "b",
+        "text": "Dar un consejo práctico al lector para dejar el teléfono en casa cada día de la semana.",
+        "trampa": "opinion",
+        "porQueNo": "El texto no aconseja nada sobre el teléfono; lo usa como ejemplo."
+      },
+      {
+        "id": "c",
+        "text": "Probar que nadie es libre cuando usa cualquier tipo de tecnología moderna.",
+        "trampa": "extremo",
+        "porQueNo": "Generaliza más de lo que dice el texto: solo ilustra el caso de un impulso que domina a alguien."
+      },
+      {
+        "id": "d",
+        "text": "Mostrar que alguien sin obstáculos externos puede no gobernar su propia acción."
+      }
+    ],
+    "answer": "d",
+    "explanation": "La persona del ejemplo no tiene ningún obstáculo externo, pero actúa por impulso, en contra de lo que reconoce que le conviene. Así el texto muestra que la libertad como ausencia de obstáculos no basta.",
+    "tip": "Un ejemplo en un texto filosófico sirve para ilustrar o poner a prueba una idea.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-016",
+    "area": "lectura-critica",
+    "competencia": "Identificar y entender los contenidos locales",
+    "afirmacion": "Comprende cómo se relacionan formal y semánticamente los elementos locales de un texto para darle un sentido global.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo filosófico",
+    "stimulusId": "lc-st-v3-libertad",
+    "enunciado": "Según el texto, ser autónomo consiste en",
+    "options": [
+      {
+        "id": "a",
+        "text": "obedecer cada deseo en el momento exacto en que aparece en nuestra mente.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Eso es actuar por impulso, que el texto presenta como falta de autonomía."
+      },
+      {
+        "id": "b",
+        "text": "preguntarse si un deseo merece ser obedecido y actuar según la respuesta."
+      },
+      {
+        "id": "c",
+        "text": "hacer lo que una autoridad considera que es lo mejor para cada persona.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Eso sería tutela; el texto dice que la autonomía es lo contrario."
+      },
+      {
+        "id": "d",
+        "text": "evitar tomar decisiones difíciles para no equivocarse nunca en la vida.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto dice que hay que aprender a elegir bien, no evitar elegir."
+      }
+    ],
+    "answer": "b",
+    "explanation": "El tercer párrafo dice que ser autónomo no es obedecer cada deseo, sino poder preguntarse si ese deseo merece ser obedecido y actuar de acuerdo con la respuesta.",
+    "tip": "Distingue entre lo que una palabra parece decir y la definición que le da el texto.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-017",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Establece la validez e implicaciones de un enunciado de un texto argumentativo o expositivo.",
+    "difficulty": 3,
+    "tipoTexto": "Continuo filosófico",
+    "stimulusId": "lc-st-v3-libertad",
+    "enunciado": "¿Cómo responde el texto a la objeción de que la autonomía permitiría imponer a otros una idea de vida buena?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reconoce que la objeción es correcta y propone abandonar por completo la idea de autonomía.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto dice que la objeción confunde dos planos y mantiene su tesis."
+      },
+      {
+        "id": "b",
+        "text": "Afirma que quien tenga más conocimientos y experiencia debe decidir por los demás.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Eso es lo opuesto: el texto rechaza que alguien sustituya el juicio de otro."
+      },
+      {
+        "id": "c",
+        "text": "Dice que cada quien debe examinar sus propias razones y nadie puede reflexionar por otro."
+      },
+      {
+        "id": "d",
+        "text": "Sostiene que las instituciones deben decidir qué deseos son valiosos para cada persona.",
+        "trampa": "opinion",
+        "porQueNo": "El texto dice que una institución que decide por nosotros quita autonomía."
+      }
+    ],
+    "answer": "c",
+    "explanation": "El cuarto párrafo responde que reflexionar no significa que otro reflexione por mí. La autonomía es lo contrario de la tutela: nadie puede sustituir las razones de otro, aunque tenga buenas intenciones.",
+    "tip": "Para responder a una objeción, el autor suele mostrar qué confunde o qué deja por fuera.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-018",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Establece la validez e implicaciones de un enunciado de un texto argumentativo o expositivo.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo filosófico",
+    "stimulusId": "lc-st-v3-libertad",
+    "enunciado": "Según el texto, ¿cuál de las siguientes personas está perdiendo autonomía?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alguien que decide ahorrar aunque en ese momento le provoca gastar.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Actúa con razones propias: pospone una gratificación, algo que el texto considera parte de ser libre."
+      },
+      {
+        "id": "b",
+        "text": "Alguien que cambia de opinión después de examinar los argumentos.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Examinar razones y cambiar según ellas es ejercer la autonomía."
+      },
+      {
+        "id": "c",
+        "text": "Alguien que cumple una norma porque entiende y comparte sus razones.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Si comparte y entiende las razones, la norma es suya; no es sustitución del juicio."
+      },
+      {
+        "id": "d",
+        "text": "Alguien que repite una opinión solo porque todos la repiten."
+      }
+    ],
+    "answer": "d",
+    "explanation": "El texto dice que parte de ser libres es reconocer cuándo una opinión es nuestra y cuándo la repetimos porque todos la repiten. Quien repite sin examinar entrega a otros la dirección de su juicio.",
+    "tip": "Aplica la definición del texto a un caso nuevo y compara.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-019",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Establece la validez e implicaciones de un enunciado de un texto argumentativo o expositivo.",
+    "difficulty": 3,
+    "tipoTexto": "Continuo filosófico",
+    "stimulusId": "lc-st-v3-libertad",
+    "enunciado": "¿Cuál es la tesis central del texto?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La libertad consiste en poder hacer siempre lo que uno quiere, sin que nadie lo impida.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Es la idea que el texto critica por insuficiente."
+      },
+      {
+        "id": "b",
+        "text": "La libertad no es solo no tener obstáculos, sino gobernar la propia conducta con razones propias."
+      },
+      {
+        "id": "c",
+        "text": "La libertad se recibe de una vez en la vida y ya nadie puede quitarla.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto dice lo contrario: se conquista y puede perderse sin cadenas."
+      },
+      {
+        "id": "d",
+        "text": "La libertad depende de que una autoridad decida por cada persona lo que le conviene más.",
+        "trampa": "opinion",
+        "porQueNo": "El texto dice que decidir por otro quita autonomía."
+      }
+    ],
+    "answer": "b",
+    "explanation": "El texto parte de la idea sencilla de libertad (sin obstáculos), muestra que es insuficiente y propone la autonomía: dar uno mismo la ley a la propia conducta, algo que se aprende.",
+    "tip": "La tesis resume la idea que organiza todo el texto, no un detalle de un párrafo.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-020",
+    "area": "lectura-critica",
+    "competencia": "Identificar y entender los contenidos locales",
+    "afirmacion": "Identifica y entiende los eventos, ideas, afirmaciones y demás elementos locales presentes en un texto.",
+    "difficulty": 1,
+    "tipoTexto": "Continuo informativo",
+    "stimulusId": "lc-st-v3-horario",
+    "enunciado": "¿Qué aprobó el Concejo de Santa Rosalía del Valle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que los colegios públicos terminen las clases a las 8:00 a. m. desde el próximo año.",
+        "trampa": "lectura-literal",
+        "porQueNo": "Las 8:00 es la hora de entrada, no de salida."
+      },
+      {
+        "id": "b",
+        "text": "Que todos los colegios del país cambien su horario de entrada el próximo año.",
+        "trampa": "extremo",
+        "porQueNo": "La medida se aplica a los colegios públicos del municipio."
+      },
+      {
+        "id": "c",
+        "text": "Que los colegios públicos empiecen clases a las 8:00 a. m. el próximo año."
+      },
+      {
+        "id": "d",
+        "text": "Que los estudiantes de primaria dejen de recibir almuerzo escolar en el colegio.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El almuerzo es una preocupación de los docentes, no lo que aprobó el Concejo."
+      }
+    ],
+    "answer": "c",
+    "explanation": "La noticia dice que el Concejo aprobó que desde el próximo año los colegios públicos del municipio empiecen clases a las 8:00 de la mañana y no a las 6:30.",
+    "tip": "En una noticia, la información principal suele estar en el primer párrafo.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-021",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Establece la validez e implicaciones de un enunciado de un texto argumentativo o expositivo.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo informativo",
+    "stimulusId": "lc-st-v3-horario",
+    "enunciado": "¿Qué conclusión permite sacar la encuesta de la Secretaría a 1.200 estudiantes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Que la mayoría de los encuestados se acuesta tarde y muchos están muy cansados en la primera hora."
+      },
+      {
+        "id": "b",
+        "text": "Que el nuevo horario mejorará con seguridad las notas y la asistencia de todos los estudiantes del municipio.",
+        "trampa": "causa-efecto",
+        "porQueNo": "La encuesta describe el cansancio actual; no mide el efecto del nuevo horario."
+      },
+      {
+        "id": "c",
+        "text": "Que todos los estudiantes del municipio se acuestan después de las 11 de la noche en semana.",
+        "trampa": "extremo",
+        "porQueNo": "El 62 % de los encuestados, no todos; además son de noveno a once."
+      },
+      {
+        "id": "d",
+        "text": "Que el 71 % de los estudiantes se queda dormido en clase durante la primera hora.",
+        "trampa": "lectura-literal",
+        "porQueNo": "El 71 % dice sentirse muy cansado, no que se duerma."
+      }
+    ],
+    "answer": "a",
+    "explanation": "El 62 % se acuesta después de las 11 p. m. y el 71 % se siente muy cansado durante la primera hora. Esos datos describen la situación actual de los encuestados; no prueban lo que pasará con el cambio.",
+    "tip": "Distingue entre un dato que describe una situación y uno que predice un efecto.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-022",
+    "area": "lectura-critica",
+    "competencia": "Comprender cómo se articulan las partes de un texto",
+    "afirmacion": "Identifica y caracteriza las diferentes voces o situaciones presentes en un texto.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo informativo",
+    "stimulusId": "lc-st-v3-horario",
+    "enunciado": "¿Cuál es la postura del presidente de la asociación de padres de la vereda El Roble?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rechaza que los estudiantes de bachillerato duerman más horas en la noche.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "No se opone a dormir más: advierte los problemas del regreso en la tarde."
+      },
+      {
+        "id": "b",
+        "text": "Cree que los docentes deben trabajar en un solo colegio y no en dos.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "Esa preocupación la expresan los docentes, no el presidente de los padres."
+      },
+      {
+        "id": "c",
+        "text": "Apoya la medida porque los niños llegarían más descansados a las clases.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Presenta una objeción a la medida, no un apoyo."
+      },
+      {
+        "id": "d",
+        "text": "Le preocupa la seguridad de los estudiantes que viven lejos del colegio."
+      }
+    ],
+    "answer": "d",
+    "explanation": "Quintero dice que los estudiantes de la vereda caminan más de una hora y que con el nuevo horario regresarían de noche por trochas sin alumbrado.",
+    "tip": "Para identificar una voz, fíjate en lo que dice y en lo que le preocupa a quien habla.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-023",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Reconoce las estrategias discursivas en un texto.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo informativo",
+    "stimulusId": "lc-st-v3-horario",
+    "enunciado": "La secretaria de Educación menciona un colegio de Medellín donde, al retrasar la entrada, subió la asistencia y bajaron los retrasos. ¿Qué estrategia usa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atacar a las personas que opinan distinto a ella para desacreditarlas.",
+        "trampa": "opinion",
+        "porQueNo": "No ataca a nadie: presenta un caso a favor de su postura."
+      },
+      {
+        "id": "b",
+        "text": "Apoyar su argumento con un caso externo que parece comprobarlo."
+      },
+      {
+        "id": "c",
+        "text": "Apelar al miedo de los padres para que no cambien el horario.",
+        "trampa": "opinion",
+        "porQueNo": "Defiende el cambio con un caso, no con miedo."
+      },
+      {
+        "id": "d",
+        "text": "Contar una anécdota graciosa para distraer la atención del lector.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "El caso se cita como evidencia, no como entretenimiento."
+      }
+    ],
+    "answer": "b",
+    "explanation": "Citar la experiencia de un colegio de otra ciudad es una estrategia de argumentación por ejemplo o evidencia: ofrece un caso real que respalda su tesis. No prueba por sí solo que funcionará en este municipio.",
+    "tip": "Reconoce las estrategias: dato, ejemplo, autoridad, emoción, ataque a la persona.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-024",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Establece la validez e implicaciones de un enunciado de un texto argumentativo o expositivo.",
+    "difficulty": 3,
+    "tipoTexto": "Continuo informativo",
+    "stimulusId": "lc-st-v3-horario",
+    "enunciado": "¿Qué información ayudaría más a evaluar el argumento de la secretaria?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cuántos concejales votaron a favor y cuántos votaron en contra de la medida del horario.",
+        "trampa": "no-responde",
+        "porQueNo": "Los votos muestran apoyo político, no si el cambio mejora el aprendizaje."
+      },
+      {
+        "id": "b",
+        "text": "Cuántos estudiantes tienen teléfono celular en el colegio San Isidro del pueblo.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "No se relaciona con el horario ni con el descanso de los estudiantes."
+      },
+      {
+        "id": "c",
+        "text": "Resultados de colegios urbanos y rurales que retrasaron la entrada, antes y después."
+      },
+      {
+        "id": "d",
+        "text": "Cuántos años lleva trabajando la secretaria en la Secretaría de Educación del municipio.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "La experiencia de una persona no prueba que la medida funcione en este municipio."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Para saber si una medida funciona hay que comparar casos parecidos al del municipio (incluidos los rurales) antes y después del cambio. Así se evaluaría su argumento con evidencia pertinente.",
+    "tip": "Una evidencia es útil si se parece al caso que se quiere juzgar.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-025",
+    "area": "lectura-critica",
+    "competencia": "Reflexionar a partir de un texto y evaluar su contenido",
+    "afirmacion": "Establece relaciones entre un texto y otros textos o enunciados.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo informativo",
+    "stimulusId": "lc-st-v3-horario",
+    "enunciado": "¿En qué coinciden la rectora Patricia Rojas y el autor de la columna de opinión?",
+    "options": [
+      {
+        "id": "a",
+        "text": "En que falta resolver el transporte de las veredas lejanas."
+      },
+      {
+        "id": "b",
+        "text": "En que el nuevo horario no debió aprobarse nunca en el Concejo.",
+        "trampa": "opinion",
+        "porQueNo": "La rectora defiende la decisión; el columnista dice que debió aprobarse con un plan."
+      },
+      {
+        "id": "c",
+        "text": "En que los estudiantes de bachillerato no necesitan dormir más horas.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Ninguno lo dice: ambos aceptan que el sueño es importante."
+      },
+      {
+        "id": "d",
+        "text": "En que el almuerzo escolar es el mayor problema de toda la medida.",
+        "trampa": "fuera-de-contexto",
+        "porQueNo": "El almuerzo lo mencionan los docentes; la coincidencia entre ellos es el transporte."
+      }
+    ],
+    "answer": "a",
+    "explanation": "La rectora «reconoció que el municipio deberá resolver el transporte de las veredas lejanas» y el columnista termina diciendo que la rectora tiene razón en eso: el municipio todavía debe resolver el transporte.",
+    "tip": "Para comparar textos, busca la idea que aparece en los dos con distintas palabras.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "lc-v3-026",
+    "area": "lectura-critica",
+    "competencia": "Comprender cómo se articulan las partes de un texto",
+    "afirmacion": "Comprende cómo se relacionan las partes de un texto (conectores, estructura) para darle un sentido global.",
+    "difficulty": 2,
+    "tipoTexto": "Continuo informativo",
+    "stimulusId": "lc-st-v3-horario",
+    "enunciado": "¿Cuál es la principal diferencia entre la noticia y la columna de opinión?",
+    "options": [
+      {
+        "id": "a",
+        "text": "La noticia usa cifras inventadas y la columna usa cifras reales de un estudio nacional.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Ambas están en el mismo texto ficticio; la diferencia es de función, no del tipo de cifras."
+      },
+      {
+        "id": "b",
+        "text": "La columna narra los hechos y la noticia da las opiniones personales del autor.",
+        "trampa": "causa-efecto",
+        "porQueNo": "Es al revés: la noticia informa y la columna opina."
+      },
+      {
+        "id": "c",
+        "text": "La noticia defiende la medida y la columna la rechaza completamente por injusta.",
+        "trampa": "extremo",
+        "porQueNo": "La noticia recoge posturas diversas y la columna no rechaza la medida por completo: la considera buena, pero no lista."
+      },
+      {
+        "id": "d",
+        "text": "La noticia reúne varias voces y datos del hecho; la columna defiende una postura."
+      }
+    ],
+    "answer": "d",
+    "explanation": "La noticia informa: cuenta la decisión, da datos y deja hablar a varios actores. La columna toma partido: argumenta que la idea es buena, pero que falta resolver el transporte.",
+    "tip": "Noticia = informar con varias voces; columna = argumentar una postura.",
+    "source": "original",
+    "reviewed": false
   }
 ]
