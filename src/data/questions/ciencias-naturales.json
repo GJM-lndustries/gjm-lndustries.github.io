@@ -902,7 +902,7 @@
       },
       {
         "id": "d",
-        "text": "Llegan al mismo tiempo: sin aire caen con igual aceleración."
+        "text": "Llegan al mismo tiempo, porque sin aire caen con igual aceleración."
       }
     ],
     "answer": "d",
@@ -1557,6 +1557,120 @@
     "answer": "b",
     "explanation": "A nivel del mar el agua hierve a 100 °C. Mientras hierve, la energía que recibe se usa para el cambio de estado (de líquido a gas) y no para subir la temperatura.",
     "tip": "Durante un cambio de estado la temperatura se mantiene constante aunque se siga dando calor.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "cn-039",
+    "area": "ciencias-naturales",
+    "competencia": "Indagación",
+    "afirmacion": "Deriva conclusiones a partir de los resultados de un experimento o de un conjunto de datos.",
+    "difficulty": 2,
+    "componente": "Biológico",
+    "enunciado": "Sofía puso una planta de frijol junto a una ventana y otra, igual, en un armario cerrado. Las dos tenían la misma tierra, el mismo tamaño de maceta y el mismo riego. A los 7 días, la planta de la ventana medía 14 cm y la del armario 6 cm. Sofía concluye: «Todos los frijoles crecen más con luz que sin luz». ¿Está bien apoyada su conclusión?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, porque la planta con luz creció 8 cm más que la planta sin luz.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "La diferencia existe, pero con una sola planta por condición no alcanza para hablar de «todos»."
+      },
+      {
+        "id": "b",
+        "text": "Sí, porque las dos plantas tenían la misma tierra, maceta y riego.",
+        "trampa": "verdad-a-medias",
+        "porQueNo": "Controlar las variables es bueno, pero no reemplaza repetir el experimento con más plantas."
+      },
+      {
+        "id": "c",
+        "text": "No, porque usó una sola planta por condición y pudo ser la semilla."
+      },
+      {
+        "id": "d",
+        "text": "No, porque en un armario cerrado ninguna planta puede crecer.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "La planta del armario sí creció (6 cm); el problema es otro: hay muy pocos datos."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Para concluir sobre «todos» los frijoles hace falta repetir el experimento con varias plantas en cada condición. Con una sola planta por condición, la diferencia de 8 cm podría deberse a que una semilla era más fuerte que la otra y no a la luz. Controlar la tierra, la maceta y el riego ayuda, pero no basta.",
+    "tip": "Una sola repetición no permite generalizar: pregúntate cuántas veces se probó cada condición.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "cn-040",
+    "area": "ciencias-naturales",
+    "competencia": "Explicación de fenómenos",
+    "afirmacion": "Explica cómo ocurren algunos fenómenos de la naturaleza basándose en observaciones, patrones y conceptos científicos.",
+    "difficulty": 3,
+    "componente": "Químico",
+    "enunciado": "Daniela pesa una hoja de papel: 5 g. La quema sobre un plato y, cuando se enfría, pesa solo las cenizas: 1 g. Ella explica: «La masa no desapareció: la mayor parte salió al aire en forma de gases». ¿Es correcta su explicación?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No, porque al quemar un material su masa se destruye por completo.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "En una combustión la masa no se destruye: los átomos pasan a otras sustancias, como los gases."
+      },
+      {
+        "id": "b",
+        "text": "No, porque los gases que se producen en la combustión no tienen masa.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "Los gases sí tienen masa; por eso no se ven pero sí pesan."
+      },
+      {
+        "id": "c",
+        "text": "Sí, porque el dióxido de carbono y el vapor formados salen al aire."
+      },
+      {
+        "id": "d",
+        "text": "Sí, porque la masa que falta se convierte en calor cuando el papel arde.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "El calor es energía, no masa; la masa que falta está en los gases que salieron."
+      }
+    ],
+    "answer": "c",
+    "explanation": "Al quemarse, el papel reacciona con el oxígeno del aire y produce cenizas, dióxido de carbono y vapor de agua. Los gases se escapan, por eso en el plato queda menos masa. Si se pudieran recoger todos los productos, su masa sería igual a la del papel más la del oxígeno que reaccionó.",
+    "tip": "Si «falta masa» en una reacción, busca si algo salió como gas antes de pensar que desapareció.",
+    "source": "original",
+    "reviewed": false
+  },
+  {
+    "id": "cn-041",
+    "area": "ciencias-naturales",
+    "competencia": "Uso comprensivo del conocimiento científico",
+    "afirmacion": "Asocia fenómenos naturales con conceptos propios del conocimiento científico.",
+    "difficulty": 2,
+    "componente": "Físico",
+    "enunciado": "Valentina llena una botella de vidrio con agua hasta el borde, la tapa bien y la deja toda la noche en el congelador. Ella predice: «La botella se puede romper». ¿Es correcta su predicción?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sí, porque todos los líquidos se expanden cuando se enfrían.",
+        "trampa": "extremo",
+        "porQueNo": "Casi todos los líquidos se contraen al enfriarse; el agua es una excepción cerca de su congelación."
+      },
+      {
+        "id": "b",
+        "text": "No, porque la masa del agua disminuye al congelarse y deja espacio libre.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "La masa no cambia al congelarse; cambia el volumen que ocupa."
+      },
+      {
+        "id": "c",
+        "text": "No, porque el hielo es más denso que el agua y ocupa menos espacio.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El hielo es menos denso que el agua líquida, por eso flota."
+      },
+      {
+        "id": "d",
+        "text": "Sí, porque el agua congelada ocupa más volumen que el agua líquida."
+      }
+    ],
+    "answer": "d",
+    "explanation": "Al congelarse, las moléculas de agua forman una estructura ordenada con más espacio entre ellas, así que el hielo ocupa cerca de un 9 % más de volumen que el agua líquida. Con la botella llena y tapada, ese aumento de volumen no tiene a dónde ir y puede romper el vidrio. Por eso el hielo flota: es menos denso.",
+    "tip": "En el agua, congelar aumenta el volumen (y disminuye la densidad); la masa se mantiene igual.",
     "source": "original",
     "reviewed": false
   }

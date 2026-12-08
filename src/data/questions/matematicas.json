@@ -411,7 +411,7 @@
       },
       {
         "id": "d",
-        "text": "Sí: 30 sueltos cuestan $18.000, $1.500 más que la cubeta."
+        "text": "Sí, porque 30 sueltos cuestan $18.000, $1.500 más que la cubeta."
       }
     ],
     "answer": "d",
@@ -522,16 +522,16 @@
       },
       {
         "id": "c",
-        "text": "Sí, porque 40.000 ÷ 3.200 = 13 exactamente, sin sobrante.",
-        "trampa": "error-calculo",
-        "porQueNo": "40.000 ÷ 3.200 = 12,5, no 13."
+        "text": "Sí, porque 12 viajes cuestan $38.400 y 13 viajes cuestan $41.600."
       },
       {
         "id": "d",
-        "text": "Sí: 12 viajes cuestan $38.400 y 13 cuestan $41.600."
+        "text": "Sí, porque 40.000 ÷ 3.200 = 13 exactamente, sin sobrante.",
+        "trampa": "error-calculo",
+        "porQueNo": "40.000 ÷ 3.200 = 12,5, no 13."
       }
     ],
-    "answer": "d",
+    "answer": "c",
     "explanation": "Pagando pasaje por pasaje: 12 viajes cuestan 12 × $3.200 = $38.400 < $40.000 (no conviene el plan) y 13 viajes cuestan 13 × $3.200 = $41.600 > $40.000 (sí conviene). Por eso el plan conviene desde 13 viajes. Además, 40.000 ÷ 3.200 = 12,5, no 13 exacto.",
     "tip": "Para validar una afirmación con un «a partir de», revisa el valor justo antes y justo después del límite.",
     "source": "original",
@@ -627,7 +627,7 @@
     "options": [
       {
         "id": "a",
-        "text": "No: a pie o en bicicleta van 20 de 40, justo la mitad."
+        "text": "No, porque a pie y en bicicleta van 14 + 6 = 20, justo la mitad de 40."
       },
       {
         "id": "b",
@@ -896,13 +896,13 @@
     "options": [
       {
         "id": "a",
-        "text": "No: el cargo fijo no se duplica; abril fue $54.000 y mayo $96.000."
-      },
-      {
-        "id": "b",
         "text": "Sí, porque 24 m³ es el doble de 12 m³ y el precio por m³ es igual.",
         "trampa": "verdad-a-medias",
         "porQueNo": "El consumo sí es el doble, pero el cargo fijo no se duplica."
+      },
+      {
+        "id": "b",
+        "text": "No, porque con el cargo fijo, abril costó $54.000 y mayo $96.000."
       },
       {
         "id": "c",
@@ -917,7 +917,7 @@
         "porQueNo": "$96.000 es menos del doble de $54.000."
       }
     ],
-    "answer": "a",
+    "answer": "b",
     "explanation": "Abril: $12.000 + 12 × $3.500 = $54.000. Mayo: $12.000 + 24 × $3.500 = $96.000. El doble de $54.000 sería $108.000. Como el cargo fijo es el mismo cada mes, duplicar el consumo no duplica la factura.",
     "tip": "Cuando hay un valor fijo más uno variable, la relación NO es directamente proporcional.",
     "source": "original",
@@ -1086,28 +1086,28 @@
     "options": [
       {
         "id": "a",
-        "text": "No: tiene 4 % y Laura 2,5 %; el doble sería 5 %."
-      },
-      {
-        "id": "b",
         "text": "Sí, porque compró 3 boletas más que Laura en la rifa.",
         "trampa": "confunde-conceptos",
         "porQueNo": "Tener más boletas no dice cuántas veces más probabilidad."
       },
       {
-        "id": "c",
+        "id": "b",
         "text": "Sí, porque 8/200 es mayor que 5/200, y eso basta.",
         "trampa": "verdad-a-medias",
         "porQueNo": "Es mayor, pero no más del doble."
       },
       {
-        "id": "d",
+        "id": "c",
         "text": "No, porque como solo hay un ganador, los dos tienen la misma probabilidad.",
         "trampa": "confunde-conceptos",
         "porQueNo": "La probabilidad depende de cuántas boletas tiene cada uno."
+      },
+      {
+        "id": "d",
+        "text": "No, porque Pedro tiene 4 % y Laura 2,5 %, y el doble sería 5 %."
       }
     ],
-    "answer": "a",
+    "answer": "d",
     "explanation": "Probabilidad de Pedro: 8/200 = 0,04 = 4 %. Probabilidad de Laura: 5/200 = 0,025 = 2,5 %. El doble de 2,5 % es 5 %, y 4 % < 5 %. Pedro tiene más probabilidad, pero no más del doble (para eso necesitaría más de 10 boletas).",
     "tip": "«Mayor que» no es lo mismo que «más del doble». Calcula el doble y compara.",
     "source": "original",
@@ -1316,28 +1316,28 @@
     "options": [
       {
         "id": "a",
-        "text": "Sí: el 5 % es la mitad del 10 %, y 4.800 + 2.400 = 7.200."
-      },
-      {
-        "id": "b",
         "text": "No, porque el 15 % se calcula dividiendo 48.000 entre 15.",
         "trampa": "confunde-conceptos",
         "porQueNo": "Dividir entre 15 no da el 15 %."
       },
       {
-        "id": "c",
-        "text": "No, porque debería sumar el 10 % y el 15 % del precio.",
-        "trampa": "confunde-conceptos",
-        "porQueNo": "Eso daría el 25 %."
-      },
-      {
-        "id": "d",
+        "id": "b",
         "text": "Sí, porque la mitad de 48.000 es 24.000 y el 15 % es su décima parte.",
         "trampa": "error-calculo",
         "porQueNo": "La décima parte de 24.000 es el 5 %, no el 15 %."
+      },
+      {
+        "id": "c",
+        "text": "Sí, porque el 5 % es la mitad del 10 %, y 4.800 + 2.400 = 7.200."
+      },
+      {
+        "id": "d",
+        "text": "No, porque debería sumar el 10 % y el 15 % del precio.",
+        "trampa": "confunde-conceptos",
+        "porQueNo": "Eso daría el 25 %."
       }
     ],
-    "answer": "a",
+    "answer": "c",
     "explanation": "15 % = 10 % + 5 %, y el 5 % es la mitad del 10 %. El 10 % de 48.000 es 4.800, el 5 % es 2.400, y 4.800 + 2.400 = 7.200. Se comprueba: 0,15 × 48.000 = 7.200. La idea de tomar «la décima parte de 24.000» da 2.400, que no es el 15 %.",
     "tip": "Truco de cálculo mental: 10 % = correr la coma un lugar; 5 % = la mitad de eso.",
     "source": "original",
@@ -1393,19 +1393,19 @@
     "options": [
       {
         "id": "a",
-        "text": "No: redondear aumentó el gasto; el real es $19.500."
-      },
-      {
-        "id": "b",
         "text": "Sí, porque $21.000 es mayor que los $20.000 que tiene.",
         "trampa": "lectura-literal",
         "porQueNo": "Compara con el valor redondeado, no con el real."
       },
       {
+        "id": "b",
+        "text": "No, porque redondear aumentó el gasto, y el costo real es $19.500."
+      },
+      {
         "id": "c",
-        "text": "Sí, porque con dinero siempre se debe redondear hacia arriba.",
+        "text": "Sí, porque al estimar una compra conviene redondear siempre hacia arriba.",
         "trampa": "extremo",
-        "porQueNo": "«Siempre» es falso: para decidir hay que calcular el valor real."
+        "porQueNo": "«Siempre» es falso: para decidir cerca del límite hay que calcular el valor real."
       },
       {
         "id": "d",
@@ -1414,7 +1414,7 @@
         "porQueNo": "Redondear hacia abajo tampoco da el costo real."
       }
     ],
-    "answer": "a",
+    "answer": "b",
     "explanation": "El costo real es 3 × $6.500 = $19.500, que es menor que $20.000, así que sí le alcanza (le sobran $500). Redondear hacia arriba sirve para estimar, pero cuando el resultado queda tan cerca del límite hay que hacer la cuenta exacta. Redondear a $6.000 también lleva a «sí alcanza», pero con una cuenta que no corresponde al costo real.",
     "tip": "Las estimaciones son útiles, pero si el resultado queda muy cerca del límite, verifica con los valores exactos.",
     "source": "original",
@@ -1555,15 +1555,15 @@
       },
       {
         "id": "c",
-        "text": "Sí, porque todos los marcos de madera tienen ángulos rectos.",
-        "trampa": "extremo",
-        "porQueNo": "Un marco puede quedar torcido; la medida de la diagonal es la prueba."
+        "text": "Sí, porque la diagonal es más larga que los dos lados del marco.",
+        "trampa": "no-responde",
+        "porQueNo": "Toda diagonal es más larga que los lados; eso no prueba que la esquina sea recta."
       },
       {
         "id": "d",
-        "text": "No, porque Pitágoras solo funciona con medidas en metros.",
-        "trampa": "confunde-conceptos",
-        "porQueNo": "El teorema vale para cualquier unidad, siempre que sea la misma."
+        "text": "No, porque solo con una escuadra se puede comprobar un ángulo recto.",
+        "trampa": "extremo",
+        "porQueNo": "Las medidas también lo prueban: si a² + b² = c², el ángulo es recto."
       }
     ],
     "answer": "a",
@@ -1703,11 +1703,11 @@
       },
       {
         "id": "b",
-        "text": "No, le cabe cuatro veces más, porque el radio va al cuadrado."
+        "text": "No, porque le cabe cuatro veces más, ya que el radio va al cuadrado."
       },
       {
         "id": "c",
-        "text": "No, le cabe ocho veces más, porque el volumen es cúbico.",
+        "text": "No, porque le cabe ocho veces más, ya que el volumen es cúbico.",
         "trampa": "confunde-conceptos",
         "porQueNo": "Eso pasaría si se duplicaran el radio y la altura; aquí la altura es la misma."
       },

@@ -1337,13 +1337,13 @@
     "options": [
       {
         "id": "a",
-        "text": "Sí, porque Epicteto dice que no debemos preocuparnos por el futuro.",
-        "trampa": "dato-equivocado",
-        "porQueNo": "El texto no dice eso; dice que hay que poner el esfuerzo donde puede tener efecto."
+        "text": "No, porque estudiar es una decisión suya, y eso sí depende de él."
       },
       {
         "id": "b",
-        "text": "No, porque estudiar es una decisión suya, y eso sí depende de él."
+        "text": "Sí, porque Epicteto dice que no debemos preocuparnos por el futuro.",
+        "trampa": "dato-equivocado",
+        "porQueNo": "El texto no dice eso; dice que hay que poner el esfuerzo donde puede tener efecto."
       },
       {
         "id": "c",
@@ -1358,7 +1358,7 @@
         "porQueNo": "El texto distingue lo que depende de nosotros de lo que no: no dice que todo dependa."
       }
     ],
-    "answer": "b",
+    "answer": "a",
     "explanation": "El texto aclara que quien entiende la diferencia no deja de actuar: pone su esfuerzo donde puede tener efecto. Estudiar es una decisión propia, así que es justo donde Epicteto pediría poner el esfuerzo.",
     "tip": "Cuando evalúes una interpretación, compárala con lo que el texto dice de forma explícita.",
     "source": "original",

@@ -28,7 +28,7 @@ export const DIFFICULTY_LABEL: Record<1 | 2 | 3, string> = {
 export const BANK_COUNTS: Record<AreaId, number> = {
   matematicas: 48,
   "lectura-critica": 37,
-  "ciencias-naturales": 41,
+  "ciencias-naturales": 44,
   "sociales-ciudadanas": 45,
   ingles: 33,
 };
