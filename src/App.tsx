@@ -62,7 +62,10 @@ function AppContent() {
             <Route path="/logros" component={Logros} />
             <Route path="/glosario" component={Glosario} />
             <Route path="/tips" component={Tips} />
-            <Route path="/plan-marzo" component={PlanMarzo} />
+            <Route path="/plan-abril" component={PlanMarzo} />
+            <Route path="/plan-marzo">
+              <Redirect to="/plan-abril" />
+            </Route>
             <Route path="/cuando-y-cuanto-cuesta" component={CuandoCuesta} />
             <Route path="/lo-que-mas-pesa" component={TuCarrera} />
             <Route path="/curso" component={Curso} />

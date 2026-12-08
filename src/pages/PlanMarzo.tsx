@@ -18,7 +18,7 @@ const NO_INCLUYE = [
   "No es un curso oficial del ICFES: ProICFES es independiente.",
 ];
 
-const MENSAJE = "Hola. Estoy usando ProICFES para prepararme para el ICFES de abril. Tienen un Plan Marzo 2027 con plan semanal, simulacros con informe para ti y una clase en vivo por semana. Cuesta $120.000 al mes o $397.000 hasta el examen. ¿Lo miramos juntos? proicfes.com.co/plan-marzo";
+const MENSAJE = "Hola. Estoy usando ProICFES para prepararme para el ICFES de abril. Tienen un Plan abril 2027 con plan semanal, simulacros con informe para ti y una clase en vivo por semana. Cuesta $120.000 al mes o $397.000 hasta el examen. ¿Lo miramos juntos? proicfes.com.co/plan-abril";
 
 function Precio({ titulo, valor, periodo, detalle, destacado }: { titulo: string; valor: string; periodo: string; detalle: string[]; destacado?: boolean }) {
   return (
@@ -49,7 +49,7 @@ export default function PlanMarzo() {
   return (
     <div className="mx-auto max-w-3xl space-y-10 pb-6">
       <header className="space-y-4 pt-2">
-        <p className="eyebrow">Plan Marzo 2027 · Calendario B</p>
+        <p className="eyebrow">Plan abril 2027 · Calendario B · examen el 18 de abril</p>
         <h1 className="font-['Lexend'] text-3xl font-bold leading-tight text-foreground md:text-4xl">
           Prepárate para el ICFES de abril con un plan hecho para ti
         </h1>
@@ -66,7 +66,7 @@ export default function PlanMarzo() {
       <aside className="flex items-start gap-3 rounded-xl border border-amber-300/60 bg-amber-50/60 p-4 text-sm text-foreground" data-testid="aviso-fecha">
         <Info className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-700" aria-hidden="true" />
         <p>
-          <strong>El examen de calendario B 2027 es el domingo 18 de abril.</strong> Es la fecha oficial que publicó el ICFES el 23 de noviembre de 2026. El plan va hasta el día del examen, aunque el ICFES cambie la fecha.{" "}
+          <strong>El examen de calendario B 2027 es el domingo 18 de abril.</strong> Es la fecha oficial que publicó el ICFES el 23 de noviembre de 2026. La inscripción ordinaria va del 1 de diciembre de 2026 al 29 de enero de 2027; después, del 1 al 12 de febrero, cuesta más. (El calendario A 2027 es el domingo 22 de agosto.) El plan va hasta el día del examen, aunque el ICFES cambie la fecha.{" "}
           <Link href="/cuando-y-cuanto-cuesta" className="font-semibold text-navy underline underline-offset-2">Fechas y tarifas oficiales</Link>
         </p>
       </aside>

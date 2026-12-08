@@ -31,7 +31,7 @@ export const LAZY_ROUTES: Record<string, LazyPage<any>> = {
   "/tips": Tips,
   "/meta": Onboarding,
   "/analytics": Analytics,
-  "/plan-marzo": PlanMarzo,
+  "/plan-abril": PlanMarzo,
   "/cuando-y-cuanto-cuesta": CuandoCuesta,
   "/lo-que-mas-pesa": TuCarrera,
   "/curso": Curso,
