@@ -1,7 +1,7 @@
-import { useState } from 'react';
+import { useId, useState } from 'react';
 import { modules, allGlossaryTerms } from '@/lib/appData';
 import { Search, BookOpen, ChevronDown, ChevronUp, SearchX } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
+import Collapse from '@/components/Collapse';
 import { withMotion } from '@/components/withMotion';
 
 interface TermCardProps {
@@ -12,12 +12,14 @@ interface TermCardProps {
 
 function TermCard({ term, simple, technical }: TermCardProps) {
   const [expanded, setExpanded] = useState(false);
+  const panelId = useId();
 
   return (
     <div className="card overflow-hidden">
       <button
         onClick={() => setExpanded(!expanded)}
         aria-expanded={expanded}
+        aria-controls={panelId}
         className="w-full flex items-center justify-between p-4 text-left hover:bg-muted/30 transition-colors"
       >
         <span className="flex items-center gap-3">
@@ -32,32 +34,22 @@ function TermCard({ term, simple, technical }: TermCardProps) {
           <ChevronDown className="w-4 h-4 text-muted-foreground flex-shrink-0" />
         )}
       </button>
-      <AnimatePresence>
-        {expanded && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            className="overflow-hidden"
-          >
-            <div className="px-4 pb-4 space-y-3 border-t border-border pt-3">
-              <div>
-                <p className="text-xs font-bold text-primary uppercase tracking-wide mb-1">
-                  En palabras simples:
-                </p>
-                <p className="text-sm text-foreground leading-relaxed">{simple}</p>
-              </div>
-              <div>
-                <p className="text-xs font-bold text-muted-foreground uppercase tracking-wide mb-1">
-                  Definición técnica:
-                </p>
-                <p className="text-sm text-muted-foreground leading-relaxed italic">{technical}</p>
-              </div>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      <Collapse open={expanded} id={panelId}>
+        <div className="px-4 pb-4 space-y-3 border-t border-border pt-3">
+          <div>
+            <p className="text-xs font-bold text-primary uppercase tracking-wide mb-1">
+              En palabras simples:
+            </p>
+            <p className="text-sm text-foreground leading-relaxed">{simple}</p>
+          </div>
+          <div>
+            <p className="text-xs font-bold text-muted-foreground uppercase tracking-wide mb-1">
+              Definición técnica:
+            </p>
+            <p className="text-sm text-muted-foreground leading-relaxed italic">{technical}</p>
+          </div>
+        </div>
+      </Collapse>
     </div>
   );
 }

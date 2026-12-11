@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { useId, useState } from 'react';
+import Collapse from '@/components/Collapse';
 import { ChevronDown, ChevronUp, Lightbulb, Target, Clock, Brain, BookOpen, Calculator } from 'lucide-react';
 import { withMotion } from '@/components/withMotion';
 
@@ -144,12 +144,14 @@ const tipSections: TipSection[] = [
 function TipCard({ section }: { section: TipSection }) {
   const [expanded, setExpanded] = useState(false);
   const [openTip, setOpenTip] = useState<number | null>(null);
+  const panelId = useId();
 
   return (
     <div className="card overflow-hidden">
       <button
         onClick={() => setExpanded(!expanded)}
         aria-expanded={expanded}
+        aria-controls={panelId}
         className="w-full flex items-center justify-between gap-3 p-4 text-left"
       >
         <span className="flex items-center gap-3">
@@ -162,60 +164,43 @@ function TipCard({ section }: { section: TipSection }) {
         {expanded ? <ChevronUp className="w-5 h-5 text-muted-foreground" /> : <ChevronDown className="w-5 h-5 text-muted-foreground" />}
       </button>
       
-      <AnimatePresence>
-        {expanded && (
-          <motion.div
-            initial={{ height: 0 }}
-            animate={{ height: 'auto' }}
-            exit={{ height: 0 }}
-            className="overflow-hidden"
-          >
-            <div className="space-y-2 border-t border-border bg-muted/40 p-3">
-              {section.tips.map((tip, idx) => (
-                <div key={idx} className="overflow-hidden rounded-xl border border-border bg-card">
-                  <button
-                    onClick={() => setOpenTip(openTip === idx ? null : idx)}
-                    aria-expanded={openTip === idx}
-                    className="w-full flex items-center justify-between p-3 text-left"
-                  >
-                    <span className="flex items-center gap-2">
-                      <Lightbulb className="w-4 h-4 text-amber-600 flex-shrink-0" strokeWidth={1.75} aria-hidden="true" />
-                      <span className="text-sm font-semibold text-foreground">{tip.title}</span>
-                    </span>
-                    {openTip === idx ? (
-                      <ChevronUp className="w-4 h-4 text-muted-foreground flex-shrink-0" />
-                    ) : (
-                      <ChevronDown className="w-4 h-4 text-muted-foreground flex-shrink-0" />
-                    )}
-                  </button>
-                  <AnimatePresence>
-                    {openTip === idx && (
-                      <motion.div
-                        initial={{ height: 0 }}
-                        animate={{ height: 'auto' }}
-                        exit={{ height: 0 }}
-                        className="overflow-hidden"
-                      >
-                        <p className="px-3 pb-3 text-sm text-muted-foreground leading-relaxed border-t border-border pt-2">
-                          {tip.content}
-                        </p>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
-                </div>
-              ))}
-              {section.source && (
-                <p className="px-1 pt-1 text-xs text-muted-foreground">
-                  Fuente:{' '}
-                  <a href={section.source.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-foreground">
-                    {section.source.label}
-                  </a>
+      <Collapse open={expanded} id={panelId}>
+        <div className="space-y-2 border-t border-border bg-muted/40 p-3">
+          {section.tips.map((tip, idx) => (
+            <div key={idx} className="overflow-hidden rounded-xl border border-border bg-card">
+              <button
+                onClick={() => setOpenTip(openTip === idx ? null : idx)}
+                aria-expanded={openTip === idx}
+                aria-controls={`${panelId}-tip-${idx}`}
+                className="w-full flex items-center justify-between p-3 text-left"
+              >
+                <span className="flex items-center gap-2">
+                  <Lightbulb className="w-4 h-4 text-amber-600 flex-shrink-0" strokeWidth={1.75} aria-hidden="true" />
+                  <span className="text-sm font-semibold text-foreground">{tip.title}</span>
+                </span>
+                {openTip === idx ? (
+                  <ChevronUp className="w-4 h-4 text-muted-foreground flex-shrink-0" />
+                ) : (
+                  <ChevronDown className="w-4 h-4 text-muted-foreground flex-shrink-0" />
+                )}
+              </button>
+              <Collapse open={openTip === idx} id={`${panelId}-tip-${idx}`}>
+                <p className="px-3 pb-3 text-sm text-muted-foreground leading-relaxed border-t border-border pt-2">
+                  {tip.content}
                 </p>
-              )}
+              </Collapse>
             </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          ))}
+          {section.source && (
+            <p className="px-1 pt-1 text-xs text-muted-foreground">
+              Fuente:{' '}
+              <a href={section.source.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-foreground">
+                {section.source.label}
+              </a>
+            </p>
+          )}
+        </div>
+      </Collapse>
     </div>
   );
 }
