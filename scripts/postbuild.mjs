@@ -90,9 +90,12 @@ for (const r of ROUTES) {
 
 fs.writeFileSync(path.join(dist, "404.html"), await page(NOT_FOUND_META, "/__pagina-no-encontrada"));
 
-const today = new Date().toISOString().slice(0, 10);
+// lastmod real: la fecha del último cambio de contenido de cada ruta (campo `updated` de src/seo/routes.ts).
 const urls = ROUTES.filter(r => !r.noindex)
-  .map(r => `  <url>\n    <loc>${absoluteUrl(r.path)}</loc>\n    <lastmod>${today}</lastmod>\n  </url>`)
+  .map(r => {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(r.updated ?? "")) throw new Error(`La ruta ${r.path} no tiene fecha «updated» (AAAA-MM-DD)`);
+    return `  <url>\n    <loc>${absoluteUrl(r.path)}</loc>\n    <lastmod>${r.updated}</lastmod>\n  </url>`;
+  })
   .join("\n");
 fs.writeFileSync(
   path.join(dist, "sitemap.xml"),

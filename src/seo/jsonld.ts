@@ -21,6 +21,13 @@ function organization(): Node {
     "@id": ORG_ID,
     name: SITE.author.name,
     url: absoluteUrl("/"),
+    logo: {
+      "@type": "ImageObject",
+      url: absoluteUrl(SITE.logo.path),
+      width: SITE.logo.size,
+      height: SITE.logo.size,
+    },
+    sameAs: [...SITE.author.sameAs],
   };
 }
 

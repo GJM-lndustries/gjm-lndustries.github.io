@@ -4,6 +4,7 @@
  * Mantener sincronizado con las <Route> de src/App.tsx.
  */
 import type { AreaId } from "@/data/questions/types";
+import { BANK_TOTAL } from "@/data/questions/meta";
 
 export type RouteKind = "home" | "course" | "practice" | "quiz" | "faq" | "glossary" | "page";
 
@@ -20,6 +21,12 @@ export interface RouteMeta {
   area?: AreaId;
   /** Páginas personales o sin contenido propio: no se indexan ni van al sitemap. */
   noindex?: boolean;
+  /**
+   * Fecha (AAAA-MM-DD) del último cambio real del contenido de la página. Es el `lastmod` del sitemap.
+   * Actualízala cuando cambie el contenido de la página (texto, datos o título); no la pongas en «hoy» por rutina:
+   * Google ignora el lastmod si ve que no es fiable. Obligatoria en las rutas indexables.
+   */
+  updated?: string;
 }
 
 export const ROUTES: RouteMeta[] = [
@@ -28,8 +35,9 @@ export const ROUTES: RouteMeta[] = [
     name: "Portada",
     title: "Preicfes gratis: estudia para el ICFES Saber 11 | ProICFES",
     description:
-      "Estudia para el ICFES gratis con lecciones cortas, preguntas tipo ICFES con explicación y simulacros. Calcula tu puntaje estimado del Saber 11 por áreas.",
+      `Preicfes gratis para el Saber 11: ${BANK_TOTAL} preguntas tipo ICFES con explicación, lecciones cortas y simulacro con puntaje estimado. Sin registro para empezar.`,
     kind: "home",
+    updated: "2026-12-11",
   },
   {
     path: "/inicio",
@@ -50,18 +58,20 @@ export const ROUTES: RouteMeta[] = [
   {
     path: "/practica",
     name: "Modo práctica",
-    title: "Preguntas tipo ICFES con respuestas y explicación | ProICFES",
+    title: "Preguntas tipo ICFES gratis con explicación | ProICFES",
     description:
-      "Practica gratis preguntas tipo Saber 11 de Matemáticas, Lectura crítica, Ciencias, Sociales e Inglés. Elige área y nivel, y mira la explicación al instante.",
+      "Preguntas tipo ICFES gratis de las 5 áreas: Matemáticas, Lectura crítica, Ciencias, Sociales e Inglés. Elige área y nivel y mira la explicación.",
     kind: "practice",
+    updated: "2026-12-11",
   },
   {
     path: "/simulacro",
     name: "Simulacro",
-    title: "Simulacro ICFES gratis en línea | ProICFES",
+    title: "Simulacro ICFES gratis en línea, Saber 11 | ProICFES",
     description:
-      "Simulacro ICFES gratis: corto (25 preguntas, 40 min) o completo por sesiones, con reloj, puntaje por prueba, global estimado y explicación de cada respuesta.",
+      "Haz un simulacro ICFES gratis: corto, de 25 preguntas en 40 minutos, o completo por sesiones. Con reloj, puntaje estimado por prueba y explicación.",
     kind: "quiz",
+    updated: "2026-12-11",
   },
   {
     path: "/matematicas",
@@ -71,6 +81,7 @@ export const ROUTES: RouteMeta[] = [
       "Repasa Matemáticas para el ICFES: operaciones, promedio y mediana, gráficas, álgebra y probabilidad, con ejemplos de la vida diaria y preguntas explicadas.",
     kind: "course",
     area: "matematicas",
+    updated: "2026-12-08",
   },
   {
     path: "/lectura",
@@ -80,24 +91,27 @@ export const ROUTES: RouteMeta[] = [
       "Mejora en Lectura crítica para el Saber 11: comprensión literal e inferencial, propósito del autor y argumentación, con preguntas tipo ICFES explicadas.",
     kind: "course",
     area: "lectura-critica",
+    updated: "2026-12-08",
   },
   {
     path: "/ciencias",
     name: "Ciencias naturales",
     title: "Ciencias naturales ICFES: lecciones y preguntas | ProICFES",
     description:
-      "Prepara Ciencias naturales para el ICFES con lecciones sobre la célula y las leyes de Newton, ejemplos cotidianos y preguntas tipo Saber 11 con explicación.",
+      "Prepara Ciencias naturales para el ICFES con lecciones sobre la célula y las leyes de Newton, ejemplos cotidianos y preguntas tipo Saber 11 explicadas.",
     kind: "course",
     area: "ciencias-naturales",
+    updated: "2026-12-08",
   },
   {
     path: "/sociales",
     name: "Sociales y ciudadanas",
     title: "Sociales y ciudadanas ICFES: lecciones | ProICFES",
     description:
-      "Estudia Sociales y ciudadanas para el Saber 11: la Constitución de 1991, tus derechos y los momentos clave de la historia de Colombia, con preguntas explicadas.",
+      "Estudia Sociales y ciudadanas para el Saber 11: Constitución de 1991, tus derechos y momentos clave de la historia de Colombia, con preguntas explicadas.",
     kind: "course",
     area: "sociales-ciudadanas",
+    updated: "2026-12-08",
   },
   {
     path: "/ingles",
@@ -107,6 +121,7 @@ export const ROUTES: RouteMeta[] = [
       "Repasa Inglés para el ICFES Saber 11: vocabulario frecuente, tiempos verbales y comprensión de lectura, con preguntas de práctica y explicación en español.",
     kind: "course",
     area: "ingles",
+    updated: "2026-12-08",
   },
   {
     path: "/plan-abril",
@@ -121,26 +136,29 @@ export const ROUTES: RouteMeta[] = [
   {
     path: "/cuando-y-cuanto-cuesta",
     name: "Fechas y tarifas",
-    title: "¿Cuándo es el ICFES y cuánto cuesta? Fechas y tarifas | ProICFES",
+    title: "Fechas ICFES 2027 y cuánto cuesta el Saber 11 | ProICFES",
     description:
-      "Fechas oficiales del Saber 11 2026, tarifas por tipo de colegio, cuánto más cuesta la inscripción extraordinaria y qué se sabe de 2027, con fuentes del ICFES.",
+      "Fechas oficiales del ICFES Saber 11 2027: calendario B el 18 de abril y calendario A el 22 de agosto, con inscripciones y tarifas 2027 por colegio.",
     kind: "page",
+    updated: "2026-12-11",
   },
   {
     path: "/lo-que-mas-pesa",
     name: "Lo que más pesa para tu carrera",
-    title: "Cómo usa tu ICFES cada universidad, SENA y Policía | ProICFES",
+    title: "Puntaje ICFES para la universidad: qué pide cada una",
     description:
-      "Qué pondera Univalle, el 40 % de la Javeriana Cali, becas de Icesi por puntaje, el examen propio de la Nacional y la UdeA, y lo que piden SENA, Policía y Ejército.",
+      "Cómo usan el puntaje del ICFES Univalle, la Javeriana Cali, Icesi, la Nacional y la UdeA, qué becas dependen del puntaje y qué piden SENA y Policía.",
     kind: "page",
+    updated: "2026-12-11",
   },
   {
     path: "/curso",
     name: "ProICFES para tu curso",
-    title: "ProICFES para tu curso: grupos de práctica para docentes",
+    title: "ProICFES para docentes: práctica ICFES por curso",
     description:
-      "El docente crea un código de grupo, sus estudiantes se unen con un alias y ve en qué competencias le cuesta más al curso, sin puntajes individuales.",
+      "Crea un grupo de práctica ICFES para tu curso de grado 11: tus estudiantes entran con un alias y ves en qué competencias les cuesta más.",
     kind: "page",
+    updated: "2026-12-11",
   },
   {
     path: "/preguntas-frecuentes",
@@ -149,6 +167,7 @@ export const ROUTES: RouteMeta[] = [
     description:
       "Qué es el Saber 11, qué pruebas tiene, cómo se calcula el puntaje global con la ponderación oficial del ICFES y cómo usar ProICFES para prepararte gratis.",
     kind: "faq",
+    updated: "2026-10-19",
   },
   {
     path: "/glosario",
@@ -157,6 +176,7 @@ export const ROUTES: RouteMeta[] = [
     description:
       "Palabras que aparecen en el ICFES Saber 11 explicadas en lenguaje sencillo: competencias, inferencia, media, mediana, hipótesis y más.",
     kind: "glossary",
+    updated: "2026-12-11",
   },
   {
     path: "/tips",
@@ -165,6 +185,7 @@ export const ROUTES: RouteMeta[] = [
     description:
       "Estrategias para el día del examen Saber 11: cómo manejar el tiempo, descartar opciones, leer las preguntas y llegar tranquilo a cada sesión.",
     kind: "page",
+    updated: "2026-12-11",
   },
   {
     path: "/politica-de-privacidad",
@@ -173,14 +194,16 @@ export const ROUTES: RouteMeta[] = [
     description:
       "Qué datos usa ProICFES, para qué y con quién se comparten, y cómo ejercer tus derechos de habeas data según la Ley 1581 de 2012 de protección de datos.",
     kind: "page",
+    updated: "2026-12-11",
   },
   {
     path: "/tratamiento-de-datos",
     name: "Tratamiento de datos personales",
     title: "Política de Tratamiento de Datos Personales | ProICFES",
     description:
-      "Política de Tratamiento de Datos Personales de ProICFES: finalidades, derechos, consultas en 10 días hábiles, reclamos en 15, menores de edad y transferencias.",
+      "Política de Tratamiento de Datos Personales de ProICFES: finalidades, derechos, consultas en 10 días hábiles, reclamos en 15 y menores de edad.",
     kind: "page",
+    updated: "2026-12-11",
   },
   {
     path: "/terminos",
@@ -189,6 +212,7 @@ export const ROUTES: RouteMeta[] = [
     description:
       "Condiciones de uso de ProICFES: fin educativo, sin afiliación con el ICFES, sin garantía de resultados, propiedad intelectual y derechos del consumidor.",
     kind: "page",
+    updated: "2026-12-11",
   },
   {
     path: "/cookies",
@@ -197,6 +221,7 @@ export const ROUTES: RouteMeta[] = [
     description:
       "Qué cookies y almacenamiento usa ProICFES (necesarias, analíticas y de publicidad), para qué sirven y cómo aceptarlas, rechazarlas o cambiar tu elección.",
     kind: "page",
+    updated: "2026-12-11",
   },
   {
     path: "/creditos",

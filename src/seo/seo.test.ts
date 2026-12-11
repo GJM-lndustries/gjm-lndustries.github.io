@@ -4,6 +4,7 @@ import { FAQ } from "@/data/faq";
 import { weightedGlobalScore } from "@/lib/score";
 import { buildJsonLd } from "./jsonld";
 import { renderHeadTags } from "./head";
+import { BANK_TOTAL } from "@/data/questions/meta";
 import { ROUTES, findRoute } from "./routes";
 
 describe("SEO de rutas", () => {
@@ -13,10 +14,36 @@ describe("SEO de rutas", () => {
     expect(titles.size).toBe(ROUTES.length);
     expect(descriptions.size).toBe(ROUTES.length);
     for (const r of ROUTES.filter(r => !r.noindex)) {
-      expect(r.title.length, r.path).toBeLessThanOrEqual(65);
+      expect(r.title.length, r.path).toBeLessThanOrEqual(60);
       expect(r.description.length, r.path).toBeGreaterThanOrEqual(110);
-      expect(r.description.length, r.path).toBeLessThanOrEqual(165);
+      expect(r.description.length, r.path).toBeLessThanOrEqual(155);
     }
+  });
+
+  it("cada ruta indexable tiene una fecha «updated» real (AAAA-MM-DD, no futura) para el lastmod del sitemap", () => {
+    const hoy = new Date().toISOString().slice(0, 10);
+    for (const r of ROUTES.filter(r => !r.noindex)) {
+      expect(r.updated, r.path).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(Number.isNaN(Date.parse(r.updated!)), r.path).toBe(false);
+      expect(r.updated! <= hoy, `${r.path}: updated en el futuro`).toBe(true);
+      expect(r.updated! >= "2026-01-01", r.path).toBe(true);
+    }
+    // No todas las rutas deben tener la misma fecha: sería un lastmod de relleno.
+    const fechas = new Set(ROUTES.filter(r => !r.noindex).map(r => r.updated));
+    expect(fechas.size).toBeGreaterThan(1);
+  });
+
+  it("la home dice cuántas preguntas tiene el banco sin números escritos a mano", () => {
+    expect(findRoute("/")!.description).toContain(String(BANK_TOTAL));
+  });
+
+  it("Organization lleva logo (imagen 512 px) y sameAs solo con URL verificadas", () => {
+    const graph = buildJsonLd(findRoute("/")!)["@graph"] as Record<string, any>[];
+    const org = graph.find(n => n["@type"] === "Organization")!;
+    expect(org.name).toBe("GJM lndustries");
+    expect(org.logo).toMatchObject({ "@type": "ImageObject", url: `${SITE.url}/icon-512.png`, width: 512, height: 512 });
+    expect(org.sameAs).toEqual(["https://github.com/GJM-lndustries"]);
+    expect(JSON.stringify(org.sameAs)).not.toMatch(/linkedin/i);
   });
 
   it("usa la URL central del sitio sin barra final", () => {

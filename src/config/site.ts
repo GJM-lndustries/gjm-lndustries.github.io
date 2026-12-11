@@ -18,7 +18,14 @@ export const SITE = {
   /** Creador del sitio (crédito en el pie de página y Organization en JSON-LD). */
   author: {
     name: "GJM lndustries",
+    /**
+     * Perfiles públicos verificados del creador (Organization.sameAs en JSON-LD). Solo URL que existen y son
+     * de la marca. LinkedIn queda fuera hasta tener la URL real: no se inventan perfiles.
+     */
+    sameAs: ["https://github.com/GJM-lndustries"],
   },
+  /** Logo para JSON-LD (Organization.logo): el ícono de ProICFES, cuadrado de 512 px. */
+  logo: { path: "/icon-512.png", size: 512 },
   /**
    * Servicios de terceros. Vacíos = desactivados: no se carga ningún script.
    * Aunque se llenen, solo se cargan después de que la persona acepte la categoría
