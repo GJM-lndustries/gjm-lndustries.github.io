@@ -276,7 +276,7 @@ for (const [name, viewport, mobile] of [["desktop", { width: 1280, height: 800 }
   await page.getByLabel("Fecha de nacimiento").fill("1999-06-15");
   check(`[${name}] cuentas: variante adulto`, (await page.locator("fieldset[data-variant=adulto]").count()) === 1);
   await page.getByRole("checkbox").check();
-  await page.getByLabel("Correo electrónico").fill("proicfes.e2e.preview@gmail.com");
+  await page.getByLabel("Correo electrónico").fill("estudiante@ejemplo.com");
   const pw = page.locator('input[type="password"]');
   for (let i = 0; i < await pw.count(); i++) await pw.nth(i).fill("prueba-e2e-123");
   check(`[${name}] cuentas: Crear cuenta habilitado con datos y autorización`, await crear.isEnabled());
