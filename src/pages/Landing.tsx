@@ -1,12 +1,12 @@
 import { Link } from "wouter";
 import {
-  BookOpenText, ChartNoAxesColumn, Check, ClipboardList, ListChecks, ShieldCheck, Smartphone, Target, Timer,
+  ArrowRight, BookOpenText, ChartNoAxesColumn, Check, ClipboardList, ListChecks, ShieldCheck, Smartphone, Target, Timer,
 } from "lucide-react";
 import FaqList from "@/components/FaqList";
 import { FAQ } from "@/data/faq";
 import { BANK_TOTAL } from "@/data/questions/meta";
 import { SAMPLE_QUESTION } from "@/data/questions/sample";
-import { useProgress } from "@/contexts/ProgressContext";
+import { useHasStudyProgress } from "@/lib/home";
 import { SITE } from "@/config/site";
 import SampleQuestion from "@/components/SampleQuestion";
 import InstallPrompt from "@/components/InstallPrompt";
@@ -49,6 +49,15 @@ const FOR_YOU = [
   "Tu progreso se guarda en el dispositivo; con una cuenta, también en la nube",
 ];
 
+/** Las cinco áreas de la prueba Saber 11, con enlace directo a su página (la portada es la que más enlaces recibe). */
+const AREAS = [
+  { href: "/matematicas", title: "Matemáticas", text: "Álgebra, geometría, estadística y razonamiento con datos." },
+  { href: "/lectura", title: "Lectura crítica", text: "Comprender, interpretar y evaluar textos continuos y discontinuos." },
+  { href: "/ciencias", title: "Ciencias naturales", text: "Física, química y biología aplicadas a situaciones reales." },
+  { href: "/sociales", title: "Sociales y ciudadanas", text: "Constitución, ciudadanía e historia de Colombia." },
+  { href: "/ingles", title: "Inglés", text: "Vocabulario, gramática y comprensión de lectura en inglés." },
+];
+
 const PLACES = [
   {
     slug: "bus",
@@ -71,13 +80,7 @@ const PLACES = [
 ];
 
 export default function Landing() {
-  const { progress, loaded } = useProgress();
-  const hasProgress =
-    loaded &&
-    (progress.totalXp > 0 ||
-      progress.completedLessons.length > 0 ||
-      progress.hasCompletedOnboarding ||
-      progress.streakState.current > 0);
+  const hasProgress = useHasStudyProgress();
   const ctaHref = hasProgress ? "/inicio" : "/meta";
   const ctaLabel = hasProgress ? "Continuar estudiando" : "Empezar gratis";
 
@@ -263,6 +266,46 @@ export default function Landing() {
           </div>
         </section>
 
+        {/* Áreas de la prueba */}
+        <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 md:py-20" aria-labelledby="areas">
+          <h2 id="areas" className="font-['Lexend'] text-[26px] font-bold tracking-tight text-ink md:text-[32px]">
+            Estudia por área
+          </h2>
+          <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-muted-foreground md:text-[17px]">
+            El Saber 11 evalúa cinco áreas. Entra a la que quieras reforzar y empieza por sus lecciones.
+          </p>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {AREAS.map(a => (
+              <li key={a.href}>
+                <Link href={a.href} className="card block h-full p-5 transition-colors hover:border-navy/40">
+                  <span className="block font-['Lexend'] text-[17px] font-semibold text-ink">{a.title}</span>
+                  <span className="mt-1.5 block text-sm leading-relaxed text-muted-foreground">{a.text}</span>
+                  <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-navy">
+                    Ver el área <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                </Link>
+              </li>
+            ))}
+            <li>
+              <div className="card h-full border-dashed p-5">
+                <span className="block font-['Lexend'] text-[17px] font-semibold text-ink">Antes de inscribirte</span>
+                <ul className="mt-2 space-y-2 text-sm">
+                  <li>
+                    <Link href="/cuando-y-cuanto-cuesta" className="font-semibold text-navy underline underline-offset-2 hover:text-ink">
+                      Fechas y tarifas del Saber 11 en 2027
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/lo-que-mas-pesa" className="font-semibold text-navy underline underline-offset-2 hover:text-ink">
+                      Qué área pesa más en el puntaje global
+                    </Link>
+                  </li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </section>
+
         {/* Pregunta de ejemplo */}
         <section id="ejemplo" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 sm:px-6 md:py-20" aria-labelledby="ejemplo-titulo">
           <div className="grid gap-10 md:grid-cols-[0.8fr_1.2fr]">
@@ -357,10 +400,12 @@ export default function Landing() {
               <Link href="/practica" className="hover:text-foreground">Practicar</Link>
               <Link href="/simulacro" className="hover:text-foreground">Simulacro</Link>
               <Link href="/glosario" className="hover:text-foreground">Glosario</Link>
+              <Link href="/lo-que-mas-pesa" className="hover:text-foreground">Lo que más pesa</Link>
             </nav>
             <nav aria-label="Ayuda" className="flex flex-col gap-2">
               <span className="font-semibold text-foreground">Ayuda</span>
               <Link href="/preguntas-frecuentes" className="hover:text-foreground">Preguntas frecuentes</Link>
+              <Link href="/cuando-y-cuanto-cuesta" className="hover:text-foreground">Fechas y tarifas 2027</Link>
               <Link href="/tips" className="hover:text-foreground">Estrategias</Link>
               <Link href="/creditos" className="hover:text-foreground">Créditos de imágenes</Link>
             </nav>

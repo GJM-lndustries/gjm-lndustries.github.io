@@ -11,6 +11,7 @@ import { ACCOUNTS_ENABLED, accountInitial } from "@/lib/accounts";
 import { SITE } from "@/config/site";
 import { useConsent } from "@/contexts/ConsentContext";
 import InstallPrompt from "@/components/InstallPrompt";
+import { useHomeHref } from "@/lib/home";
 
 const mainNav = [
   { path: "/inicio", label: "Inicio", icon: Home },
@@ -182,9 +183,9 @@ export function CountdownChip({ className = "" }: { className?: string }) {
   );
 }
 
-function SideLink({ path, label, icon: Icon, active }: { path: string; label: string; icon: typeof Home; active: boolean }) {
+function SideLink({ path, href, label, icon: Icon, active }: { path: string; href?: string; label: string; icon: typeof Home; active: boolean }) {
   return (
-    <Link href={path} className={`nav-item ${active ? "active" : ""}`} aria-current={active ? "page" : undefined}>
+    <Link href={href ?? path} className={`nav-item ${active ? "active" : ""}`} aria-current={active ? "page" : undefined}>
       <Icon className="h-[18px] w-[18px] flex-shrink-0" strokeWidth={1.75} aria-hidden="true" />
       <span>{label}</span>
     </Link>
@@ -194,6 +195,9 @@ function SideLink({ path, label, icon: Icon, active }: { path: string; label: st
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   const [location] = useLocation();
   const { progress, estimate } = useProgress();
+  const homeHref = useHomeHref();
+  /** «Inicio» apunta a «/» (público) o a /inicio (con progreso); la pestaña activa sigue siendo /inicio. */
+  const navHref = (path: string) => (path === "/inicio" ? homeHref : path);
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
@@ -212,7 +216,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
 
       <aside className="fixed left-0 top-0 z-40 hidden h-screen w-64 flex-col bg-sidebar lg:flex">
         <div className="px-5 pb-4 pt-5">
-          <Link href="/inicio" className="flex items-center gap-2.5">
+          <Link href={homeHref} className="flex items-center gap-2.5">
             <img src="/icon.svg" alt="" width={32} height={32} className="h-8 w-8" />
             <span className="font-['Lexend'] text-lg font-bold text-sidebar-foreground">ProICFES</span>
           </Link>
@@ -220,7 +224,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
         <nav aria-label="Navegación principal" className="flex-1 overflow-y-auto px-3 pb-3">
           <div className="space-y-0.5">
             {mainNav.map(item => (
-              <SideLink key={item.path} {...item} active={isActive(item.path)} />
+              <SideLink key={item.path} {...item} href={navHref(item.path)} active={isActive(item.path)} />
             ))}
           </div>
           <p className="mb-1 mt-5 px-3 text-[11px] font-semibold uppercase tracking-wider text-sidebar-foreground/65">Áreas</p>
@@ -260,7 +264,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
 
       <header className="fixed left-0 right-0 top-0 z-50 border-b border-border bg-card/95 backdrop-blur lg:hidden">
         <div className="flex h-14 items-center justify-between gap-2 px-4">
-          <Link href="/inicio" className="flex min-h-11 items-center gap-2" aria-label="ProICFES, ir al inicio">
+          <Link href={homeHref} className="flex min-h-11 items-center gap-2" aria-label="ProICFES, ir al inicio">
             <img src="/icon.svg" alt="" width={28} height={28} className="h-7 w-7" />
             <span className="font-['Lexend'] text-[17px] font-bold text-ink">ProICFES</span>
           </Link>
@@ -291,7 +295,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           {bottomNav.map(({ path, label, icon: Icon }) => (
             <Link
               key={path}
-              href={path}
+              href={navHref(path)}
               aria-current={isActive(path) ? "page" : undefined}
               className={`relative flex min-h-[56px] flex-col items-center justify-center gap-1 px-1 py-2 transition-colors ${
                 isActive(path) ? "text-navy" : "text-muted-foreground hover:text-foreground"

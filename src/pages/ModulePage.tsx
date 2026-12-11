@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useSearch } from 'wouter';
 import { lessonMinutes } from '@/lib/lessonTime';
 import { useProgress } from '@/contexts/ProgressContext';
+import { useHomeHref } from '@/lib/home';
 import type { Module } from '@/lib/appData';
 import LessonView from '@/components/LessonView';
 import { ChevronLeft, CheckCircle2, Lock, Clock, Star, ChevronRight, X, BookMarked, PenLine } from 'lucide-react';
@@ -25,6 +26,7 @@ function ModulePage({ module }: ModulePageProps) {
   });
   const [selectedTerm, setSelectedTerm] = useState<{ term: string; simple: string; technical: string } | null>(null);
   const { getModuleProgress, isLessonCompleted, getLessonProgress } = useProgress();
+  const homeHref = useHomeHref();
   
   const lessonIds = module.lessons.map(l => l.id);
   const moduleProgress = getModuleProgress(module.id, lessonIds);
@@ -81,7 +83,7 @@ function ModulePage({ module }: ModulePageProps) {
     <div className="space-y-6">
       {/* Header */}
       <div className="flex items-start gap-3">
-        <Link href="/inicio" aria-label="Volver al inicio" className="-ml-2 mt-1 rounded-xl p-2 transition-colors hover:bg-muted">
+        <Link href={homeHref} aria-label="Volver al inicio" className="-ml-2 mt-1 rounded-xl p-2 transition-colors hover:bg-muted">
           <ChevronLeft className="h-5 w-5" />
         </Link>
         <div className="min-w-0">
