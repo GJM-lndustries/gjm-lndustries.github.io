@@ -1,0 +1,35 @@
+# Respuestas HTTP del servidor en vivo (proicfes.com.co), 11-dic-2026
+//                         200 
+/404.html                  308 https://proicfes.com.co/404
+/app                       302 https://proicfes.com.co/inicio
+/leaderboard               302 https://proicfes.com.co/yo
+/ponderado-claro           301 https://proicfes.com.co/plan-marzo
+/condiciones-plan-marzo    301 https://proicfes.com.co/plan-marzo
+/plan-marzo                200 
+/plan-abril                404 
+/no-existe-xyz             404 
+/_headers                  404 
+/_redirects                404 
+
+# Cabeceras de /
+HTTP/2 103 
+link: </logo.svg>; as=image; rel=preload, </icon.svg>; as=image; rel=preload
+
+HTTP/2 200 
+date: Fri, 11 Dec 2026 15:33:42 GMT
+content-type: text/html; charset=utf-8
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yBxGOzLJPdAy%2Bk9%2Bq4aE%2BFjNYZCQ5QA80rboJIkRyPx5TH%2FFks2iddiBOWb4gB4HfRgCgaqXWsFZxZ2377cEjUZx%2FqLjmWsyXhaWeICr8EjOj2%2B6lxCDI%2BetyLjEnZMgvHVENVztU2rrorZuJ5c%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+access-control-allow-origin: *
+cache-control: public, max-age=0, must-revalidate
+x-frame-options: SAMEORIGIN
+link: </logo.svg>; rel="preload"; as=image, </icon.svg>; rel="preload"; as=image
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+server: cloudflare
+cf-cache-status: DYNAMIC
+cf-ray: a6858c9e5b33290e-IAD
+alt-svc: h3=":443"; ma=86400
+server-timing: earlyhints
+
