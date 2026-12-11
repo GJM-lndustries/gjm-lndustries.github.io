@@ -1,4 +1,4 @@
-const CACHE_NAME = 'proicfes-v8';
+const CACHE_NAME = 'proicfes-v14-contenido-v3'; // 11-dic-2026: contenido v3 (364 preguntas, fechas 2027, Plan abril 2027); nombre nuevo y mayor que proicfes-v13-politica-v12 para que cada dispositivo borre la caché vieja
 const urlsToCache = [
   '/', '/inicio',
   '/index.html',

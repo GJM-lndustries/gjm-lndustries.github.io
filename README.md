@@ -209,6 +209,22 @@ cuentas; Supabase ya figura como Encargado y Google como proveedor de inicio de 
 Para pedir la eliminación de una cuenta, el usuario escribe al correo del responsable; se borra desde
 **Authentication → Users** (al borrar el usuario se borran en cascada su perfil, progreso e intentos).
 
+## Contenido v3 (diciembre de 2026)
+
+- **Banco de preguntas:** 364 preguntas originales o migradas de las lecciones (antes 204 en `main`):
+  Matemáticas 81, Lectura Crítica 63, Ciencias Naturales 77, Sociales y Ciudadanas 79 e Inglés 64.
+- **Fechas oficiales 2027 del ICFES** (`src/data/examInfo.ts`):
+  - Calendario B 2027: registro ordinario del 1 de diciembre de 2026 al 29 de enero de 2027,
+    extraordinario del 1 al 12 de febrero de 2027, examen el domingo 18 de abril de 2027 y
+    resultados el 11 de junio de 2027.
+  - Calendario A 2027: registro ordinario del 15 de marzo al 30 de abril de 2027,
+    extraordinario del 3 al 21 de mayo de 2027, examen el domingo 22 de agosto de 2027 y
+    resultados el 22 de octubre de 2027.
+- **«Plan abril 2027»:** la página del plan vive en `/plan-abril`; la ruta antigua `/plan-marzo`
+  redirige a `/plan-abril` (301 en `public/_redirects` y redirección en la app).
+- **Service worker:** `proicfes-v14-contenido-v3`, versión mayor que la `proicfes-v13-politica-v12`
+  que estaba en vivo, para que los dispositivos con la versión anterior en caché se actualicen.
+
 ## Banco de preguntas
 
 ```
@@ -236,8 +252,8 @@ Cada pregunta tiene:
 | `source` | `original` (escrita para ProICFES) o `proicfes-lecciones` (migrada de las lecciones) |
 | `reviewed` | `true` solo cuando un docente la revisó |
 
-Hoy hay 163 preguntas: Matemáticas 39, Lectura Crítica 30, Ciencias Naturales 31, Sociales y Ciudadanas 33 e
-Inglés 30, todas con `reviewed: false`. Las lecciones (`src/lib/appData.ts`, campo `questionIds`), el modo práctica y
+Hoy hay 364 preguntas: Matemáticas 81, Lectura Crítica 63, Ciencias Naturales 77, Sociales y Ciudadanas 79 e
+Inglés 64, todas con `reviewed: false`. Las lecciones (`src/lib/appData.ts`, campo `questionIds`), el modo práctica y
 el simulacro leen sus preguntas de este banco. `pnpm validate:questions` revisa ids, competencias, componentes,
 partes de Inglés, opciones, textos asociados y que la explicación no nombre la letra de la opción. **No agregues preguntas copiadas de cuadernillos oficiales u otras fuentes con derechos de autor**:
 escribe preguntas originales y márcalas con `reviewed: false` hasta que un docente las revise.
