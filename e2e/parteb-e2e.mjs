@@ -64,11 +64,15 @@ const tests = {
     check("h1", (await page.getByRole("heading", { level: 1, name: "¿Cuándo es mi ICFES y cuánto cuesta?" }).count()) === 1);
     check("dice que el calendario B 2027 es el 18 de abril", /18 de abril/.test(await page.getByTestId("aviso-2027").innerText()));
     const t = await page.getByTestId("tabla-tarifas").innerText();
-    check("tabla de tarifas 2026 (72.000 / 108.000 / 430.000)", t.includes("$72.000") && t.includes("$108.000") && t.includes("$430.000") && t.includes("$646.000"));
+    check("tabla de tarifas 2027 (75.000 / 113.000 / 451.000 / 677.000)", t.includes("$75.000") && t.includes("$113.000") && t.includes("$451.000") && t.includes("$677.000"));
+    const t26 = await page.getByTestId("tabla-tarifas-2026").innerText();
+    check("tabla de referencia 2026 (72.000 / 108.000 / 430.000 / 646.000)", t26.includes("$72.000") && t26.includes("$108.000") && t26.includes("$430.000") && t26.includes("$646.000"));
+    check("cita la Resolución 000566 de 2027 y la extemporánea de $338.000", (await page.getByText(/Resolución 000566/).count()) >= 1 && (await page.getByText(/\$338\.000/).count()) >= 1);
+    check("avisa que las tarifas usan la UVB de 2026", (await page.getByText(/UVB de 2026/).count()) >= 1);
     check("fechas oficiales 2026", /26 de julio de 2026/.test(await page.getByTestId("fechas-A-2026").innerText()) && /15 de marzo de 2026/.test(await page.getByTestId("fechas-B-2026").innerText()));
     const links = await page.locator("a[href*='icfes.gov.co']").count();
     check("cita fuentes de icfes.gov.co", links >= 6, String(links));
-    check("revisado con fecha", (await page.getByText(/Revisado el 8 de diciembre de 2026/).count()) >= 1);
+    check("revisado con fecha", (await page.getByText(/Revisado el 11 de diciembre de 2026/).count()) >= 1);
     check("sin examen elegido: lleva a elegir fecha", (await page.getByRole("link", { name: /Elegir mi fecha|elige/i }).count()) >= 1 || (await page.getByTestId("ics-examen").count()) === 0);
     await shot(page, "02-cuando-y-cuanto-cuesta");
     await c.close();

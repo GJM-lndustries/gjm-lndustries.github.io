@@ -1,13 +1,42 @@
 import { Link } from "wouter";
 import { CalendarDays, ExternalLink, Info, School, Wallet } from "lucide-react";
 import CalendarReminder from "@/components/CalendarReminder";
-import { CALENDARIO_2026, CALENDARIO_2027, CHECKED_LABEL, FEES_2026, SOURCES, formatCOP } from "@/data/examInfo";
+import { CALENDARIO_2026, CALENDARIO_2027, CHECKED_LABEL, FEES_2026, FEES_2027, FEE_EXTEMPORANEA_2027, SOURCES, formatCOP, type Fee } from "@/data/examInfo";
 
 function Fuente({ s }: { s: { label: string; url: string } }) {
   return (
     <a href={s.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 underline underline-offset-2">
       {s.label} <ExternalLink className="h-3 w-3" aria-hidden="true" />
     </a>
+  );
+}
+
+function TablaTarifas({ fees, anio, testId }: { fees: Fee[]; anio: number; testId: string }) {
+  return (
+    <div className="card overflow-x-auto p-0">
+      <table className="w-full text-sm" data-testid={testId}>
+        <caption className="sr-only">Tarifas del examen Saber 11 en {anio}, en pesos colombianos</caption>
+        <thead>
+          <tr className="bg-navy/5 text-left">
+            <th scope="col" className="px-4 py-2.5 font-semibold">Quién presenta</th>
+            <th scope="col" className="px-3 py-2.5 text-right font-semibold">Ordinaria</th>
+            <th scope="col" className="px-4 py-2.5 text-right font-semibold">Extraordinaria</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-border">
+          {fees.map((f, i) => (
+            <tr key={i}>
+              <th scope="row" className="px-4 py-2.5 text-left font-medium text-foreground">
+                {f.poblacion}
+                {f.detalle && <span className="block text-xs font-normal text-muted-foreground">{f.detalle}</span>}
+              </th>
+              <td className="px-3 py-2.5 text-right tabular-nums">{formatCOP(f.ordinaria)}</td>
+              <td className="px-4 py-2.5 text-right tabular-nums text-muted-foreground">{formatCOP(f.extraordinaria)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   );
 }
 
@@ -23,12 +52,12 @@ export default function CuandoCuesta() {
         <div className="flex items-start gap-3">
           <Info className="mt-0.5 h-5 w-5 flex-shrink-0 text-amber-700" aria-hidden="true" />
           <div>
-            <h2 id="b2027" className="font-['Lexend'] text-base font-bold text-foreground">Ya hay fechas oficiales para 2027</h2>
+            <h2 id="b2027" className="font-['Lexend'] text-base font-bold text-foreground">Ya hay fechas y tarifas oficiales para 2027</h2>
             <p className="mt-1 text-sm text-foreground/90">
               El ICFES publicó los calendarios de 2027 el 23 de noviembre de 2026: el calendario B se presenta el <strong>domingo 18 de abril</strong> y el calendario A el <strong>domingo 22 de agosto</strong>. Fuente: <Fuente s={SOURCES.calendario2027} />. Revisado el {CHECKED_LABEL}.
             </p>
             <p className="mt-2 text-sm text-foreground/90">
-              Las tarifas de 2027 todavía no están publicadas: al {CHECKED_LABEL}, la página de tarifas del ICFES solo trae las de 2026, que dejamos abajo como referencia. Confirma siempre en el <Fuente s={SOURCES.cronograma} />.
+              El ICFES fijó las tarifas de 2027 con la Resolución 000566 del 23 de noviembre de 2026: un colegio público paga {formatCOP(FEES_2027[0].ordinaria)} en la inscripción ordinaria y {formatCOP(FEES_2027[0].extraordinaria)} en la extraordinaria. Fuente: <Fuente s={SOURCES.tarifas} /> y <Fuente s={SOURCES.resolucionTarifas2027} />. Revisado el {CHECKED_LABEL}. Confirma siempre en el <Fuente s={SOURCES.cronograma} />.
             </p>
           </div>
         </div>
@@ -96,37 +125,24 @@ export default function CuandoCuesta() {
 
       <section aria-labelledby="tarifas" className="space-y-3">
         <h2 id="tarifas" className="flex items-center gap-2 font-['Lexend'] text-lg font-bold text-foreground">
-          <Wallet className="h-5 w-5 text-navy" aria-hidden="true" /> Cuánto cuesta (tarifas 2026)
+          <Wallet className="h-5 w-5 text-navy" aria-hidden="true" /> Cuánto cuesta (tarifas 2027)
         </h2>
-        <div className="card overflow-x-auto p-0">
-          <table className="w-full text-sm" data-testid="tabla-tarifas">
-            <caption className="sr-only">Tarifas del examen Saber 11 en 2026, en pesos colombianos</caption>
-            <thead>
-              <tr className="bg-navy/5 text-left">
-                <th scope="col" className="px-4 py-2.5 font-semibold">Quién presenta</th>
-                <th scope="col" className="px-3 py-2.5 text-right font-semibold">Ordinaria</th>
-                <th scope="col" className="px-4 py-2.5 text-right font-semibold">Extraordinaria</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-border">
-              {FEES_2026.map((f, i) => (
-                <tr key={i}>
-                  <th scope="row" className="px-4 py-2.5 text-left font-medium text-foreground">
-                    {f.poblacion}
-                    {f.detalle && <span className="block text-xs font-normal text-muted-foreground">{f.detalle}</span>}
-                  </th>
-                  <td className="px-3 py-2.5 text-right tabular-nums">{formatCOP(f.ordinaria)}</td>
-                  <td className="px-4 py-2.5 text-right tabular-nums text-muted-foreground">{formatCOP(f.extraordinaria)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <TablaTarifas fees={FEES_2027} anio={2027} testId="tabla-tarifas" />
         <p className="text-sm text-foreground/90">
-          Si la inscripción se paga en el plazo <strong>extraordinario</strong>, cuesta un 50 % más. Vale la pena recordarle al colegio las fechas del ordinario.
+          Si la inscripción se paga en el plazo <strong>extraordinario</strong>, cuesta cerca de un 50 % más. La inscripción extemporánea del Saber 11 cuesta {formatCOP(FEE_EXTEMPORANEA_2027)}. Vale la pena recordarle al colegio las fechas del ordinario.
         </p>
         <p className="text-xs text-muted-foreground">
-          Fuente: <Fuente s={SOURCES.tarifas} /> (<Fuente s={SOURCES.resolucionTarifas} />). Las tarifas de 2027 se fijan con una resolución nueva y pueden cambiar.
+          Fuente: <Fuente s={SOURCES.tarifas} /> (<Fuente s={SOURCES.resolucionTarifas2027} />). El ICFES expresó estas tarifas con el valor de la UVB de 2026 ($12.110), porque el Ministerio de Hacienda aún no había fijado el de 2027; pueden ajustarse cuando lo haga.
+        </p>
+      </section>
+
+      <section aria-labelledby="tarifas26" className="space-y-3">
+        <h2 id="tarifas26" className="flex items-center gap-2 font-['Lexend'] text-base font-bold text-foreground">
+          <Wallet className="h-5 w-5 text-navy" aria-hidden="true" /> Tarifas 2026 (referencia)
+        </h2>
+        <TablaTarifas fees={FEES_2026} anio={2026} testId="tabla-tarifas-2026" />
+        <p className="text-xs text-muted-foreground">
+          Fuente: <Fuente s={SOURCES.tarifas} /> (<Fuente s={SOURCES.resolucionTarifas} />).
         </p>
       </section>
 
