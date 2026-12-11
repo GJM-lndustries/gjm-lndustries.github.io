@@ -155,12 +155,22 @@ const sections: LegalSection[] = [
     id: "cambios",
     title: "Cambios",
     content: (
-      <p>
-        Si cambiamos esta política te lo contaremos en el sitio. Esta página es
-        el aviso de privacidad y resume la <LinkTratamiento />, que es el
-        documento completo. También aplican los{" "}
-        <Link href="/terminos">Términos y condiciones</Link>.
-      </p>
+      <>
+        <p>
+          Si cambiamos esta política te lo contaremos en el sitio. Esta página
+          es el aviso de privacidad y resume la <LinkTratamiento />, que es el
+          documento completo. También aplican los{" "}
+          <Link href="/terminos">Términos y condiciones</Link>.
+        </p>
+        <p>
+          <strong>Cambios:</strong>
+        </p>
+        <ul data-testid="cambios-privacidad">
+          <li>
+            v1.1.1: 24-nov-2026: se unifica el correo de contacto en <Correo />.
+          </li>
+        </ul>
+      </>
     ),
   },
 ];

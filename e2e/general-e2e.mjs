@@ -349,12 +349,12 @@ for (const [name, viewport, mobile] of [["desktop", { width: 1280, height: 800 }
   await page.locator('footer a[href="/terminos"]').click();
   await page.locator("h1", { hasText: "Términos y condiciones de uso" }).waitFor({ timeout: 5000 }).catch(() => {});
   check(`[${name}] navegar a /terminos desde el pie carga la página`, new URL(page.url()).pathname === "/terminos" && (await page.locator("h1", { hasText: "Términos y condiciones de uso" }).count()) === 1 && (await page.title()).startsWith("Términos"));
-  for (const [route, h] of [["/politica-de-privacidad", "Política de privacidad"], ["/tratamiento-de-datos", "Política de Tratamiento de Datos Personales"], ["/terminos", "Términos y condiciones de uso"], ["/cookies", "Política de cookies"]]) {
+  for (const [route, h, version, vigente] of [["/politica-de-privacidad", "Política de privacidad", "1.1.1", "26 de noviembre de 2026"], ["/tratamiento-de-datos", "Política de Tratamiento de Datos Personales", "1.2.2", "26 de noviembre de 2026"], ["/terminos", "Términos y condiciones de uso", "1.2.1", "26 de noviembre de 2026"], ["/cookies", "Política de cookies", "1.1", "29 de octubre de 2026"]]) {
     resp = await page.goto(BASE + route, { waitUntil: "networkidle" });
     await page.waitForTimeout(300);
     check(`[${name}] ${route} 200 con h1 «${h}»`, resp.status() === 200 && (await page.locator("h1", { hasText: h }).count()) === 1);
     await pageChecks(route);
-    check(`[${name}] ${route}: sin datos por llenar y con la fecha de vigencia`, (await page.locator("main mark").count()) === 0 && (await page.locator("main", { hasText: "Vigente desde: 5 de octubre de 2026" }).count()) === 1);
+    check(`[${name}] ${route}: sin datos por llenar y con la fecha de vigencia`, (await page.locator("main mark").count()) === 0 && (await page.locator("main", { hasText: `Versión ${version} · Vigente desde: ${vigente} · Primera versión: 5 de octubre de 2026` }).count()) === 1);
   }
   await page.goto(BASE + "/tratamiento-de-datos", { waitUntil: "networkidle" });
   const td = await page.locator("main").innerText();
@@ -369,7 +369,12 @@ for (const [name, viewport, mobile] of [["desktop", { width: 1280, height: 800 }
   await page.goto(BASE + "/politica-de-privacidad", { waitUntil: "networkidle" });
   await page.waitForTimeout(300);
   const pp = await page.locator("main").innerText();
-  check(`[${name}] privacidad muestra el responsable real`, ["Gelmis Julian Muñoz Chacón", "(retirado)", "(retirado)", "(retirado)", "gjmindustries@proicfes.com.co"].every(t => pp.includes(t)) && (await page.locator('main a[href="mailto:(retirado)"]').count()) >= 1);
+  check(`[${name}] privacidad muestra el responsable (v13) sin cédula, dirección ni teléfono, con el correo unificado`, ["Gelmis Julian Muñoz Chacón", "persona natural", "GJM lndustries", "Dirección de notificación:", "en actualización", "gjmindustries@proicfes.com.co", "Versión 1.1.1"].every(t => pp.includes(t)) && !/c[eé]dula de ciudadan[ií]a|tel:\+?57|@gmail\.com/i.test(pp) && (await page.locator('main a[href="mailto:gjmindustries@proicfes.com.co"]').count()) >= 1);
+  for (const [ruta, version] of [["/tratamiento-de-datos", "1.2.2"], ["/terminos", "1.2.1"], ["/cookies", "1.1"]]) {
+    await page.goto(BASE + ruta, { waitUntil: "networkidle" });
+    const tx = await page.locator("main").innerText();
+    check(`[${name}] ${ruta}: versión ${version} (v13) y sin datos personales del responsable`, tx.includes(`Versión ${version}`) && !/c[eé]dula de ciudadan[ií]a|@gmail\.com/i.test(tx) && (await page.locator('main a[href^="tel:"]').count()) === 0);
+  }
   await shot("22-politica-privacidad"); await full("22-politica-privacidad");
 
   // 13. Metadatos al navegar dentro de la app

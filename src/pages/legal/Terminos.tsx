@@ -126,15 +126,15 @@ const sections: LegalSection[] = [
   },
   {
     id: "pagos",
-    title: "Planes de pago futuros",
+    title: "Otros planes de pago futuros",
     content: (
       <>
         <p>
-          {SITE.name} es gratis. Si en el futuro se ofrecen planes o contenidos
-          de pago, aplicará la Ley 1480 de 2011 (Estatuto del Consumidor) y,
-          antes de pagar, te informaremos con claridad el precio total con
-          impuestos, qué incluye, su duración, las condiciones de renovación y
-          cómo cancelar. Además:
+          La práctica en {SITE.name} es gratis. Si en el futuro se ofrecen otros
+          planes o contenidos de pago, aplicará la Ley 1480 de 2011 (Estatuto
+          del Consumidor) y, antes de pagar, te informaremos con claridad el
+          precio total con impuestos, qué incluye, su duración, las condiciones
+          de renovación y cómo cancelar. Además:
         </p>
         <ul>
           <li>
@@ -143,7 +143,8 @@ const sections: LegalSection[] = [
             siguientes a la celebración del contrato (artículo 47 de la Ley 1480
             de 2011), salvo las excepciones de la ley, como los servicios cuya
             prestación ya comenzó con tu acuerdo. Si procede, devolveremos el
-            dinero en un plazo máximo de treinta (30) días calendario.
+            dinero en un plazo máximo de quince (15) días calendario (Ley 2439
+            de 2024, artículo 3).
           </li>
           <li>
             <strong>Reversión del pago:</strong> cuando se cumplan los supuestos
@@ -213,12 +214,26 @@ const sections: LegalSection[] = [
     id: "modificaciones",
     title: "Modificaciones",
     content: (
-      <p>
-        Podemos actualizar estos términos. Publicaremos la nueva versión en esta
-        página con su fecha de vigencia; si el cambio es importante, lo
-        avisaremos en el sitio. Seguir usando {SITE.name} después de la
-        publicación implica que aceptas la nueva versión.
-      </p>
+      <>
+        <p>
+          Podemos actualizar estos términos. Publicaremos la nueva versión en
+          esta página con su fecha de vigencia; si el cambio es importante, lo
+          avisaremos en el sitio. Seguir usando {SITE.name} después de la
+          publicación implica que aceptas la nueva versión.
+        </p>
+        <p>
+          <strong>Cambios:</strong>
+        </p>
+        <ul data-testid="cambios-terminos">
+          <li>
+            v1.2.1: 27-nov-2026: se retira la sección de un informe que ya no se
+            ofrece.
+          </li>
+          <li>
+            v1.2: 24-nov-2026: se unifica el correo de contacto en <Correo />.
+          </li>
+        </ul>
+      </>
     ),
   },
   {

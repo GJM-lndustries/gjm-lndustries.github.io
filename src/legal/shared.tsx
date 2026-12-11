@@ -5,26 +5,42 @@ import { SITE } from "@/config/site";
 
 const R = LEGAL.responsable;
 
-/** Ficha del Responsable del Tratamiento (datos de src/config/legal.ts). */
+/** Dato «en actualización» que remite al correo (igual que la versión en vivo v13). */
+function EnActualizacion({ parentesis = false }: { parentesis?: boolean }) {
+  return (
+    <span data-provisional="">
+      <em>en actualización</em>
+      {parentesis
+        ? " (mientras tanto, escríbenos a "
+        : ". Mientras tanto, escríbenos a "}
+      <Correo />
+      {parentesis ? ")" : ""}
+    </span>
+  );
+}
+
+/** Ficha del Responsable del Tratamiento (datos de src/config/legal.ts), con el texto de la versión en vivo v13. */
 export function FichaResponsable() {
   return (
     <ul>
       <li>
-        <strong>Responsable:</strong> <Dato>{R.nombre}</Dato>, identificado con{" "}
-        <Dato>{R.documento}</Dato>, quien desarrolla {SITE.name} bajo el nombre
-        comercial {SITE.author.name}.
+        <strong>Responsable:</strong> <Dato>{R.nombre}</Dato>, persona natural
+        que desarrolla {SITE.name} bajo el nombre comercial {SITE.author.name}.
       </li>
       <li>
         <strong>Domicilio:</strong> <Dato>{R.ciudad}</Dato>, Colombia.
       </li>
       <li>
-        <strong>Dirección:</strong> <Dato>{R.direccion}</Dato>.
+        <strong>Dirección de notificación:</strong> <EnActualizacion />.
       </li>
       <li>
         <strong>Correo electrónico:</strong> <Correo />.
       </li>
       <li>
-        <strong>Teléfono:</strong> <Telefono />.
+        <strong>Correo de notificación:</strong> <Correo />.
+      </li>
+      <li>
+        <strong>Teléfono:</strong> <EnActualizacion />.
       </li>
       <li>
         <strong>Sitio web:</strong> {SITE.url.replace("https://", "")}.
@@ -36,11 +52,6 @@ export function FichaResponsable() {
 export function Correo() {
   if (PLACEHOLDER_RE.test(R.correo)) return <Dato>{R.correo}</Dato>;
   return <a href={`mailto:${R.correo}`}>{R.correo}</a>;
-}
-
-export function Telefono() {
-  if (PLACEHOLDER_RE.test(R.telefono)) return <Dato>{R.telefono}</Dato>;
-  return <a href={`tel:+57${R.telefono.replace(/\D/g, "")}`}>{R.telefono}</a>;
 }
 
 export const LinkTratamiento = () => (

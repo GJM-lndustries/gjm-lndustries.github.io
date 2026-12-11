@@ -127,12 +127,12 @@ const sections: LegalSection[] = [
             dispositivo y páginas visitadas (solo con tu consentimiento para
             cookies analíticas o de publicidad).
           </li>
-          <li>
-            Datos de pago, si en el futuro hay planes de pago: los procesa
-            directamente la pasarela de pagos; no almacenamos números de
-            tarjeta.
-          </li>
         </ul>
+        <p>
+          No pedimos el documento de identidad del aspirante ni su número de
+          registro del ICFES (SNP). Los puntajes del examen no son datos
+          sensibles según el artículo 3 del Decreto 1377 de 2013.
+        </p>
         <p>
           No solicitamos datos sensibles. Si alguna vez se pidieran,
           responderlos será siempre opcional.
@@ -165,7 +165,6 @@ const sections: LegalSection[] = [
           Con tu consentimiento, mostrar publicidad que ayude a mantener el
           servicio gratuito.
         </li>
-        <li>Gestionar pagos y facturación si se ofrecen planes de pago.</li>
         <li>
           Garantizar la seguridad del sitio, prevenir fraudes y cumplir
           obligaciones legales o requerimientos de autoridades.
@@ -252,10 +251,15 @@ const sections: LegalSection[] = [
             vez agotado el trámite de consulta o reclamo ante nosotros.
           </li>
           <li>
-            Revocar la autorización y/o solicitar la supresión de tus datos
-            cuando no se respeten los principios, derechos y garantías legales.
-            No procede cuando exista un deber legal o contractual de
-            conservarlos.
+            Revocar la autorización y/o solicitar la supresión de tus datos{" "}
+            <strong>en cualquier momento</strong>, de forma gratuita y por el
+            mismo medio sencillo con el que autorizaste: basta un correo a{" "}
+            <Correo />. También puedes hacerlo cuando no se respeten los
+            principios, derechos y garantías legales. La revocación y la
+            supresión no proceden solo cuando exista un deber legal o
+            contractual de conservar los datos (artículo 2.2.2.25.2.6 del
+            Decreto 1074 de 2015; Corte Constitucional, Sentencia C-748 de
+            2011).
           </li>
           <li>Acceder en forma gratuita a tus datos personales.</li>
         </ol>
@@ -268,12 +272,20 @@ const sections: LegalSection[] = [
     content: (
       <p>
         El Responsable atiende directamente las peticiones, consultas y reclamos
-        a través del correo <Correo />. Indica tu nombre, documento de
-        identidad, la descripción de tu solicitud, la dirección o correo donde
-        quieres recibir respuesta y, si actúas por otra persona, el documento
-        que acredite tu representación. Los derechos pueden ejercerlos el
-        Titular, sus causahabientes, su representante o apoderado, y los
-        representantes de menores de edad.
+        a través del correo <Correo />. Datos de notificación del Responsable:
+        correo de notificación <Correo />; dirección de notificación{" "}
+        <span data-provisional="">
+          <em>en actualización</em> (mientras tanto, escríbenos a <Correo />)
+        </span>
+        ; teléfono{" "}
+        <span data-provisional="">
+          <em>en actualización</em> (mientras tanto, escríbenos a <Correo />)
+        </span>
+        . Indica tu nombre, documento de identidad, la descripción de tu
+        solicitud, la dirección o correo donde quieres recibir respuesta y, si
+        actúas por otra persona, el documento que acredite tu representación.
+        Los derechos pueden ejercerlos el Titular, sus causahabientes, su
+        representante o apoderado, y los representantes de menores de edad.
       </p>
     ),
   },
@@ -330,13 +342,15 @@ const sections: LegalSection[] = [
   },
   {
     id: "terceros",
-    title: "Encargados, transmisiones y transferencias internacionales",
+    title:
+      "Encargados, proveedores, transmisiones y transferencias internacionales",
     content: (
       <>
         <p>
           Para operar el servicio usamos proveedores que pueden tratar datos por
-          nuestra cuenta (Encargados) y cuyos servidores pueden estar fuera de
-          Colombia, principalmente en Estados Unidos:
+          nuestra cuenta (Encargados) y proveedores de servicios de correo y
+          mensajería, cuyos servidores pueden estar fuera de Colombia,
+          principalmente en Estados Unidos:
         </p>
         <TablaTerceros />
         <p>
@@ -380,6 +394,11 @@ const sections: LegalSection[] = [
           salvo que una norma exija conservarlos por más tiempo.
         </p>
         <p>
+          Cuando se habilite el pago por Bre-B (planes de ProICFES), guardaremos
+          solo el comprobante y lo conservaremos el tiempo que exijan las normas
+          contables y tributarias.
+        </p>
+        <p>
           Cuando la ley lo exija (Decreto 090 de 2018), las bases de datos se
           inscribirán en el Registro Nacional de Bases de Datos administrado por
           la SIC.
@@ -391,13 +410,31 @@ const sections: LegalSection[] = [
     id: "cambios",
     title: "Cambios a esta política",
     content: (
-      <p>
-        Si cambiamos esta política de forma sustancial, te lo informaremos en el
-        sitio antes de aplicar los cambios o al momento de hacerlo. Si el cambio
-        se refiere a la finalidad del Tratamiento, pediremos una nueva
-        autorización. Consulta también nuestra <LinkPrivacidad /> y la{" "}
-        <LinkCookies />.
-      </p>
+      <>
+        <p>
+          Si cambiamos esta política de forma sustancial, te lo informaremos en
+          el sitio antes de aplicar los cambios o al momento de hacerlo. Si el
+          cambio se refiere a la finalidad del Tratamiento, pediremos una nueva
+          autorización. Consulta también nuestra <LinkPrivacidad /> y la{" "}
+          <LinkCookies />.
+        </p>
+        <p>
+          <strong>Cambios:</strong>
+        </p>
+        <ul data-testid="cambios-politica">
+          <li>
+            v1.2.2: 27-nov-2026: se retiran del cuerpo las menciones a reservas
+            de un informe que ya no se ofrece.
+          </li>
+          <li>
+            v1.2.1: 24-nov-2026: se unifica el correo de contacto en <Correo />.
+          </li>
+          <li>
+            v1.2: se agrega el comprobante de pago por Bre-B y se precisa la
+            finalidad de pagos.
+          </li>
+        </ul>
+      </>
     ),
   },
   {
