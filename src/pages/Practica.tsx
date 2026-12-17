@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useActiveTimer } from '@/hooks/useActiveTimer';
 import { Link, useSearch } from 'wouter';
 import { motion } from 'framer-motion';
-import { ChevronRight, RotateCcw, CheckCircle2, Lightbulb, PenLine, Flag, Home as HomeIcon, Shuffle, Trophy, TrendingUp, BookOpen } from 'lucide-react';
+import { ClipboardList, ChevronRight, RotateCcw, CheckCircle2, Lightbulb, PenLine, Flag, Home as HomeIcon, Shuffle, Trophy, TrendingUp, BookOpen } from 'lucide-react';
 import { useProgress } from '@/contexts/ProgressContext';
 import QuestionView from '@/components/QuestionView';
 import {
@@ -387,6 +387,15 @@ function Practica() {
           Elige un área y responde una pregunta a la vez. Verás si acertaste, la explicación y un consejo al instante.
         </p>
       </div>
+
+      <Link href="/cuadernillo" className="card flex items-center gap-3 p-4 transition-colors hover:border-navy/30" data-testid="enlace-cuadernillo">
+        <span className="icon-tile bg-navy/5 text-navy" aria-hidden="true"><ClipboardList className="h-5 w-5" strokeWidth={1.75} /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-sm font-semibold text-foreground">Modo cuadernillo (hoja de respuestas)</span>
+          <span className="block text-xs text-muted-foreground">Practica como en papel: lee el cuadernillo y rellena los óvalos de la hoja.</span>
+        </span>
+        <ChevronRight className="h-4 w-4 flex-shrink-0 text-muted-foreground" aria-hidden="true" />
+      </Link>
 
       {missedTotal > 0 && (
         <div className="flex items-center justify-between gap-3 bg-orange-50 border border-orange-200 rounded-xl p-4">

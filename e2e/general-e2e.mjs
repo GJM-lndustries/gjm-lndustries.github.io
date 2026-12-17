@@ -259,7 +259,7 @@ for (const [name, viewport, mobile] of [["desktop", { width: 1280, height: 800 }
   check(`[${name}] ranking oculto: /leaderboard lleva a /yo`, new URL(page.url()).pathname === "/yo" && (await page.locator("text=Juan Pérez").count()) === 0);
   await shot("14-ranking");
 
-  // 7b. Cuentas activas (Supabase anon en SITE.integrations; Google aún apagado)
+  // 7b. Cuentas activas (Supabase anon en SITE.integrations; Google activado)
   resp = await page.goto(BASE + "/cuenta", { waitUntil: "networkidle" });
   await page.waitForTimeout(800);
   check(`[${name}] /cuenta 200 y noindex`, resp.status() === 200 && (await page.getAttribute('meta[name="robots"]', "content")).startsWith("noindex"));
@@ -268,7 +268,7 @@ for (const [name, viewport, mobile] of [["desktop", { width: 1280, height: 800 }
   await page.goto(BASE + "/cuenta", { waitUntil: "networkidle" });
   await page.waitForTimeout(800);
   check(`[${name}] cuentas: pestañas Crear cuenta / Ya tengo cuenta`, (await page.getByRole("tab").count()) === 2);
-  check(`[${name}] cuentas: sin botón de Google (aún no configurado)`, (await page.getByRole("button", { name: "Continuar con Google" }).count()) === 0);
+  check(`[${name}] cuentas: botón «Continuar con Google» visible al entrar`, (await page.getByRole("button", { name: "Continuar con Google" }).count()) >= 1);
   check(`[${name}] cuentas: formulario de correo visible`, (await page.getByLabel("Correo electrónico").count()) >= 1);
   await page.getByRole("tab", { name: "Crear cuenta" }).click();
   const crear = page.getByRole("button", { name: "Crear cuenta", exact: true });

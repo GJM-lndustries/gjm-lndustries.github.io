@@ -56,6 +56,14 @@ export const ROUTES: RouteMeta[] = [
     noindex: true,
   },
   {
+    path: "/cuadernillo",
+    name: "Modo cuadernillo",
+    title: "Modo cuadernillo · ProICFES",
+    description: "Práctica en papel simulado: cuadernillo y hoja de respuestas con óvalos, con tiempo de aula.",
+    kind: "page",
+    noindex: true,
+  },
+  {
     path: "/yo",
     name: "Yo",
     title: "Tu espacio · ProICFES",

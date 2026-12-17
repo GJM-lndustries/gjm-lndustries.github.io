@@ -45,7 +45,7 @@ describe("cuentas", () => {
     );
     expect(SITE.integrations.supabaseAnonKey.length).toBeGreaterThan(20);
     expect(ACCOUNTS_ENABLED).toBe(true);
-    expect(SITE.integrations.googleSignIn).toBe(false);
+    expect(SITE.integrations.googleSignIn).toBe(true);
   });
 
   it("perfil de adulto: sin datos de representante", () => {

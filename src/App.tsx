@@ -19,7 +19,7 @@ import { ConsentProvider } from "./contexts/ConsentContext";
 import { useSeo } from "./seo/useSeo";
 import { PageLoading } from "./lib/lazyPage";
 import { Cookies, PoliticaPrivacidad, Terminos, TratamientoDatos } from "./pages/legal";
-import { RetoDiario, Analytics, PlanMarzo, CuandoCuesta, Curso, TuCarrera, Glosario, Inicio, Logros, ModulePage, Onboarding, Practica, Simulacro, Tips } from "./pages/lazyRoutes";
+import { Cuadernillo, RetoDiario, Analytics, PlanMarzo, CuandoCuesta, Curso, TuCarrera, Glosario, Inicio, Logros, ModulePage, Onboarding, Practica, Simulacro, Tips } from "./pages/lazyRoutes";
 
 
 
@@ -58,6 +58,7 @@ function AppContent() {
             </Route>
             <Route path="/yo" component={Yo} />
             <Route path="/reto-diario" component={RetoDiario} />
+            <Route path="/cuadernillo" component={Cuadernillo} />
             <Route path="/practica" component={Practica} />
             <Route path="/simulacro" component={Simulacro} />
             <Route path="/logros" component={Logros} />

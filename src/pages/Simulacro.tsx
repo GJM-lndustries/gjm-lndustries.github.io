@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { toast } from "sonner";
 import {
   ChevronDown,
+  ClipboardList,
   BarChart3,
   CheckCircle2,
   ChevronLeft,
@@ -205,6 +206,15 @@ function Intro({
           pregunta.
         </p>
       </div>
+
+      <Link href="/cuadernillo" className="card flex items-center gap-3 border-2 border-navy/40 bg-navy/5 p-5 transition-colors hover:border-navy" data-testid="enlace-cuadernillo">
+        <span className="icon-tile bg-navy/5 text-navy" aria-hidden="true"><ClipboardList className="h-5 w-5" strokeWidth={1.75} /></span>
+        <span className="min-w-0 flex-1">
+          <span className="block text-sm font-semibold text-foreground">Modo cuadernillo (hoja de respuestas)</span>
+          <span className="block text-xs text-muted-foreground">Practica como en papel: lee el cuadernillo y rellena los óvalos de la hoja.</span>
+        </span>
+        <ChevronRight className="h-4 w-4 flex-shrink-0 text-muted-foreground" aria-hidden="true" />
+      </Link>
 
       {resume && onResume && onDiscard && (
         <div className="rounded-xl border border-yellow-300 bg-yellow-50 p-4 flex flex-col sm:flex-row sm:items-center gap-3">

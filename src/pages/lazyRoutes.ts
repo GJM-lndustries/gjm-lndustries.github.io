@@ -10,6 +10,7 @@ import { modules } from "@/lib/appData";
 import { Cookies, PoliticaPrivacidad, Terminos, TratamientoDatos } from "./legal";
 
 export const RetoDiario = lazyPage(() => import("./RetoDiario"));
+export const Cuadernillo = lazyPage(() => import("./Cuadernillo"));
 export const Practica = lazyPage(() => import("./Practica"));
 export const Simulacro = lazyPage(() => import("./Simulacro"));
 export const ModulePage = lazyPage(() => import("./ModulePage"));
@@ -37,6 +38,7 @@ export const LAZY_ROUTES: Record<string, LazyPage<any>> = {
   "/lo-que-mas-pesa": TuCarrera,
   "/curso": Curso,
   "/reto-diario": RetoDiario,
+  "/cuadernillo": Cuadernillo,
   "/practica": Practica,
   "/simulacro": Simulacro,
   ...Object.fromEntries(modules.map(m => [`/${m.id}`, ModulePage])),

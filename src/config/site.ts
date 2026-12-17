@@ -40,12 +40,12 @@ export const SITE = {
      * Cuentas (Supabase). La clave «anon» es pública por diseño (la seguridad la da RLS);
      * NUNCA pongas aquí la clave service_role/secret ni la contraseña de la base de datos.
      * Vacías = sin cuentas: la app funciona solo con el progreso local y /cuenta muestra «Próximamente».
-     * `googleSignIn`: false hasta configurar el proveedor Google en Supabase (ver README).
+     * `googleSignIn`: true desde diciembre de 2026: el proveedor Google ya está configurado en Supabase (ver README).
      */
     supabaseUrl: "https://ycvsbjfwolnkyhvautyc.supabase.co",
     supabaseAnonKey:
       "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InljdnNiamZ3b2xua3lodmF1dHljIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTEyMDYyMTksImV4cCI6MjEwNjc4MjIxOX0.jdx5_45rEsOTVncpkddLruW-Y3tIuXnz2zo-BzPRVQk",
-    googleSignIn: false,
+    googleSignIn: true,
   },
 } as const;
 

@@ -8,17 +8,17 @@ const INCLUYE = [
   "Un plan semanal armado según tus áreas más débiles, que se ajusta con tus resultados.",
   "Un simulacro cada 2 semanas, con un informe por área y competencia.",
   "Ese informe también le llega a tu mamá, papá o acudiente, en palabras claras.",
-  "Una clase grupal en vivo por semana, por videollamada (el horario se confirma al inscribirte).",
+  "Plan 100 % autoservicio: lo usas a tu ritmo, sin seguimiento manual uno a uno.",
   "Todo lo de ProICFES: lecciones, práctica con explicación, trampas frecuentes y simulacros.",
 ];
 const NO_INCLUYE = [
   "No garantiza un puntaje. Nadie puede prometerlo con honestidad: depende de tu práctica.",
   "No incluye la inscripción al examen. Esa la hace tu colegio ante el ICFES y tiene su propia tarifa.",
-  "No son clases particulares uno a uno.",
+  "No incluye clases en vivo ni seguimiento manual uno a uno.",
   "No es un curso oficial del ICFES: ProICFES es independiente.",
 ];
 
-const MENSAJE = "Hola. Estoy usando ProICFES para prepararme para el ICFES de abril. Tienen un Plan abril 2027 con plan semanal, simulacros con informe para ti y una clase en vivo por semana. Cuesta $120.000 al mes o $397.000 hasta el examen. ¿Lo miramos juntos? proicfes.com.co/plan-abril";
+const MENSAJE = "Hola. Estoy usando ProICFES para prepararme para el ICFES de abril. Tienen un Plan abril 2027 con plan semanal, simulacros con informe para ti y es 100 % autoservicio. Cuesta $14.900 al mes. ¿Lo miramos juntos? proicfes.com.co/plan-abril";
 
 function Precio({ titulo, valor, periodo, detalle, destacado }: { titulo: string; valor: string; periodo: string; detalle: string[]; destacado?: boolean }) {
   return (
@@ -54,7 +54,7 @@ export default function PlanMarzo() {
           Prepárate para el ICFES de abril con un plan hecho para ti
         </h1>
         <p className="max-w-2xl text-[17px] text-muted-foreground">
-          Empieza con un diagnóstico gratis de 5 preguntas, una por área. Si después quieres acompañamiento, el plan te dice qué estudiar cada semana, te mide cada 2 semanas y le cuenta a tu familia cómo vas.
+          Empieza con un diagnóstico gratis de 5 preguntas, una por área. Si después quieres el plan, que es 100 % autoservicio, el plan te dice qué estudiar cada semana, te mide cada 2 semanas y le cuenta a tu familia cómo vas.
         </p>
         <div className="flex flex-col gap-2 sm:flex-row">
           <Link href={DIAGNOSTICO} className="btn-primary" data-testid="cta-diagnostico">Haz el diagnóstico gratis</Link>
@@ -77,7 +77,7 @@ export default function PlanMarzo() {
           {[
             { icon: ClipboardCheck, t: "1. Diagnóstico gratis", d: "5 preguntas, una por área. Ves en qué vas bien y en qué te conviene empezar." },
             { icon: CalendarClock, t: "2. Tu plan semanal", d: "Si te inscribes, cada semana sabes qué practicar primero, según tus áreas débiles." },
-            { icon: FileText, t: "3. Simulacro cada 2 semanas", d: "Con informe por área para ti y tu familia, y una clase en vivo cada semana." },
+            { icon: FileText, t: "3. Simulacro cada 2 semanas", d: "Con informe por área para ti y tu familia" },
           ].map(({ icon: Icon, t, d }) => (
             <li key={t} className="card p-5">
               <Icon className="h-5 w-5 text-navy" aria-hidden="true" />
@@ -106,13 +106,13 @@ export default function PlanMarzo() {
       <section id="precios" aria-labelledby="precios-t" className="scroll-mt-20 space-y-4">
         <div>
           <h2 id="precios-t" className="font-['Lexend'] text-xl font-bold text-foreground">Precios</h2>
-          <p className="mt-1 text-sm text-muted-foreground">Precios en pesos colombianos. El primer simulacro con informe es gratis en los dos planes.</p>
+          <p className="mt-1 text-sm text-muted-foreground">Precios en pesos colombianos. Puedes empezar gratis con el reto diario, la racha y las primeras lecciones.</p>
         </div>
         <div className="grid gap-4 md:grid-cols-2">
-          <Precio titulo="Mes a mes" valor="$120.000" periodo="al mes"
-            detalle={["Todo lo que incluye el plan.", "Pagas un mes a la vez y decides si sigues.", "Sin permanencia mínima."]} />
-          <Precio titulo="Hasta el examen" valor="$397.000" periodo="pago único" destacado
-            detalle={["Todo lo que incluye el plan.", "Desde que te inscribes hasta el día del examen de calendario B 2027.", "Un solo pago, sin cobros adicionales."]} />
+          <Precio titulo="Gratis" valor="$0" periodo="siempre"
+            detalle={["El reto diario de 5 preguntas.", "Tu racha diaria y el progreso por área.", "Las primeras lecciones, la práctica y los simulacros de ProICFES."]} />
+          <Precio titulo="Plan mensual" valor="$14.900" periodo="al mes" destacado
+            detalle={["Todo lo que incluye el plan.", "100 % autoservicio, sin seguimiento manual uno a uno.", "Pagas un mes a la vez y decides si sigues.", "Sin permanencia mínima."]} />
         </div>
         <p className="text-sm text-foreground/90">
           Lo gratis sigue siendo gratis: las lecciones, la práctica y los simulacros de ProICFES no cambian si no compras el plan.
@@ -145,8 +145,8 @@ export default function PlanMarzo() {
         <h2 id="dudas" className="font-['Lexend'] text-xl font-bold text-foreground">Dudas frecuentes</h2>
         {[
           ["¿Me garantizan un puntaje?", "No. Ningún curso puede garantizarlo con honestidad. Te damos un plan, práctica y mediciones cada 2 semanas para que veas tu avance."],
-          ["¿Y si el ICFES cambia la fecha?", "El plan de $397.000 va hasta el día del examen de calendario B 2027, aunque el ICFES cambie la fecha. El plan mensual lo pagas mes a mes."],
-          ["¿Cómo son las clases en vivo?", "Una clase grupal por semana, por videollamada. El horario se confirma al inscribirte."],
+          ["¿Y si el ICFES cambia la fecha?", "El plan se paga mes a mes: pagas un mes a la vez y decides si sigues, aunque el ICFES cambie la fecha."],
+          ["¿El plan incluye clases o acompañamiento personal?", "No. Es un plan 100 % autoservicio: tú sigues el plan semanal, haces los simulacros y revisas tus informes, sin seguimiento manual uno a uno."],
           ["¿Cómo pago?", "Todavía no recibimos pagos en línea. Cuando esté listo, lo anunciaremos en esta página."],
         ].map(([q, a]) => (
           <details key={q} className="card group p-4">
