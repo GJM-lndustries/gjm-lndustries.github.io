@@ -43,7 +43,10 @@ for (const [ruta, mobile] of [["/inicio", true], ["/practica", true], ["/simulac
   // marcar la primera burbuja de las filas 1, 2 y 3 desde la hoja
   for (const i of [0, 1, 2]) await page.getByTestId("hoja-fila").nth(i).locator("button[aria-pressed]").first().click();
   check("conteo de marcadas: 3 de 10", /Marcadas:\s*3\s*de 10/.test(await page.getByTestId("cuadernillo-marcadas").innerText()), await page.getByTestId("cuadernillo-marcadas").innerText());
-  const filled = await page.getByTestId("hoja-fila").nth(0).locator('button[aria-pressed="true"]').evaluate(el => getComputedStyle(el).backgroundColor);
+  const filledBtn = page.getByTestId("hoja-fila").nth(0).locator('button[aria-pressed="true"]').first();
+  await page.mouse.move(0, 0); // quitar el hover del clic anterior
+  await page.waitForTimeout(500); // dejar terminar la transición de color
+  const filled = await filledBtn.evaluate(el => getComputedStyle(el).backgroundColor);
   const rgb = (filled.match(/\d+/g) || []).map(Number);
   check("la burbuja marcada se rellena en tono grafito oscuro", rgb.length >= 3 && Math.max(...rgb.slice(0, 3)) < 100 && (await page.getByTestId("hoja-fila").nth(0).locator('button[aria-pressed="true"]').count()) === 1, filled);
   // saltar a la pregunta 5 tocando su fila
@@ -56,7 +59,8 @@ for (const [ruta, mobile] of [["/inicio", true], ["/practica", true], ["/simulac
   await page.getByTestId("cuadernillo-resultado").waitFor();
   const res = await page.getByTestId("cuadernillo-resultado").innerText();
   check("resultado: total, tiempo usado y desglose por área", /de 10 correctas/.test(res) && /Tiempo usado/.test(res) && /En blanco: 7/.test(res) && (await page.locator("table tbody tr").count()) >= 1, res.split("\n").slice(0, 3).join(" | "));
-  check("revisión pregunta por pregunta con explicación", (await page.getByTestId("cuadernillo-revision").count()) === 10 && (await page.getByText("Explicación").count()) === 10);
+  await page.getByTestId("cuadernillo-revision").first().waitFor({ timeout: 10000 }).catch(() => {});
+  check("revisión pregunta por pregunta con explicación", (await page.getByTestId("cuadernillo-revision").count()) === 10 && (await page.getByTestId("cuadernillo-revision").getByText("Explicación", { exact: true }).count()) === 10);
   await c.close();
 }
 
