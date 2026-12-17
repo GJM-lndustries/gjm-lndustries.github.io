@@ -48,6 +48,14 @@ export const ROUTES: RouteMeta[] = [
     noindex: true,
   },
   {
+    path: "/reto-diario",
+    name: "Reto diario",
+    title: "Reto diario · ProICFES",
+    description: "5 preguntas del día, una por área, iguales para todos. Al final ves tu resultado y la explicación.",
+    kind: "page",
+    noindex: true,
+  },
+  {
     path: "/yo",
     name: "Yo",
     title: "Tu espacio · ProICFES",

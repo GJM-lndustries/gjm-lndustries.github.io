@@ -198,6 +198,19 @@ function maybeCompleteDay(state: StreakState, now: Date): StreakState {
   };
 }
 
+/**
+ * Terminar el reto diario de 5 preguntas también cumple el día de la racha.
+ * Es otra forma de cumplir el reto de hoy (además de lección + 3 preguntas); si el día ya contaba, no cambia nada.
+ */
+export function completeDailyChallenge(state: StreakState, now: Date = new Date()): StreakState {
+  const s = rollStreakDay(state, now);
+  if (s.today.completed) return s;
+  return maybeCompleteDay(
+    { ...s, today: { ...s.today, readingDone: true, answeringDone: true, questionsAnswered: Math.max(s.today.questionsAnswered, MIN_QUESTIONS_FOR_STREAK) } },
+    now
+  );
+}
+
 /** Usa un congelamiento para cubrir el día anterior faltante (mantiene racha). */
 export function useStreakFreeze(state: StreakState, now: Date = new Date()): StreakState | { error: string } {
   const s = rollStreakDay(state, now);

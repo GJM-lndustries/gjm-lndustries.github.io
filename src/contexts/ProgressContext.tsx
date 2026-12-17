@@ -19,6 +19,7 @@ import {
   addActiveMs,
   addChallengeQuestion,
   completeReading,
+  completeDailyChallenge,
   defaultStreakState,
   rollStreakDay,
   streakBadges,
@@ -183,6 +184,8 @@ interface ProgressContextType {
   savePlan: (plan: StudyPlan) => void;
   /** Terminó las tarjetas de una lección (con `cardsMs` activos en ellas). */
   trackReadingCards: (cardsMs: number) => void;
+  /** Terminó el reto diario de 5 preguntas: el día de la racha queda cumplido. */
+  completeDailyReto: () => void;
   saveDiagnostic: (d: DiagnosticResult) => void;
   setWeeklyGoal: (days: number) => void;
   dismissFreezeNotice: () => void;
@@ -542,6 +545,10 @@ export function ProgressProvider({
     setProgress(prev => syncStreakFields(prev, completeReading(prev.streakState, cardsMs)));
   }, []);
 
+  const completeDailyReto = useCallback(() => {
+    setProgress(prev => syncStreakFields(prev, completeDailyChallenge(prev.streakState)));
+  }, []);
+
   const trackChallengeQuestion = useCallback(() => {
     setProgress(prev => syncStreakFields(prev, addChallengeQuestion(prev.streakState)));
   }, []);
@@ -587,6 +594,7 @@ export function ProgressProvider({
         completeOnboarding,
         trackChallengeTime,
         trackChallengeQuestion,
+        completeDailyReto,
         useStreakFreeze,
         acknowledgeStreakCelebration,
         savePlan,
